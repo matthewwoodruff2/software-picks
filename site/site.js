@@ -122,7 +122,27 @@
     })();
   }
 
-  function run() { try { footer(); } catch (e) {} try { prices(); } catch (e) {} try { blogPager(); } catch (e) {} }
+  /* Image descriptions (alt text) for images that have none: Tom's author photo, list thumbnails
+     (the post's title) and other images on a post or page (that page's title). Never replaces an existing one. */
+  function alts() {
+    var clean = function (s) { return String(s || "").replace(/\s+/g, " ").trim(); };
+    var pageTitle = clean((document.querySelector("h1.entry-title, .blog-item-title h1, h1") || {}).textContent) ||
+      clean(document.title);
+    [].forEach.call(document.querySelectorAll("img"), function (im) {
+      if (clean(im.getAttribute("alt"))) return;
+      var alt = "";
+      if (/author-avatar/.test(im.className)) {
+        alt = "Tom Woodruff";
+      } else {
+        var item = im.closest(".blog-list article, .summary-item, .te-post, .tpv-c");
+        var t = item && item.querySelector(".blog-title, .summary-title, .tpv-t, strong, h1, h2");
+        alt = clean(t && t.textContent) || pageTitle;
+      }
+      if (alt) im.setAttribute("alt", alt.slice(0, 125));
+    });
+  }
+
+  function run() { try { footer(); } catch (e) {} try { prices(); } catch (e) {} try { blogPager(); } catch (e) {} try { alts(); } catch (e) {} }
   window.addEventListener("resize", function () { });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
   window.addEventListener("load", run);
