@@ -32,7 +32,7 @@
       '@media (max-width:1000px){.tpv-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}}'+
       '@media (max-width:640px){.tpv-g{grid-template-columns:1fr;gap:40px}.tpv{padding:8px 6vw 40px}.tpv-next{right:10px}.tpv-prev{left:10px}}</style>';
     return css+'<section class="tpv" aria-label="Race previews"><div class="tpv-head"><div><span class="tpv-k">Free picks &middot; big races</span><h2>This Week&rsquo;s Race Previews</h2>'+
-      '<p>The field, how the race sets up and our picks for the biggest races.</p></div><a class="tpv-all" href="'+BASE+'">All race previews &rarr;</a></div>'+
+      '<p>The field, how the race sets up and our picks for the biggest races.</p></div><a class="tpv-all" href="/blog?category=Race+Previews">All race previews &rarr;</a></div>'+
       '<div class="tpv-w"><button type="button" class="tpv-nav tpv-prev" aria-label="Newer race previews" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>'+
       '<div class="tpv-g"></div>'+
       '<button type="button" class="tpv-nav tpv-next" aria-label="Earlier race previews" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div></section>';
@@ -58,12 +58,14 @@
   function run(){
     var hosts=[].slice.call(document.querySelectorAll("[data-tp-previews]"));
     var onBlog=/^\/blog\/?$/.test(location.pathname) && !/[?&](category|tag)=/.test(location.search);
+    var onPrevCat=/^\/blog\/?$/.test(location.pathname) && /[?&]category=Race(\+|%20)Previews/i.test(location.search);
     /* Race previews are blog posts too (category "Race Previews"); they show in the block above, so keep them out of the
        regular post grid. Category/tag pages are left alone. */
-    if(onBlog && !document.getElementById("tpv-hide")){var hs=document.createElement("style"); hs.id="tpv-hide";
-      hs.textContent="article.category-race-previews.blog-item,article.category-race-previews.blog-basic-grid--container{display:none!important}";
+    /* Only the automated previews (slug ends "-picks-YYYY-MM-DD"); Tom's own posts in the category stay in the grid. */
+    if((onBlog||onPrevCat) && !document.getElementById("tpv-hide")){var hs=document.createElement("style"); hs.id="tpv-hide";
+      hs.textContent="article.category-race-previews.blog-item:has(a[href*=\"-picks-20\"]){display:none!important}";
       (document.head||document.documentElement).appendChild(hs);}
-    if(!hosts.length && !onBlog) return;
+    if(!hosts.length && !onBlog && !onPrevCat) return;
     fetch(BASE+"feed.json?v="+Math.floor(Date.now()/600000)).then(function(r){return r.json();}).then(function(f){
       var all=(f.all&&f.all.length)?f.all:(f.upcoming&&f.upcoming.length?f.upcoming:f.recent||[]);
       var items=all.slice(0,3);
@@ -71,15 +73,15 @@
       hosts.forEach(function(h){var t=h.querySelector("[data-tp-previews-list]")||h; t.innerHTML=cards(items); h.hidden=false;
         /* round arrows to page back through earlier previews (pager lives in site.js, loaded on every page) */
         var n=0;(function pg(){if(window.TPPager){window.TPPager(t,all,cards);}else if(n++<40){setTimeout(pg,250);}})();});
-      if(onBlog && !document.querySelector(".tpv")){
+      if((onBlog||onPrevCat) && !document.querySelector(".tpv")){
         var list=document.querySelector(".blog-list, .blog-basic-grid, .blog-side-by-side-wrapper, .blog-alternating-side-by-side-wrapper, .blog-single-column, .blog-masonry");
-        if(list){var d=document.createElement("div"); d.innerHTML=blogBlock(); list.parentNode.insertBefore(d,list); pager(d,all);
+        if(list){var d=document.createElement("div"); d.innerHTML=blogBlock(); if(onPrevCat){var al=d.querySelector(".tpv-all"); if(al) al.remove(); var h2=d.querySelector(".tpv h2"); if(h2) h2.textContent="Race Previews";} list.parentNode.insertBefore(d,list); pager(d,all);
           /* Matching header for the regular post grid below (same look as the previews header). */
           var hl=document.createElement("div");
           hl.innerHTML='<style>.tpv.tpv-hl{border-bottom:0;margin:0;padding-bottom:0}.tpv-hl .tpv-head{margin-bottom:8px}</style>'+
             '<section class="tpv tpv-hl" aria-label="Racing headlines"><div class="tpv-head"><div><span class="tpv-k">From Tom &middot; analysis</span>'+
             '<h2>Racing Headlines</h2><p>Rankings, results and big-race breakdowns from the TracksideProfits team.</p></div></div></section>';
-          list.parentNode.insertBefore(hl,list);}
+          if(onBlog) list.parentNode.insertBefore(hl,list);}
       }
     }).catch(function(){});
   }
