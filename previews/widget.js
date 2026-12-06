@@ -73,7 +73,13 @@
         var n=0;(function pg(){if(window.TPPager){window.TPPager(t,all,cards);}else if(n++<40){setTimeout(pg,250);}})();});
       if(onBlog && !document.querySelector(".tpv")){
         var list=document.querySelector(".blog-list, .blog-basic-grid, .blog-side-by-side-wrapper, .blog-alternating-side-by-side-wrapper, .blog-single-column, .blog-masonry");
-        if(list){var d=document.createElement("div"); d.innerHTML=blogBlock(); list.parentNode.insertBefore(d,list); pager(d,all);}
+        if(list){var d=document.createElement("div"); d.innerHTML=blogBlock(); list.parentNode.insertBefore(d,list); pager(d,all);
+          /* Matching header for the regular post grid below (same look as the previews header). */
+          var hl=document.createElement("div");
+          hl.innerHTML='<style>.tpv.tpv-hl{border-bottom:0;margin:0;padding-bottom:0}.tpv-hl .tpv-head{margin-bottom:8px}</style>'+
+            '<section class="tpv tpv-hl" aria-label="Racing headlines"><div class="tpv-head"><div><span class="tpv-k">From Tom &middot; analysis</span>'+
+            '<h2>Racing Headlines</h2><p>Rankings, results and big-race breakdowns from the TracksideProfits team.</p></div></div></section>';
+          list.parentNode.insertBefore(hl,list);}
       }
     }).catch(function(){});
   }
