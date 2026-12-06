@@ -69,6 +69,7 @@
 .tp-pk-pct b{font-size:1.1rem;font-variant-numeric:tabular-nums}
 .tp-pk-pct small{font-size:.68rem;color:var(--tp-muted);text-transform:uppercase;letter-spacing:.05em}
 .tp-top .tp-pk-pct b{color:var(--tp-gold-dk)}
+.tp-ml{display:inline-block;margin-left:8px;padding:1px 7px;border:1px solid var(--tp-line,#ddd);border-radius:300px;font-size:.72rem;font-weight:600;letter-spacing:.02em;color:var(--tp-muted,#555);vertical-align:middle;text-transform:none;white-space:nowrap}
 .tp-pk-pct .tp-fair{text-transform:none;letter-spacing:0;font-size:.72rem;color:var(--tp-ink,#111);font-weight:600;margin-top:2px;white-space:nowrap}
 .tp-why{margin:0;font-size:.94rem}
 .tp-pk-lbl{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tp-gold-dk)}
@@ -256,6 +257,84 @@ html,body{overflow-x:clip}
   .pv-short dl{grid-template-columns:1fr}.pv-short dd{margin-bottom:6px}
 }
 
+.tx-sec{display:flex;flex-direction:column;gap:14px;padding-top:28px;border-top:1px solid var(--tp-line)}
+.tx-hd{display:flex;flex-direction:column;gap:4px}
+.tx-k{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tp-gold-dk)}
+.tx-hd h2{margin:0}
+.tx-sub{margin:0;color:var(--tp-muted);font-size:.95rem}
+.tx-card{border:1px solid var(--tp-line);border-radius:14px;padding:18px 20px;background:#fff;min-width:0}
+.tx-card h3{margin:0 0 12px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tp-muted)}
+.tx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
+.tx-pl{border:1px solid var(--tp-line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.tx-pl-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.tx-pl-h b{font-size:1rem;text-transform:uppercase;letter-spacing:.02em}
+.tx-chip{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:300px;padding:3px 10px;white-space:nowrap}
+.tx-chip-hot{background:var(--tp-gold);color:#000}
+.tx-chip-cool{background:var(--tp-black);color:#fff}
+.tx-chip-even{background:var(--tp-grey);color:var(--tp-ink)}
+.tx-bar{display:flex;height:16px;border-radius:300px;overflow:hidden;background:var(--tp-grey)}
+.tx-bar-sm{height:10px;margin-top:4px}
+.tx-seg{display:block;height:100%}
+.tx-seg+.tx-seg{box-shadow:inset 2px 0 0 #fff}
+.tx-s-e{background:#d4af37}.tx-s-ep{background:#a8862a}.tx-s-p{background:#6b6b6b}.tx-s-s{background:#111}
+.tx-sf-dirt{background:#8a6d12}.tx-sf-turf{background:#2f7d4a}.tx-sf-all{background:#6b6b6b}
+.tx-leg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:4px 12px;font-size:.86rem;color:var(--tp-muted)}
+.tx-leg li{display:flex;align-items:center;gap:6px}
+.tx-leg b{color:var(--tp-ink);margin-left:auto;font-variant-numeric:tabular-nums}
+.tx-leg small{color:var(--tp-muted);font-size:.75rem;min-width:1.4em;text-align:right}
+.tx-dot{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none}
+.tx-pl-f{margin:0;font-size:.86rem;color:var(--tp-muted)} .tx-pl-f b{color:var(--tp-ink)}
+.tx-pb{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:10px;font-size:.88rem}
+.tx-pb-l{color:var(--tp-muted)}
+.tx-pb-t{position:relative;height:14px;background:var(--tp-grey);border-radius:300px}
+.tx-pb-f{position:absolute;left:0;top:0;bottom:0;background:var(--tp-gold);border-radius:300px}
+.tx-pb-par{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--tp-black);margin-left:-1px}
+.tx-pb-v{white-space:nowrap;font-variant-numeric:tabular-nums} .tx-pb-v small{color:var(--tp-muted);font-size:.75rem}
+.tx-pb-v small.tx-up{color:var(--tp-hi);font-weight:700}.tx-pb-v small.tx-dn{color:#a33;font-weight:700}
+.tx-par-key{display:inline-block;width:2px;height:12px;background:var(--tp-black);vertical-align:-1px;margin-right:4px}
+.tx-sum{margin:0;line-height:1.6}
+.tx-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px;align-items:start}
+.tx-dl{margin:0;display:flex;flex-direction:column;gap:10px}
+.tx-dl div{display:grid;grid-template-columns:120px 1fr;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--tp-line)}
+.tx-dl div:last-child{border-bottom:0;padding-bottom:0}
+.tx-dl dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--tp-muted);padding-top:2px}
+.tx-dl dd{margin:0;line-height:1.5}
+.tx-note{margin:12px 0 0;font-size:.9rem;color:var(--tp-muted);background:var(--tp-grey);border-radius:10px;padding:10px 12px}
+.tx-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.tx-tiles div{background:var(--tp-grey);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column}
+.tx-tiles b{font-size:1.35rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.tx-tiles span{font-size:.8rem;color:var(--tp-muted)}
+.tx-rich{margin:12px 0 0;font-size:.92rem}
+.tx-glance .tx-leg{margin-top:8px}
+.tx-stks{display:flex;flex-direction:column;border:1px solid var(--tp-line);border-radius:14px;overflow:hidden}
+.tx-stk{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:12px 16px;text-decoration:none;color:var(--tp-ink);border-top:1px solid var(--tp-line)}
+.tx-stk:first-child{border-top:0}
+.tx-stk:hover{background:#fbf5df}
+.tx-stk-d{display:flex;flex-direction:column;align-items:center;background:var(--tp-black);color:#fff;border-radius:10px;padding:6px 0;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+.tx-stk-d b{color:var(--tp-gold);font-size:.72rem}
+.tx-stk-n{display:flex;flex-direction:column;gap:2px;min-width:0}
+.tx-stk-n b{font-size:1rem}
+.tx-stk-n span{font-size:.85rem;color:var(--tp-muted)}
+.tx-stk-go{font-size:.85rem;font-weight:700;color:var(--tp-gold-dk);white-space:nowrap}
+.tx-trks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px}
+.tx-trk{border:1px solid var(--tp-line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--tp-ink);display:flex;flex-direction:column;gap:2px}
+.tx-trk:hover{border-color:var(--tp-gold);background:#fbf5df}
+.tx-trk b{text-transform:uppercase;font-size:.95rem}
+.tx-trk span{font-size:.82rem;color:var(--tp-muted)}
+.tx-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.tx-day{border:1px solid var(--tp-line);border-radius:12px;padding:10px 8px;text-decoration:none;color:var(--tp-ink);display:flex;flex-direction:column;align-items:center;gap:2px}
+.tx-day:hover{border-color:var(--tp-gold)}
+.tx-day small{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--tp-muted)}
+.tx-day b{font-size:1rem}
+.tx-day span{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:300px;padding:1px 8px;min-height:1.2em}
+.tx-day-r{background:var(--tp-grey);color:var(--tp-ink)}
+.tx-day-n{background:var(--tp-gold);color:#000}
+.tx-res{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
+.tx-res li{padding:8px 0;border-bottom:1px solid var(--tp-line)}.tx-res li:last-child{border-bottom:0}
+.tx-faq{padding:4px 20px}
+.tx-faq .sp-faq-i:last-child{border-bottom:0}
+@media (max-width:560px){.tx-stk{grid-template-columns:54px 1fr;}.tx-stk-go{display:none}.tx-dl div{grid-template-columns:1fr;gap:2px}.tx-pb{grid-template-columns:64px 1fr auto}}
+
 .sp-bar{background:#000;color:#fff;text-align:center;font-size:.9rem;padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
 .sp-bar-pill{display:inline-block;border:1.5px solid var(--tp-gold);color:var(--tp-gold);border-radius:300px;padding:1px 10px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}
 .sp-bar a{color:var(--tp-gold);margin-left:6px;font-weight:500}
@@ -401,7 +480,7 @@ a.sp-g:hover{border-color:var(--tp-gold)}
 <main class="tp-body">
 <p class="sp-crumbs"><a href="/">Today&rsquo;s Picks</a> &rsaquo; <a href="https://www.tracksideprofits.com/gulfstream-park-picks">Gulfstream Park Picks</a> &rsaquo; Sat, Oct 24</p>
 <nav class="sp-tracks" aria-label="Tracks racing Sat, Oct 24"><span class="sp-tracks-l">Sat, Oct 24</span><a class="sp-ts" href="/albuquerque-picks/2026-10-24/">Albuquerque</a><a class="sp-ts" href="/belmont-park-picks/2026-10-24/">Belmont Park</a><a class="sp-ts" href="/camarero-race-track-picks/2026-10-24/">Camarero Race Track</a><a class="sp-ts" href="/century-downs-picks/2026-10-24/">Century Downs</a><a class="sp-ts" href="/charles-town-picks/2026-10-24/">Charles Town</a><a class="sp-ts" href="/delta-downs-picks/2026-10-24/">Delta Downs</a><a class="sp-ts" href="/eureka-picks/2026-10-24/">Eureka</a><a class="sp-ts" href="/fairmount-park-picks/2026-10-24/">Fairmount Park</a><a class="sp-ts" href="/great-meadow-picks/2026-10-24/">Great Meadow</a><a class="sp-ts on" href="/gulfstream-park-picks/2026-10-24/" aria-current="page">Gulfstream Park</a><a class="sp-ts" href="/horseshoe-indianapolis-picks/2026-10-24/">Horseshoe Indianapolis</a><a class="sp-ts" href="/keeneland-picks/2026-10-24/">Keeneland</a><a class="sp-ts" href="/laurel-park-picks/2026-10-24/">Laurel Park</a><a class="sp-ts" href="/mahoning-valley-picks/2026-10-24/">Mahoning Valley</a><a class="sp-ts" href="/remington-park-picks/2026-10-24/">Remington Park</a><a class="sp-ts" href="/santa-anita-picks/2026-10-24/">Santa Anita</a><a class="sp-ts" href="/woodbine-picks/2026-10-24/">Woodbine</a><a class="sp-ts sp-ts-all" href="/">All tracks</a></nav>
-<dl class="sp-glance"><div class="sp-g"><dt>Races</dt><dd class="sp-g-big">10</dd></div><div class="sp-g"><dt>Surfaces</dt><dd>4 Turf &middot; 4 Dirt &middot; 2 All-weather</dd></div><div class="sp-g"><dt>First post</dt><dd class="sp-g-big">12:20<small>local time</small></dd></div><a class="sp-g" href="#tp-gp-2026-10-24-r9"><dt>Top purse &middot; Race 9</dt><dd>$60,000 handicap</dd></a><a class="sp-g sp-g-best" href="#tp-gp-2026-10-24-r8"><dt>Best Bet &middot; Race 8</dt><dd><span class="tp-cloth" style="background:#3fbfbf;color:#111" aria-label="Program number 9">9</span><span>Role Play</span></dd><small>Finished 3rd in her last start, 12½ lengths behind the winner</small></a><a class="sp-g sp-g-val" href="#tp-gp-2026-10-24-r3"><dt>Value play &middot; Race 3</dt><dd><span class="tp-cloth" style="background:#0b4ea2;color:#fff" aria-label="Program number 3">3</span><span>Poiema</span></dd><small>Bet at 7-1 or higher</small></a></dl>
+<dl class="sp-glance"><div class="sp-g"><dt>Races</dt><dd class="sp-g-big">10</dd></div><div class="sp-g"><dt>Surfaces</dt><dd>4 Turf &middot; 4 Dirt &middot; 2 All-weather</dd></div><div class="sp-g"><dt>First post</dt><dd class="sp-g-big">12:20<small>PM ET</small></dd></div><a class="sp-g" href="#tp-gp-2026-10-24-r9"><dt>Top purse &middot; Race 9</dt><dd>$60,000 handicap</dd></a><a class="sp-g sp-g-best" href="#tp-gp-2026-10-24-r8"><dt>Best Bet &middot; Race 8</dt><dd><span class="tp-cloth" style="background:#3fbfbf;color:#111" aria-label="Program number 9">9</span><span>Role Play</span></dd><small>Finished 3rd in her last start, 12½ lengths behind the winner</small></a><a class="sp-g sp-g-val" href="#tp-gp-2026-10-24-r3"><dt>Value play &middot; Race 3</dt><dd><span class="tp-cloth" style="background:#0b4ea2;color:#fff" aria-label="Program number 3">3</span><span>Poiema</span></dd><small>Bet at 7-1 or higher</small></a></dl>
 
 
 <section class="sp-lab"><div><span class="sp-edge-k">Free &middot; The Wagering Lab</span><h2>2 hand-picked plays every week, free</h2><p>Two highly selective plays every week with full analysis, in your inbox every Friday, plus free cheat sheets for every major race day. Every pick tracked publicly.</p></div><div class="sp-lab-f"><form class="tp-lab-form tp-cta-act" data-kit-form="9140538" novalidate><label for="tp-lab-box">Email address</label><input id="tp-lab-box" name="email_address" type="email" autocomplete="email" placeholder="Email address" required><button type="submit">Join free</button></form><p class="tp-lab-msg" role="status" aria-live="polite"></p></div><p class="sp-lab-edge">Want the full card for every race? <a href="https://www.tracksideprofits.com/trackside-edge">Trackside Edge</a> members get the top three with win estimates, pace notes, confidence ratings and multi-race tickets.</p></section>
@@ -409,52 +488,52 @@ a.sp-g:hover{border-color:var(--tp-gold)}
 <h2 class="sp-h2">Gulfstream Park picks, race by race</h2>
 <div class="tp-races sp-races"><div class="tp-race" id="tp-gp-2026-10-24-r1">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>1</span>
-<span class="tp-ri"><b>Md 17500</b><span>1 1/16 miles &middot; Turf &middot; Post 12:20 &middot; 11 starters</span></span>
+<span class="tp-ri"><b>Md 17500</b><span>1 1/16 miles &middot; Turf &middot; Post 12:20 PM ET &middot; 11 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#ffffff;color:#111" aria-label="Program number 2">2</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Stan Theman Musial</span><span class="tp-pk-conn">Reyes L &middot; D&#x27;Angelo Jose F</span></span></li></ol>
 <p class="tp-why"><b>Why Stan Theman Musial:</b> Coming off the best race of the current form cycle. The Jose D&#x27;Angelo barn does well with maiden claimers. Closer than it looks last out, beaten just 2 lengths in 4th.</p></div><div class="tp-race" id="tp-gp-2026-10-24-r2">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>2</span>
-<span class="tp-ri"><b>Clm 6250</b><span>5 &frac12; furlongs &middot; Dirt &middot; Post 12:50 &middot; 7 starters</span></span>
+<span class="tp-ri"><b>Clm 6250</b><span>5 &frac12; furlongs &middot; Dirt &middot; Post 12:50 PM ET &middot; 7 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#f2c500;color:#111" aria-label="Program number 4">4</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Kinetic Stone</span><span class="tp-pk-conn">Vasquez M A &middot; Chapman Beau J</span></span></li></ol>
 <p class="tp-why"><b>Why Kinetic Stone:</b> Holds a small speed edge in a bunched-up field. Can use his gate speed to get first run in this sprint. Drops from a $20,000 claimer to $6,250.</p></div><div class="tp-race" id="tp-gp-2026-10-24-r3">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>3</span>
-<span class="tp-ri"><b>OC 25k/N1X</b><span>1 mile &middot; Dirt &middot; Post 1:21 &middot; 8 starters</span></span>
+<span class="tp-ri"><b>OC 25k/N1X</b><span>1 mile &middot; Dirt &middot; Post 1:21 PM ET &middot; 8 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#111111;color:#f2c500" aria-label="Program number 6">6</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Absolute Honor</span><span class="tp-pk-conn">Husbands M J &middot; Joseph Saffie A Jr</span></span></li></ol>
 <p class="tp-why"><b>Why Absolute Honor:</b> Second-best recent figures in the field. Gets an easier spot than last time. A Joseph Saffie Jr gets good results with dirt runners.</p><p class="tp-value"><span class="tp-vtag">Value play</span><span class="tp-cloth" style="background:#0b4ea2;color:#fff" aria-label="Program number 3">3</span> <b>Poiema</b> <span class="tp-vmin">Bet at 7-1 or higher</span><br>Dismissed at 9-1 in her last start, but fits this field. Three straight races of improvement. Ran 2nd last out, beaten 7½ lengths.</p></div><div class="tp-race" id="tp-gp-2026-10-24-r4">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>4</span>
-<span class="tp-ri"><b>Md Sp Wt 50k</b><span>1 mile &middot; Turf &middot; Post 1:53 &middot; 12 starters</span></span>
+<span class="tp-ri"><b>Md Sp Wt 50k</b><span>1 mile &middot; Turf &middot; Post 1:53 PM ET &middot; 12 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#0a7d3b;color:#fff" aria-label="Program number 5">5</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Golden Palm</span><span class="tp-pk-conn">Reyes L &middot; D&#x27;Angelo Jose F</span></span></li></ol>
 <p class="tp-why"><b>Why Golden Palm:</b> Tactical type who can stalk the leaders. Steps down in class off a maiden special weight. Trainer Jose D&#x27;Angelo has a strong record with two-year-olds.</p><p class="tp-ae">Also eligible, runs only if there are scratches: Promenade Queen, Palace Joy</p></div><div class="tp-race" id="tp-gp-2026-10-24-r5">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>5</span>
-<span class="tp-ri"><b>Clm 10000</b><span>1 1/16 miles &middot; All-Weather &middot; Post 2:25 &middot; 8 starters</span></span>
+<span class="tp-ri"><b>Clm 10000</b><span>1 1/16 miles &middot; All-Weather &middot; Post 2:25 PM ET &middot; 8 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#111111;color:#f2c500" aria-label="Program number 6">6</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Spy Novel</span><span class="tp-pk-conn">Gonzalez E &middot; Yanez Reynaldo</span></span></li></ol>
 <p class="tp-why"><b>Why Spy Novel:</b> Has won 5 times over this track.</p><p class="tp-value"><span class="tp-vtag">Value play</span><span class="tp-cloth" style="background:#ffffff;color:#111" aria-label="Program number 2">2</span> <b>Titan</b> <span class="tp-vmin">Bet at 8-1 or higher</span><br>The public let him go at 11-1 last out, and the ratings say that was a mistake. Has won 4 times over this track.</p></div><div class="tp-race" id="tp-gp-2026-10-24-r6">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>6</span>
-<span class="tp-ri"><b>Md Sp Wt 50k</b><span>1 mile &middot; Dirt &middot; Post 2:58 &middot; 10 starters</span></span>
+<span class="tp-ri"><b>Md Sp Wt 50k</b><span>1 mile &middot; Dirt &middot; Post 2:58 PM ET &middot; 10 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#c8102e;color:#fff" aria-label="Program number 1">1</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Articulated</span><span class="tp-pk-conn">Husbands M J &middot; Joseph Saffie A Jr</span></span></li></ol>
 <p class="tp-why"><b>Why Articulated:</b> Right there on speed with the top runners. Finished 3rd in his last start, 1½ lengths behind the winner. A Joseph Saffie Jr gets good results with second-time starters.</p></div><div class="tp-race" id="tp-gp-2026-10-24-r7">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>7</span>
-<span class="tp-ri"><b>Clm 17500N2L</b><span>1 mile &middot; Turf &middot; Post 3:30 &middot; 10 starters</span></span>
+<span class="tp-ri"><b>Clm 17500N2L</b><span>1 mile &middot; Turf &middot; Post 3:30 PM ET &middot; 10 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#6a2c91;color:#fff" aria-label="Program number 10">10</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Amberia</span><span class="tp-pk-conn">Gonzalez E &middot; Motion H Graham</span></span></li></ol>
 <p class="tp-why"><b>Why Amberia:</b> Saves her run for the stretch, a good fit for a turf route. Down in price, from $35,000 to $17,500. Trainer Graham Motion H has a strong record with claimers.</p></div><div class="tp-race tp-is-best" id="tp-gp-2026-10-24-r8">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>8</span>
-<span class="tp-ri"><b>Clm 10000N2L</b><span>1 1/16 miles &middot; All-Weather &middot; Post 4:04 &middot; 10 starters</span></span>
+<span class="tp-ri"><b>Clm 10000N2L</b><span>1 1/16 miles &middot; All-Weather &middot; Post 4:04 PM ET &middot; 10 starters</span></span>
 <span class="tp-tags"><span class="tp-tag tp-tag-best">Best Bet</span></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#3fbfbf;color:#111" aria-label="Program number 9">9</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Role Play</span><span class="tp-pk-conn">Husbands M J &middot; Chapman Beau J</span></span></li></ol>
 <p class="tp-why"><b>Why Role Play:</b> Finished 3rd in her last start, 12½ lengths behind the winner. Proven at this kind of distance.</p><p class="tp-edge-up"><span class="tp-edge-lock" aria-hidden="true"></span><span><b>Full card:</b> the top three with win estimates, pace notes and confidence for every race here and at every other track. It covers the day you buy it and the next, so grab it on race day.</span> <a href="https://tracksideprofits.kit.com/products/race-day-pass" target="_top">Race Day Pass $10</a></p></div><div class="tp-race" id="tp-gp-2026-10-24-r9">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>9</span>
-<span class="tp-ri"><b>Hcp 60000</b><span>1 mile &middot; Dirt &middot; Post 4:36 &middot; 10 starters</span></span>
+<span class="tp-ri"><b>Hcp 60000</b><span>1 mile &middot; Dirt &middot; Post 4:36 PM ET &middot; 10 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#f37021;color:#111" aria-label="Program number 7">7</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Vibe</span><span class="tp-pk-conn">Herrera D A &middot; Pletcher Todd A</span></span></li></ol>
 <p class="tp-why"><b>Why Vibe:</b> Sits just off the pace, so he can work out a trip either way. Steps down in class off a stakes. Likes Gulfstream Park, with 2 wins here.</p></div><div class="tp-race" id="tp-gp-2026-10-24-r10">
 <div class="tp-rh"><span class="tp-rn"><small>Race</small>10</span>
-<span class="tp-ri"><b>Clm 12500B</b><span>1 mile &middot; Turf &middot; Post 5:08 &middot; 11 starters</span></span>
+<span class="tp-ri"><b>Clm 12500B</b><span>1 mile &middot; Turf &middot; Post 5:08 PM ET &middot; 11 starters</span></span>
 <span class="tp-tags"></span></div>
 <ol class="tp-list"><li class="tp-pick tp-top"><span class="tp-cloth" style="background:#f2c500;color:#111" aria-label="Program number 4">4</span><span class="tp-pk"><span class="tp-pk-lbl">Top pick</span><span class="tp-pk-name">Rashid</span><span class="tp-pk-conn">Reyes L &middot; Pulgarin Sebastian</span></span></li></ol>
 <p class="tp-why"><b>Why Rashid:</b> Second-best recent figures in the field. Finished 2nd in his last start, 1 lengths behind the winner. Has won 3 times over this track.</p></div></div>
@@ -464,9 +543,10 @@ a.sp-g:hover{border-color:var(--tp-gold)}
 
 
 
-<h2 class="sp-h2">More picks for Saturday, October 24</h2><div class="sp-links"><a href="/albuquerque-picks/2026-10-24/">Albuquerque picks</a><a href="/belmont-park-picks/2026-10-24/">Belmont Park picks</a><a href="/camarero-race-track-picks/2026-10-24/">Camarero Race Track picks</a><a href="/century-downs-picks/2026-10-24/">Century Downs picks</a><a href="/charles-town-picks/2026-10-24/">Charles Town picks</a><a href="/delta-downs-picks/2026-10-24/">Delta Downs picks</a><a href="/eureka-picks/2026-10-24/">Eureka picks</a><a href="/fairmount-park-picks/2026-10-24/">Fairmount Park picks</a><a href="/great-meadow-picks/2026-10-24/">Great Meadow picks</a><a href="/horseshoe-indianapolis-picks/2026-10-24/">Horseshoe Indianapolis picks</a><a href="/keeneland-picks/2026-10-24/">Keeneland picks</a><a href="/laurel-park-picks/2026-10-24/">Laurel Park picks</a><a href="/mahoning-valley-picks/2026-10-24/">Mahoning Valley picks</a><a href="/remington-park-picks/2026-10-24/">Remington Park picks</a><a href="/santa-anita-picks/2026-10-24/">Santa Anita picks</a><a href="/woodbine-picks/2026-10-24/">Woodbine picks</a></div>
-<h2 class="sp-h2">Gulfstream Park picks and results archive</h2><div class="sp-links"><a href="/gulfstream-park-picks/2026-12-06/">Sun, Dec 6</a><a href="/gulfstream-park-picks/2026-12-05/">Sat, Dec 5</a><a href="/gulfstream-park-picks/2026-12-03/">Thu, Dec 3</a><a href="/gulfstream-park-picks/2026-11-29/">Sun, Nov 29</a><a href="/gulfstream-park-picks/2026-11-28/">Sat, Nov 28</a><a href="/gulfstream-park-picks/2026-11-27/">Fri, Nov 27</a><a href="/gulfstream-park-picks/2026-11-26/">Thu, Nov 26</a><a href="/gulfstream-park-picks/2026-11-22/">Sun, Nov 22</a><a href="/gulfstream-park-picks/2026-11-21/">Sat, Nov 21</a><a href="/gulfstream-park-picks/2026-11-20/">Fri, Nov 20</a></div>
-<section class="sp-faq"><h2 class="sp-h2">Gulfstream Park picks FAQ</h2><details class="sp-faq-i"><summary>Are these Gulfstream Park picks free?</summary><p>Yes. Every Gulfstream Park card gets a free top pick for every race, a value play with the minimum odds worth taking, and the Best Bet of the day. <a href="https://www.tracksideprofits.com/trackside-edge">Trackside Edge</a> members also get the top three in every race with win estimates, pace notes, confidence ratings and multi-race tickets.</p></details><details class="sp-faq-i"><summary>When are Gulfstream Park picks posted?</summary><p>Our Gulfstream Park picks go up before the card, once entries are out, usually a day or more ahead. <a href="https://www.tracksideprofits.com/gulfstream-park-picks">This page</a> always shows the current or next Gulfstream Park card, and every past card stays in the archive below.</p></details><details class="sp-faq-i"><summary>How are the Gulfstream Park picks made?</summary><p>Every horse is rated through the TracksideProfits handicapping process: speed figures, current form and the likely pace first, then trainer and jockey, distance and surface fit and pedigree, then class, layoffs and workouts.</p></details><details class="sp-faq-i"><summary>What does &quot;Bet at 6-1 or higher&quot; mean on a value play?</summary><p>It is the lowest price at which the value play is worth a bet based on our win estimate. If the horse is shorter than that at post time, the value is gone.</p></details><details class="sp-faq-i"><summary>What if one of the picks scratches?</summary><p>Move to the next pick in that race. Picks are made before scratches and late changes, so always check the final field before you bet.</p></details></section>
+
+<section class="tx-sec "><header class="tx-hd"><span class="tx-k">More tracks</span><h2 class="sp-h2">More picks for Saturday, October 24</h2></header><div class="tx-trks"><a class="tx-trk" href="/albuquerque-picks/2026-10-24/"><b>Albuquerque</b><span>5 races &middot; first post 8:05 PM ET</span></a><a class="tx-trk" href="/belmont-park-picks/2026-10-24/"><b>Belmont Park</b><span>11 races &middot; first post 12:05 PM ET</span></a><a class="tx-trk" href="/camarero-race-track-picks/2026-10-24/"><b>Camarero Race Track</b><span>7 races &middot; first post 2:45 PM ET</span></a><a class="tx-trk" href="/century-downs-picks/2026-10-24/"><b>Century Downs</b><span>8 races &middot; first post 5:09 PM ET</span></a><a class="tx-trk" href="/charles-town-picks/2026-10-24/"><b>Charles Town</b><span>8 races &middot; first post 7:00 PM ET</span></a><a class="tx-trk" href="/delta-downs-picks/2026-10-24/"><b>Delta Downs</b><span>9 races &middot; first post 5:40 PM ET</span></a><a class="tx-trk" href="/eureka-picks/2026-10-24/"><b>Eureka</b><span>5 races &middot; first post 2:30 PM ET</span></a><a class="tx-trk" href="/fairmount-park-picks/2026-10-24/"><b>Fairmount Park</b><span>8 races &middot; first post 2:30 PM ET</span></a><a class="tx-trk" href="/great-meadow-picks/2026-10-24/"><b>Great Meadow</b><span>7 races &middot; first post 12:00 PM ET</span></a><a class="tx-trk" href="/horseshoe-indianapolis-picks/2026-10-24/"><b>Horseshoe Indianapolis</b><span>7 races &middot; first post 12:00 PM ET</span></a><a class="tx-trk" href="/keeneland-picks/2026-10-24/"><b>Keeneland</b><span>10 races &middot; first post 1:00 PM ET</span></a><a class="tx-trk" href="/laurel-park-picks/2026-10-24/"><b>Laurel Park</b><span>12 races &middot; first post 11:15 AM ET</span></a><a class="tx-trk" href="/mahoning-valley-picks/2026-10-24/"><b>Mahoning Valley</b><span>10 races &middot; first post 12:15 PM ET</span></a><a class="tx-trk" href="/remington-park-picks/2026-10-24/"><b>Remington Park</b><span>8 races &middot; first post 7:30 PM ET</span></a><a class="tx-trk" href="/santa-anita-picks/2026-10-24/"><b>Santa Anita</b><span>9 races &middot; first post 4:00 PM ET</span></a><a class="tx-trk" href="/woodbine-picks/2026-10-24/"><b>Woodbine</b><span>11 races &middot; first post 1:05 PM ET</span></a></div></section>
+<section class="tx-sec "><header class="tx-hd"><span class="tx-k">Archive</span><h2 class="sp-h2">Gulfstream Park picks and results archive</h2></header><div class="tx-days"><a class="tx-day" href="/gulfstream-park-picks/2026-12-06/"><small>Sun</small><b>Dec 6</b><span class="tx-day-n">Upcoming</span></a><a class="tx-day" href="/gulfstream-park-picks/2026-12-05/"><small>Sat</small><b>Dec 5</b><span></span></a><a class="tx-day" href="/gulfstream-park-picks/2026-12-03/"><small>Thu</small><b>Dec 3</b><span></span></a><a class="tx-day" href="/gulfstream-park-picks/2026-11-29/"><small>Sun</small><b>Nov 29</b><span></span></a><a class="tx-day" href="/gulfstream-park-picks/2026-11-28/"><small>Sat</small><b>Nov 28</b><span></span></a><a class="tx-day" href="/gulfstream-park-picks/2026-11-27/"><small>Fri</small><b>Nov 27</b><span></span></a><a class="tx-day" href="/gulfstream-park-picks/2026-11-26/"><small>Thu</small><b>Nov 26</b><span></span></a><a class="tx-day" href="/gulfstream-park-picks/2026-11-22/"><small>Sun</small><b>Nov 22</b><span></span></a><a class="tx-day" href="/gulfstream-park-picks/2026-11-21/"><small>Sat</small><b>Nov 21</b><span></span></a><a class="tx-day" href="/gulfstream-park-picks/2026-11-20/"><small>Fri</small><b>Nov 20</b><span></span></a></div></section>
+<section class="tx-sec "><header class="tx-hd"><span class="tx-k">FAQ</span><h2 class="sp-h2">Gulfstream Park picks FAQ</h2></header><div class="tx-card tx-faq sp-faq"><details class="sp-faq-i"><summary>Are these Gulfstream Park picks free?</summary><p>Yes. Every Gulfstream Park card gets a free top pick for every race, a value play with the minimum odds worth taking, and the Best Bet of the day. <a href="https://www.tracksideprofits.com/trackside-edge">Trackside Edge</a> members also get the top three in every race with win estimates, pace notes, confidence ratings and multi-race tickets.</p></details><details class="sp-faq-i"><summary>When are Gulfstream Park picks posted?</summary><p>Our Gulfstream Park picks go up before the card, once entries are out, usually a day or more ahead. <a href="https://www.tracksideprofits.com/gulfstream-park-picks">This page</a> always shows the current or next Gulfstream Park card, and every past card stays in the archive below.</p></details><details class="sp-faq-i"><summary>How are the Gulfstream Park picks made?</summary><p>Every horse is rated through the TracksideProfits handicapping process: speed figures, current form and the likely pace first, then trainer and jockey, distance and surface fit and pedigree, then class, layoffs and workouts.</p></details><details class="sp-faq-i"><summary>What does &quot;Bet at 6-1 or higher&quot; mean on a value play?</summary><p>It is the lowest price at which the value play is worth a bet based on our win estimate. If the horse is shorter than that at post time, the value is gone.</p></details><details class="sp-faq-i"><summary>What if one of the picks scratches?</summary><p>Move to the next pick in that race. Picks are made before scratches and late changes, so always check the final field before you bet.</p></details></div></section>
 <div class="tp-ctas">
 <div class="tp-cta tp-cta-lab"><span class="tp-eyebrow">Free &middot; every Friday</span>
 <h2>The Wagering <span>Lab.</span></h2>
@@ -481,7 +561,7 @@ a.sp-g:hover{border-color:var(--tp-gold)}
 </div>
 <p class="tp-ctamore"><a href="https://www.tracksideprofits.com/trackside-edge" target="_top">Trackside Edge</a> members get every race, every day, plus four curated plays every Friday &middot; Big race day: the <a href="https://www.tracksideprofits.com/store/p/malibu-stakes-betting-blueprint" target="_top">Malibu Stakes Blueprint</a> (Santa Anita · Sat., Dec. 26).</p>
 
-<div class="tp-fine"><p>Picks are made before scratches and late changes. If a selection scratches, move to the next pick. Post times are local track time. Win estimates come from our ratings and are not guarantees.</p>
+<div class="tp-fine"><p>Picks are made before scratches and late changes. If a selection scratches, move to the next pick. Post times show local track time, with Eastern time alongside. Win estimates come from our ratings and are not guarantees.</p>
 <p>Must be 21+ to wager.</p>
 <p>Updated Dec 06, 2026</p></div>
 </main><footer class="sp-foot"><div class="sp-foot-in">
