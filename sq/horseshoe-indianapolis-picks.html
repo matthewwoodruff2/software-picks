@@ -1,4 +1,4 @@
-<!-- TP TRACK HORSESHOE INDIANAPOLIS: built by picks-engine/seo_site.py on 2026-12-06 01:05 Pacific. Replaced automatically every day: edit the generator, not this block. -->
+<!-- TP TRACK HORSESHOE INDIANAPOLIS: built by picks-engine/seo_site.py on 2026-12-06 02:02 Pacific. Replaced automatically every day: edit the generator, not this block. -->
 <style>
 /* Matches tracksideprofits.com: black + white with gold (#D4AF37), bold uppercase Roboto, pill buttons.
    Single light theme on purpose so it sits on the Squarespace page. All rules scoped to .tp-picks. */
@@ -64,7 +64,21 @@
 .tp-pk-pct small{font-size:.68rem;color:var(--tp-muted);text-transform:uppercase;letter-spacing:.05em}
 .tp-top .tp-pk-pct b{color:var(--tp-gold-dk)}
 .tp-ml{display:inline-block;margin-left:8px;padding:1px 7px;border:1px solid var(--tp-line,#ddd);border-radius:300px;font-size:.72rem;font-weight:600;letter-spacing:.02em;color:var(--tp-muted,#555);vertical-align:middle;text-transform:none;white-space:nowrap}
-.tp-pk-pct .tp-fair{text-transform:none;letter-spacing:0;font-size:.72rem;color:var(--tp-ink,#111);font-weight:600;margin-top:2px;white-space:nowrap}
+.tp-pk-pct{gap:8px}
+.tp-pk-win{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1}
+.tp-pk-pct .tp-fair{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1;padding-top:6px;border-top:1px dashed var(--tp-line);min-width:84px}
+.tp-pk-pct .tp-fair b{font-size:.95rem;color:var(--tp-ink)}
+.tp-list-full .tp-pick{align-items:start;padding:12px 0}
+.tp-list-full .tp-pick .tp-cloth{margin-top:2px}
+.tp-pk-note{display:block;grid-column:1/-1;margin-top:-2px;font-size:.9rem;line-height:1.5;color:#333}
+.tp-pk-note b{color:var(--tp-ink)}
+.tp-pace-box{margin:0;border:1px solid var(--tp-line);border-radius:10px;padding:10px 12px;background:#fafafa}
+.tp-pace-box p{margin:6px 0 0;font-size:.92rem;line-height:1.5;color:#333}
+.tp-pace-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.tp-pace-h>b{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.tp-pace-r{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.tp-pace-m{display:inline-flex;gap:2px}.tp-pace-m i{width:14px;height:6px;border-radius:2px;background:#ddd;display:block}
+.tp-pace-slow .tp-pace-m i.on{background:#6b6b6b}.tp-pace-moderate .tp-pace-m i.on{background:#a8862a}.tp-pace-fast .tp-pace-m i.on{background:#c0392b}
 .tp-why{margin:0;font-size:.94rem}
 .tp-pk-lbl{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tp-gold-dk)}
 .tp-edge-up{margin:2px 0 0;display:grid;grid-template-columns:auto 1fr;align-items:start;column-gap:10px;row-gap:10px;font-size:.86rem;background:var(--tp-black);color:#e6e6e6;border-radius:10px;padding:12px 14px}
@@ -162,6 +176,86 @@
 @media (max-width:540px){.tp-rh{grid-template-columns:auto 1fr}.tp-tags{grid-column:1/-1;flex-direction:row;justify-content:flex-start}}
 @media (prefers-reduced-motion:reduce){.tp-chev::after{transition:none}}
 
+.tx-sec{display:flex;flex-direction:column;gap:14px;padding-top:28px;border-top:1px solid var(--tp-line)}
+.tx-hd{display:flex;flex-direction:column;gap:4px}
+.tx-k{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tp-gold-dk)}
+.tx-hd h2{margin:0}
+.tx-sub{margin:0;color:var(--tp-muted);font-size:.95rem}
+.tx-card{border:1px solid var(--tp-line);border-radius:14px;padding:18px 20px;background:#fff;min-width:0}
+.tx-card h3{margin:0 0 12px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tp-muted)}
+.tx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
+.tx-pl{border:1px solid var(--tp-line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.tx-pl-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.tx-pl-h b{font-size:1rem;text-transform:uppercase;letter-spacing:.02em}
+.tx-chip{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:300px;padding:3px 10px;white-space:nowrap}
+.tx-chip-hot{background:var(--tp-gold);color:#000}
+.tx-chip-cool{background:var(--tp-black);color:#fff}
+.tx-chip-even{background:var(--tp-grey);color:var(--tp-ink)}
+.tx-bar{display:flex;height:16px;border-radius:300px;overflow:hidden;background:var(--tp-grey)}
+.tx-bar-sm{height:10px;margin-top:4px}
+.tx-seg{display:block;height:100%}
+.tx-seg+.tx-seg{box-shadow:inset 2px 0 0 #fff}
+.tx-s-e{background:#d4af37}.tx-s-ep{background:#a8862a}.tx-s-p{background:#6b6b6b}.tx-s-s{background:#111}
+.tx-sf-dirt{background:#8a6d12}.tx-sf-turf{background:#2f7d4a}.tx-sf-all{background:#6b6b6b}
+.tx-leg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:4px 12px;font-size:.86rem;color:var(--tp-muted)}
+.tx-leg li{display:flex;align-items:center;gap:6px}
+.tx-leg b{color:var(--tp-ink);margin-left:auto;font-variant-numeric:tabular-nums}
+.tx-leg small{color:var(--tp-muted);font-size:.75rem;min-width:1.4em;text-align:right}
+.tx-dot{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none}
+.tx-pl-f{margin:0;font-size:.86rem;color:var(--tp-muted)} .tx-pl-f b{color:var(--tp-ink)}
+.tx-pb{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:10px;font-size:.88rem}
+.tx-pb-l{color:var(--tp-muted)}
+.tx-pb-t{position:relative;height:14px;background:var(--tp-grey);border-radius:300px}
+.tx-pb-f{position:absolute;left:0;top:0;bottom:0;background:var(--tp-gold);border-radius:300px}
+.tx-pb-par{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--tp-black);margin-left:-1px}
+.tx-pb-v{white-space:nowrap;font-variant-numeric:tabular-nums} .tx-pb-v small{color:var(--tp-muted);font-size:.75rem}
+.tx-pb-v small.tx-up{color:var(--tp-hi);font-weight:700}.tx-pb-v small.tx-dn{color:#a33;font-weight:700}
+.tx-par-key{display:inline-block;width:2px;height:12px;background:var(--tp-black);vertical-align:-1px;margin-right:4px}
+.tx-sum{margin:0;line-height:1.6}
+.tx-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px;align-items:start}
+.tx-dl{margin:0;display:flex;flex-direction:column;gap:10px}
+.tx-dl div{display:grid;grid-template-columns:120px 1fr;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--tp-line)}
+.tx-dl div:last-child{border-bottom:0;padding-bottom:0}
+.tx-dl dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--tp-muted);padding-top:2px}
+.tx-dl dd{margin:0;line-height:1.5}
+.tx-note{margin:12px 0 0;font-size:.9rem;color:var(--tp-muted);background:var(--tp-grey);border-radius:10px;padding:10px 12px}
+.tx-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.tx-tiles div{background:var(--tp-grey);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column}
+.tx-tiles b{font-size:1.35rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.tx-tiles span{font-size:.8rem;color:var(--tp-muted)}
+.tx-rich{margin:12px 0 0;font-size:.92rem}
+.tx-glance .tx-leg{margin-top:8px}
+.tx-stks{display:flex;flex-direction:column;border:1px solid var(--tp-line);border-radius:14px;overflow:hidden}
+.tx-stk{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:12px 16px;text-decoration:none;color:var(--tp-ink);border-top:1px solid var(--tp-line)}
+.tx-stk:first-child{border-top:0}
+.tx-stk:hover{background:#fbf5df}
+.tx-stk-d{display:flex;flex-direction:column;align-items:center;background:var(--tp-black);color:#fff;border-radius:10px;padding:6px 0;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+.tx-stk-d b{color:var(--tp-gold);font-size:.72rem}
+.tx-stk-n{display:flex;flex-direction:column;gap:2px;min-width:0}
+.tx-stk-n b{font-size:1rem}
+.tx-stk-n span{font-size:.85rem;color:var(--tp-muted)}
+.tx-stk-go{font-size:.85rem;font-weight:700;color:var(--tp-gold-dk);white-space:nowrap}
+.tx-trks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px}
+.tx-trk{border:1px solid var(--tp-line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--tp-ink);display:flex;flex-direction:column;gap:2px}
+.tx-trk:hover{border-color:var(--tp-gold);background:#fbf5df}
+.tx-trk b{text-transform:uppercase;font-size:.95rem}
+.tx-trk span{font-size:.82rem;color:var(--tp-muted)}
+.tx-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.tx-day{border:1px solid var(--tp-line);border-radius:12px;padding:10px 8px;text-decoration:none;color:var(--tp-ink);display:flex;flex-direction:column;align-items:center;gap:2px}
+.tx-day:hover{border-color:var(--tp-gold)}
+.tx-day small{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--tp-muted)}
+.tx-day b{font-size:1rem}
+.tx-day span{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:300px;padding:1px 8px;min-height:1.2em}
+.tx-day-r{background:var(--tp-grey);color:var(--tp-ink)}
+.tx-day-n{background:var(--tp-gold);color:#000}
+.tx-res{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
+.tx-res li{padding:8px 0;border-bottom:1px solid var(--tp-line)}.tx-res li:last-child{border-bottom:0}
+.tx-faq{padding:4px 20px}
+.tx-in-card{display:flex;flex-direction:column;gap:0;margin-top:8px}
+.tx-in-card .tx-sec{padding-top:20px}
+.tx-faq .sp-faq-i:last-child{border-bottom:0}
+@media (max-width:560px){.tx-stk{grid-template-columns:54px 1fr;}.tx-stk-go{display:none}.tx-dl div{grid-template-columns:1fr;gap:2px}.tx-pb{grid-template-columns:64px 1fr auto}}
+
 /* Race preview article: centered reading column, wide figures, full-bleed picks band (matches the main-site blogs). */
 html,body{overflow-x:clip}
 .tp-body>.tp-ctas,.tp-body>.tp-fine{width:min(1000px,100%);margin-left:auto;margin-right:auto}
@@ -250,84 +344,6 @@ html,body{overflow-x:clip}
   .pv-wide{width:calc(100vw - 32px)}
   .pv-short dl{grid-template-columns:1fr}.pv-short dd{margin-bottom:6px}
 }
-
-.tx-sec{display:flex;flex-direction:column;gap:14px;padding-top:28px;border-top:1px solid var(--tp-line)}
-.tx-hd{display:flex;flex-direction:column;gap:4px}
-.tx-k{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tp-gold-dk)}
-.tx-hd h2{margin:0}
-.tx-sub{margin:0;color:var(--tp-muted);font-size:.95rem}
-.tx-card{border:1px solid var(--tp-line);border-radius:14px;padding:18px 20px;background:#fff;min-width:0}
-.tx-card h3{margin:0 0 12px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tp-muted)}
-.tx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
-.tx-pl{border:1px solid var(--tp-line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.tx-pl-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-.tx-pl-h b{font-size:1rem;text-transform:uppercase;letter-spacing:.02em}
-.tx-chip{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:300px;padding:3px 10px;white-space:nowrap}
-.tx-chip-hot{background:var(--tp-gold);color:#000}
-.tx-chip-cool{background:var(--tp-black);color:#fff}
-.tx-chip-even{background:var(--tp-grey);color:var(--tp-ink)}
-.tx-bar{display:flex;height:16px;border-radius:300px;overflow:hidden;background:var(--tp-grey)}
-.tx-bar-sm{height:10px;margin-top:4px}
-.tx-seg{display:block;height:100%}
-.tx-seg+.tx-seg{box-shadow:inset 2px 0 0 #fff}
-.tx-s-e{background:#d4af37}.tx-s-ep{background:#a8862a}.tx-s-p{background:#6b6b6b}.tx-s-s{background:#111}
-.tx-sf-dirt{background:#8a6d12}.tx-sf-turf{background:#2f7d4a}.tx-sf-all{background:#6b6b6b}
-.tx-leg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:4px 12px;font-size:.86rem;color:var(--tp-muted)}
-.tx-leg li{display:flex;align-items:center;gap:6px}
-.tx-leg b{color:var(--tp-ink);margin-left:auto;font-variant-numeric:tabular-nums}
-.tx-leg small{color:var(--tp-muted);font-size:.75rem;min-width:1.4em;text-align:right}
-.tx-dot{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none}
-.tx-pl-f{margin:0;font-size:.86rem;color:var(--tp-muted)} .tx-pl-f b{color:var(--tp-ink)}
-.tx-pb{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:10px;font-size:.88rem}
-.tx-pb-l{color:var(--tp-muted)}
-.tx-pb-t{position:relative;height:14px;background:var(--tp-grey);border-radius:300px}
-.tx-pb-f{position:absolute;left:0;top:0;bottom:0;background:var(--tp-gold);border-radius:300px}
-.tx-pb-par{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--tp-black);margin-left:-1px}
-.tx-pb-v{white-space:nowrap;font-variant-numeric:tabular-nums} .tx-pb-v small{color:var(--tp-muted);font-size:.75rem}
-.tx-pb-v small.tx-up{color:var(--tp-hi);font-weight:700}.tx-pb-v small.tx-dn{color:#a33;font-weight:700}
-.tx-par-key{display:inline-block;width:2px;height:12px;background:var(--tp-black);vertical-align:-1px;margin-right:4px}
-.tx-sum{margin:0;line-height:1.6}
-.tx-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px;align-items:start}
-.tx-dl{margin:0;display:flex;flex-direction:column;gap:10px}
-.tx-dl div{display:grid;grid-template-columns:120px 1fr;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--tp-line)}
-.tx-dl div:last-child{border-bottom:0;padding-bottom:0}
-.tx-dl dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--tp-muted);padding-top:2px}
-.tx-dl dd{margin:0;line-height:1.5}
-.tx-note{margin:12px 0 0;font-size:.9rem;color:var(--tp-muted);background:var(--tp-grey);border-radius:10px;padding:10px 12px}
-.tx-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
-.tx-tiles div{background:var(--tp-grey);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column}
-.tx-tiles b{font-size:1.35rem;line-height:1.15;font-variant-numeric:tabular-nums}
-.tx-tiles span{font-size:.8rem;color:var(--tp-muted)}
-.tx-rich{margin:12px 0 0;font-size:.92rem}
-.tx-glance .tx-leg{margin-top:8px}
-.tx-stks{display:flex;flex-direction:column;border:1px solid var(--tp-line);border-radius:14px;overflow:hidden}
-.tx-stk{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:12px 16px;text-decoration:none;color:var(--tp-ink);border-top:1px solid var(--tp-line)}
-.tx-stk:first-child{border-top:0}
-.tx-stk:hover{background:#fbf5df}
-.tx-stk-d{display:flex;flex-direction:column;align-items:center;background:var(--tp-black);color:#fff;border-radius:10px;padding:6px 0;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
-.tx-stk-d b{color:var(--tp-gold);font-size:.72rem}
-.tx-stk-n{display:flex;flex-direction:column;gap:2px;min-width:0}
-.tx-stk-n b{font-size:1rem}
-.tx-stk-n span{font-size:.85rem;color:var(--tp-muted)}
-.tx-stk-go{font-size:.85rem;font-weight:700;color:var(--tp-gold-dk);white-space:nowrap}
-.tx-trks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px}
-.tx-trk{border:1px solid var(--tp-line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--tp-ink);display:flex;flex-direction:column;gap:2px}
-.tx-trk:hover{border-color:var(--tp-gold);background:#fbf5df}
-.tx-trk b{text-transform:uppercase;font-size:.95rem}
-.tx-trk span{font-size:.82rem;color:var(--tp-muted)}
-.tx-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
-.tx-day{border:1px solid var(--tp-line);border-radius:12px;padding:10px 8px;text-decoration:none;color:var(--tp-ink);display:flex;flex-direction:column;align-items:center;gap:2px}
-.tx-day:hover{border-color:var(--tp-gold)}
-.tx-day small{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--tp-muted)}
-.tx-day b{font-size:1rem}
-.tx-day span{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:300px;padding:1px 8px;min-height:1.2em}
-.tx-day-r{background:var(--tp-grey);color:var(--tp-ink)}
-.tx-day-n{background:var(--tp-gold);color:#000}
-.tx-res{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
-.tx-res li{padding:8px 0;border-bottom:1px solid var(--tp-line)}.tx-res li:last-child{border-bottom:0}
-.tx-faq{padding:4px 20px}
-.tx-faq .sp-faq-i:last-child{border-bottom:0}
-@media (max-width:560px){.tx-stk{grid-template-columns:54px 1fr;}.tx-stk-go{display:none}.tx-dl div{grid-template-columns:1fr;gap:2px}.tx-pb{grid-template-columns:64px 1fr auto}}
 
 .sp-bar{background:#000;color:#fff;text-align:center;font-size:.9rem;padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
 .sp-bar-pill{display:inline-block;border:1.5px solid var(--tp-gold);color:var(--tp-gold);border-radius:300px;padding:1px 10px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}
@@ -561,7 +577,7 @@ a.sp-g:hover{border-color:var(--tp-gold)}
 <p>Must be 21+ to wager.</p>
 <p>Updated Dec 06, 2026</p></div>
 </main></div>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Horseshoe Indianapolis Picks Today | Free Picks Every Race | TracksideProfits", "url": "https://www.tracksideprofits.com/horseshoe-indianapolis-picks", "description": "Free Horseshoe Indianapolis picks today: a top pick for every race, value plays with minimum odds and the Best Bet of the card. Our latest Horseshoe Indianapolis picks are from Friday, November 13, 2026; the next card posts here as soon as it is out.", "inLanguage": "en-US", "datePublished": "2026-11-12", "dateModified": "2026-12-06T04:05", "about": {"@type": "Place", "name": "Horseshoe Indianapolis", "address": {"@type": "PostalAddress", "addressRegion": "IN"}}, "publisher": {"@type": "Organization", "name": "TracksideProfits", "url": "https://www.tracksideprofits.com", "logo": "https://picks.tracksideprofits.com/media/favicon-512.png", "sameAs": ["https://www.youtube.com/@TracksideProfits"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Horse Racing Picks Today", "item": "https://www.tracksideprofits.com/todays-picks"}, {"@type": "ListItem", "position": 2, "name": "Horseshoe Indianapolis Picks", "item": "https://www.tracksideprofits.com/horseshoe-indianapolis-picks"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are these Horseshoe Indianapolis picks free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every Horseshoe Indianapolis card gets a free top pick for every race, a value play with the minimum odds worth taking, and the Best Bet of the day. Trackside Edge members also get the top three in every race with win estimates, pace notes, confidence ratings and multi-race tickets."}}, {"@type": "Question", "name": "When are Horseshoe Indianapolis picks posted?", "acceptedAnswer": {"@type": "Answer", "text": "Our Horseshoe Indianapolis picks go up before the card, once entries are out, usually a day or more ahead. This page always shows the current or next Horseshoe Indianapolis card, and every past card stays in the archive below."}}, {"@type": "Question", "name": "How are the Horseshoe Indianapolis picks made?", "acceptedAnswer": {"@type": "Answer", "text": "Every horse is rated through the TracksideProfits handicapping process: speed figures, current form and the likely pace first, then trainer and jockey, distance and surface fit and pedigree, then class, layoffs and workouts."}}, {"@type": "Question", "name": "What does \"Bet at 6-1 or higher\" mean on a value play?", "acceptedAnswer": {"@type": "Answer", "text": "It is the lowest price at which the value play is worth a bet based on our win estimate. If the horse is shorter than that at post time, the value is gone."}}, {"@type": "Question", "name": "What if one of the picks scratches?", "acceptedAnswer": {"@type": "Answer", "text": "Move to the next pick in that race. Picks are made before scratches and late changes, so always check the final field before you bet."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Horseshoe Indianapolis Picks Today | Free Picks Every Race | TracksideProfits", "url": "https://www.tracksideprofits.com/horseshoe-indianapolis-picks", "description": "Free Horseshoe Indianapolis picks today: a top pick for every race, value plays with minimum odds and the Best Bet of the card. Our latest Horseshoe Indianapolis picks are from Friday, November 13, 2026; the next card posts here as soon as it is out.", "inLanguage": "en-US", "datePublished": "2026-11-12", "dateModified": "2026-12-06T05:02", "about": {"@type": "Place", "name": "Horseshoe Indianapolis", "address": {"@type": "PostalAddress", "addressRegion": "IN"}}, "publisher": {"@type": "Organization", "name": "TracksideProfits", "url": "https://www.tracksideprofits.com", "logo": "https://picks.tracksideprofits.com/media/favicon-512.png", "sameAs": ["https://www.youtube.com/@TracksideProfits"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Horse Racing Picks Today", "item": "https://www.tracksideprofits.com/todays-picks"}, {"@type": "ListItem", "position": 2, "name": "Horseshoe Indianapolis Picks", "item": "https://www.tracksideprofits.com/horseshoe-indianapolis-picks"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are these Horseshoe Indianapolis picks free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every Horseshoe Indianapolis card gets a free top pick for every race, a value play with the minimum odds worth taking, and the Best Bet of the day. Trackside Edge members also get the top three in every race with win estimates, pace notes, confidence ratings and multi-race tickets."}}, {"@type": "Question", "name": "When are Horseshoe Indianapolis picks posted?", "acceptedAnswer": {"@type": "Answer", "text": "Our Horseshoe Indianapolis picks go up before the card, once entries are out, usually a day or more ahead. This page always shows the current or next Horseshoe Indianapolis card, and every past card stays in the archive below."}}, {"@type": "Question", "name": "How are the Horseshoe Indianapolis picks made?", "acceptedAnswer": {"@type": "Answer", "text": "Every horse is rated through the TracksideProfits handicapping process: speed figures, current form and the likely pace first, then trainer and jockey, distance and surface fit and pedigree, then class, layoffs and workouts."}}, {"@type": "Question", "name": "What does \"Bet at 6-1 or higher\" mean on a value play?", "acceptedAnswer": {"@type": "Answer", "text": "It is the lowest price at which the value play is worth a bet based on our win estimate. If the horse is shorter than that at post time, the value is gone."}}, {"@type": "Question", "name": "What if one of the picks scratches?", "acceptedAnswer": {"@type": "Answer", "text": "Move to the next pick in that race. Picks are made before scratches and late changes, so always check the final field before you bet."}}]}]}</script>
 <script>
 (function(){var root=document.currentScript?document.currentScript.closest('.tp-picks'):null;root=root||document.querySelector('.tp-picks');if(!root)return;
 var btns=root.querySelectorAll('.tp-day'),blocks=root.querySelectorAll('.tp-dayblock');
