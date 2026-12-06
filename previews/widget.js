@@ -57,7 +57,12 @@
   }
   function run(){
     var hosts=[].slice.call(document.querySelectorAll("[data-tp-previews]"));
-    var onBlog=/^\/blog\/?$/.test(location.pathname);
+    var onBlog=/^\/blog\/?$/.test(location.pathname) && !/[?&](category|tag)=/.test(location.search);
+    /* Race previews are blog posts too (category "Race Previews"); they show in the block above, so keep them out of the
+       regular post grid. Category/tag pages are left alone. */
+    if(onBlog && !document.getElementById("tpv-hide")){var hs=document.createElement("style"); hs.id="tpv-hide";
+      hs.textContent="article.category-race-previews.blog-item,article.category-race-previews.blog-basic-grid--container{display:none!important}";
+      (document.head||document.documentElement).appendChild(hs);}
     if(!hosts.length && !onBlog) return;
     fetch(BASE+"feed.json?v="+Math.floor(Date.now()/600000)).then(function(r){return r.json();}).then(function(f){
       var all=(f.all&&f.all.length)?f.all:(f.upcoming&&f.upcoming.length?f.upcoming:f.recent||[]);
