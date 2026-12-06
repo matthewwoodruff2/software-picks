@@ -38,7 +38,7 @@
       '<button type="button" class="tpv-nav tpv-next" aria-label="Earlier race previews" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div></section>';
   }
   function blogCards(items){
-    return items.map(function(i){return '<a class="tpv-c" href="'+esc(i.url)+'"><span class="tpv-img">'+(i.image?'<img src="'+esc(i.image)+'"'+(i.pos?' style="object-position:'+esc(i.pos)+'"':'')+' alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\''+esc(i.card||"")+'\'">':'')+'</span>'+
+    return items.map(function(i){return '<a class="tpv-c" href="'+esc(i.url)+'"><span class="tpv-img">'+(i.image?'<img src="'+esc(i.image)+'"'+(i.pos?' style="object-position:'+esc(i.pos)+'"':'')+' alt="'+esc(i.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\''+esc(i.card||"")+'\'">':'')+'</span>'+
         '<span class="tpv-d"><b>Race preview</b> &middot; '+esc(i.date_label)+' &middot; '+esc(i.track)+'</span><span class="tpv-t">'+esc(i.title)+'</span>'+
         (i.description?'<span class="tpv-x">'+esc(i.description)+'</span>':'')+'<span class="tpv-m">Read the preview</span></a>';}).join("");
   }
