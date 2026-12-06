@@ -80,11 +80,19 @@
     next.addEventListener("click", function () { page++; show(); });
     box.appendChild(prev); box.appendChild(next); window.addEventListener("resize", place); show();
   };
+  /* Hide the homepage blog cards until the filtered list (no race previews) is in, so previews never flash in. */
+  (function () {
+    var st = document.createElement("style");
+    st.textContent = "[data-te-latest-posts]:not([data-tp-ready]) .te-posts{visibility:hidden}";
+    (document.head || document.documentElement).appendChild(st);
+    setTimeout(function () { var b = document.querySelector("[data-te-latest-posts]"); if (b) b.setAttribute("data-tp-ready", "1"); }, 6000);
+  })();
   function blogPager() {
-    var box = document.querySelector("[data-te-latest-posts]"); if (!box || box.getAttribute("data-tp-pg")) return;
-    var tries = 0;
+    var box = document.querySelector("[data-te-latest-posts]"); if (!box || box.getAttribute("data-tp-pg") || box.getAttribute("data-tp-busy")) return;
+    box.setAttribute("data-tp-busy", "1");
+    var tries = 0, ready = function () { box.setAttribute("data-tp-ready", "1"); };
     (function wait() {
-      if (!box.querySelector(".te-post")) { if (tries++ < 40) setTimeout(wait, 250); return; }
+      if (!box.querySelector(".te-post")) { if (tries++ < 40) setTimeout(wait, 250); else ready(); return; }
       /* Race previews are blog posts too (category "Race Previews") but have their own section, so leave them out here.
          Walk up to 4 pages of the blog feed to collect 12 regular posts. */
       var got = [];
@@ -98,7 +106,7 @@
       }
       page("/blog?format=json", 1).then(function () {
         var it = got.slice(0, 12), M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-        if (!it.length) return;
+        if (!it.length) { ready(); return; }
         var render = function (xs) {
           return '<div class="te-posts">' + xs.map(function (p) {
             var d = new Date(p.publishOn || p.addedOn || 0), img = p.assetUrl ? (p.assetUrl + "?format=750w") : "";
@@ -108,9 +116,9 @@
               "</span><strong>" + esc(t.textContent) + "</strong></span></a>";
           }).join("") + "</div>";
         };
-        if (it.length <= 3) { box.innerHTML = render(it); return; }
-        window.TPPager(box, it, render);
-      }).catch(function () {});
+        if (it.length <= 3) box.innerHTML = render(it); else window.TPPager(box, it, render);
+        ready();
+      }).catch(ready);
     })();
   }
 
