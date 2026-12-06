@@ -558,4 +558,11 @@ else{msg.className='tp-lab-msg err';msg.textContent='That didn\'t go through. Ch
 var days=[].map.call(btns,function(b){return b.dataset.day});var pick=days.filter(function(d){return d>=iso})[0]||days[days.length-1];if(pick)show(pick);
 btns.forEach(function(b){if(!b.dataset.short)return;b.textContent=b.dataset.day===iso?'Today':b.dataset.short});
 blocks.forEach(function(x){var h=x.querySelector('.tp-dayhead');if(h&&x.dataset.day!==iso)h.innerHTML=h.innerHTML.replace(/^Today(&rsquo;|’)s horse racing picks/,'Horse racing picks')});})();
+
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#tp-"]');if(!a)return;
+var t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;ev.preventDefault();
+var d=t.closest('details');if(d&&!d.open)d.open=true;var y=t.getBoundingClientRect().top+window.pageYOffset-90;
+window.scrollTo({top:y,behavior:'smooth'});});
+if(location.hash&&location.hash.indexOf('#tp-')===0&&history.replaceState){var t0=document.getElementById(location.hash.slice(1));
+if(t0)setTimeout(function(){window.scrollTo(0,t0.getBoundingClientRect().top+window.pageYOffset-90)},50);history.replaceState(null,'',location.pathname+location.search);}
 </script></div></body></html>
