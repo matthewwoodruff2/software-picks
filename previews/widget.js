@@ -42,8 +42,8 @@
         '<span class="tpv-d"><b>Race preview</b> &middot; '+esc(i.date_label)+' &middot; '+esc(i.track)+'</span><span class="tpv-t">'+esc(i.title)+'</span>'+
         (i.description?'<span class="tpv-x">'+esc(i.description)+'</span>':'')+'<span class="tpv-m">Read the preview</span></a>';}).join("");
   }
-  function pager(root, all){
-    var g=root.querySelector(".tpv-g"), prev=root.querySelector(".tpv-prev"), next=root.querySelector(".tpv-next"), page=0, per=3;
+  function pager(root, all, per){
+    var g=root.querySelector(".tpv-g"), prev=root.querySelector(".tpv-prev"), next=root.querySelector(".tpv-next"), page=0; per=per||3;
     function place(){var im=g.querySelector(".tpv-img"); var y=im?im.offsetTop+im.offsetHeight/2:120; prev.style.top=next.style.top=y+"px";}
     function show(){
       g.innerHTML=blogCards(all.slice(page*per,page*per+per));
@@ -63,7 +63,9 @@
        regular post grid. Category/tag pages are left alone. */
     /* Only the automated previews (slug ends "-picks-YYYY-MM-DD"); Tom's own posts in the category stay in the grid. */
     if((onBlog||onPrevCat) && !document.getElementById("tpv-hide")){var hs=document.createElement("style"); hs.id="tpv-hide";
-      hs.textContent="article.category-race-previews.blog-item:has(a[href*=\"-picks-20\"]){display:none!important}";
+      hs.textContent="article.category-race-previews.blog-item:has(a[href*=\"-picks-20\"]){display:none!important}"+
+        /* Race Previews page: the previews block replaces the regular post list entirely. */
+        (onPrevCat?".blog-basic-grid,.blog-list,.blog-side-by-side-wrapper,.blog-alternating-side-by-side-wrapper,.blog-single-column,.blog-masonry,.blog-list-pagination{display:none!important}.tpv{border-bottom:0!important}":"");
       (document.head||document.documentElement).appendChild(hs);}
     if(!hosts.length && !onBlog && !onPrevCat) return;
     fetch(BASE+"feed.json?v="+Math.floor(Date.now()/600000)).then(function(r){return r.json();}).then(function(f){
@@ -75,7 +77,7 @@
         var n=0;(function pg(){if(window.TPPager){window.TPPager(t,all,cards);}else if(n++<40){setTimeout(pg,250);}})();});
       if((onBlog||onPrevCat) && !document.querySelector(".tpv")){
         var list=document.querySelector(".blog-list, .blog-basic-grid, .blog-side-by-side-wrapper, .blog-alternating-side-by-side-wrapper, .blog-single-column, .blog-masonry");
-        if(list){var d=document.createElement("div"); d.innerHTML=blogBlock(); if(onPrevCat){var al=d.querySelector(".tpv-all"); if(al) al.remove(); var h2=d.querySelector(".tpv h2"); if(h2) h2.textContent="Race Previews";} list.parentNode.insertBefore(d,list); pager(d,all);
+        if(list){var d=document.createElement("div"); d.innerHTML=blogBlock(); if(onPrevCat){var al=d.querySelector(".tpv-all"); if(al) al.remove(); var h2=d.querySelector(".tpv h2"); if(h2) h2.textContent="Race Previews";} list.parentNode.insertBefore(d,list); pager(d,all,onPrevCat?6:3);
           /* Matching header for the regular post grid below (same look as the previews header). */
           var hl=document.createElement("div");
           hl.innerHTML='<style>.tpv.tpv-hl{border-bottom:0;margin:0;padding-bottom:0}.tpv-hl .tpv-head{margin-bottom:8px}</style>'+
