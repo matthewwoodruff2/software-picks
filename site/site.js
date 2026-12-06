@@ -85,9 +85,21 @@
     var tries = 0;
     (function wait() {
       if (!box.querySelector(".te-post")) { if (tries++ < 40) setTimeout(wait, 250); return; }
-      fetch("/blog?format=json").then(function (r) { return r.json(); }).then(function (j) {
-        var it = (j.items || []).slice(0, 12), M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-        window.TPPager(box, it, function (xs) {
+      /* Race previews are blog posts too (category "Race Previews") but have their own section, so leave them out here.
+         Walk up to 4 pages of the blog feed to collect 12 regular posts. */
+      var got = [];
+      function notPreview(p) { return (p.categories || []).indexOf("Race Previews") < 0; }
+      function page(url, n) {
+        return fetch(url).then(function (r) { return r.json(); }).then(function (j) {
+          got = got.concat((j.items || []).filter(notPreview));
+          var nx = j.pagination && j.pagination.nextPage && j.pagination.nextPageUrl;
+          if (got.length < 12 && nx && n < 4) return page(nx + (nx.indexOf("?") < 0 ? "?" : "&") + "format=json", n + 1);
+        });
+      }
+      page("/blog?format=json", 1).then(function () {
+        var it = got.slice(0, 12), M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+        if (!it.length) return;
+        var render = function (xs) {
           return '<div class="te-posts">' + xs.map(function (p) {
             var d = new Date(p.publishOn || p.addedOn || 0), img = p.assetUrl ? (p.assetUrl + "?format=750w") : "";
             var t = document.createElement("div"); t.innerHTML = String(p.title || "");
@@ -95,7 +107,9 @@
               '></span><span class="te-post-body"><span class="te-post-date">' + M[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear() +
               "</span><strong>" + esc(t.textContent) + "</strong></span></a>";
           }).join("") + "</div>";
-        });
+        };
+        if (it.length <= 3) { box.innerHTML = render(it); return; }
+        window.TPPager(box, it, render);
       }).catch(function () {});
     })();
   }
