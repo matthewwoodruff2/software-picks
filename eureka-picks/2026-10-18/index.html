@@ -469,5 +469,7 @@ fetch('https://app.kit.com/forms/'+lf.dataset.kitForm+'/subscriptions',{method:'
 if(j&&j.status==='success'){msg.className='tp-lab-msg ok';msg.textContent='You\'re in! Your first plays arrive Friday.';lf.reset();}
 else{msg.className='tp-lab-msg err';msg.textContent='That didn\'t go through. Check your email address and try again.';}
 }).catch(function(){msg.className='tp-lab-msg err';msg.textContent='Connection problem. Try again in a moment.';}).then(function(){btn.disabled=false});});});
-var days=[].map.call(btns,function(b){return b.dataset.day});var pick=days.filter(function(d){return d>=iso})[0]||days[days.length-1];if(pick)show(pick);})();
+var days=[].map.call(btns,function(b){return b.dataset.day});var pick=days.filter(function(d){return d>=iso})[0]||days[days.length-1];if(pick)show(pick);
+btns.forEach(function(b){if(!b.dataset.short)return;b.textContent=b.dataset.day===iso?'Today':b.dataset.short});
+blocks.forEach(function(x){var h=x.querySelector('.tp-dayhead');if(h&&x.dataset.day!==iso)h.innerHTML=h.innerHTML.replace(/^Today(&rsquo;|’)s horse racing picks/,'Horse racing picks')});})();
 </script></div></body></html>
