@@ -74,6 +74,24 @@
 .tp-pk-win{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1}
 .tp-pk-pct .tp-fair{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1;padding-top:6px;border-top:1px dashed var(--tp-line);min-width:84px}
 .tp-pk-pct .tp-fair b{font-size:.95rem;color:var(--tp-ink)}
+.tp-cps{display:flex;flex-direction:column;gap:8px}
+.tp-cp-lbl{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tp-muted);margin-top:4px}
+.tp-cp{border:1px solid var(--tp-line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.tp-cp-top{border:1.5px solid var(--tp-gold);background:#fffbea}
+.tp-cp-top .tp-pk-name{font-size:1.15rem}
+.tp-cp-h{display:flex;align-items:center;gap:10px;min-width:0}
+.tp-cp-n{display:flex;flex-direction:column;min-width:0}
+.tp-odds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--tp-line);border-radius:8px;background:#fff;overflow:hidden}
+.tp-odds div{display:flex;flex-direction:column;align-items:center;padding:6px 4px;text-align:center}
+.tp-odds div+div{border-left:1px solid var(--tp-line)}
+.tp-odds small{font-size:.64rem;text-transform:uppercase;letter-spacing:.04em;color:var(--tp-muted);line-height:1.15}
+.tp-odds b{font-size:1.02rem;font-variant-numeric:tabular-nums;line-height:1.25}
+.tp-cp-top .tp-odds div:nth-child(2) b{color:var(--tp-gold-dk)}
+.tp-cp-a{margin:0;font-size:.92rem;line-height:1.5;color:#333}
+.tp-cp-a b{color:var(--tp-ink)}
+@media (min-width:700px){.tp-cp{display:grid;grid-template-columns:minmax(0,1fr) 300px;align-items:center;gap:8px 14px}.tp-cp-a{grid-column:1/-1}}
+.tx-in-card{grid-column:1/-1;background:var(--tp-paper);border:1px solid var(--tp-line);border-radius:10px;padding:0 18px 18px}
+.tx-in-card .tx-sec:first-child{border-top:0}
 .tp-list-full .tp-pick{align-items:start;padding:12px 0}
 .tp-list-full .tp-pick .tp-cloth{margin-top:2px}
 .tp-pk-note{display:block;grid-column:1/-1;margin-top:-2px;font-size:.9rem;line-height:1.5;color:#333}
