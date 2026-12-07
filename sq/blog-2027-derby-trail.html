@@ -1,0 +1,457 @@
+<!-- TP BLOG 2027-derby-trail-five-to-watch -->
+<style>
+#tpb{--g:#D4AF37;--gd:#8A6D12;--k:#0B0B0B;--ink:#1C1C1C;--mu:#555;--ln:rgba(0,0,0,.12);--bg2:#F4F2EC;
+  font-family:var(--body-font-font-family,"Roboto"),Roboto,"Helvetica Neue",Arial,sans-serif;color:#111;font-size:19px;line-height:1.7;max-width:780px;margin:0 auto;-webkit-font-smoothing:antialiased}
+#tpb *,#tpb *::before,#tpb *::after{box-sizing:border-box}
+#tpb :where(h1,h2,h3,p,ul,ol,li,figure,figcaption,table,blockquote){margin:0;padding:0}
+#tpb :where(h2,h3){font-family:inherit;color:#0B0B0B;letter-spacing:-.02em;line-height:1.15}
+#tpb a{color:inherit}
+#tpb p{margin:0 0 1.1em}
+#tpb p a,#tpb .cap a{text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#tpb h2{font-size:clamp(28px,4vw,38px);font-weight:800;text-transform:uppercase;margin:0 0 .6em;scroll-margin-top:130px}
+#tpb h3{font-size:22px;font-weight:700;margin:1.4em 0 .4em}
+#tpb strong{font-weight:700}
+#tpb .kick{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin:0 0 10px;line-height:1.3}
+#tpb .kick::before{content:"";width:28px;height:3px;background:var(--g);flex:none}
+#tpb .cap{font-size:15px;color:var(--mu);margin:10px 0 0;line-height:1.5}
+/* hero */
+#tpb .rc{background:#0B0B0B radial-gradient(ellipse 60% 80% at 0% 100%,rgba(212,175,55,.10),rgba(212,175,55,0) 70%);color:#fff;overflow:hidden;border-top:6px solid var(--g);margin-bottom:0}
+#tpb .rc-eyebrow{display:block;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--g);margin-bottom:12px}
+#tpb h1.rc-title{font-family:inherit;font-size:clamp(36px,5.6vw,68px);font-weight:800;line-height:1.02;text-transform:uppercase;letter-spacing:-.02em;color:#fff;margin:0}
+#tpb .rc-title span{color:var(--g)}
+#tpb .rc-sub{color:#D9D9D9;font-size:clamp(17px,1.7vw,19px);line-height:1.55;max-width:600px;margin:18px 0 0}
+#tpb .by{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:18px 0 0;font-size:15px;color:#BDBDBD}
+#tpb .by a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#tpb .by span:not(:first-child)::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--g);margin-right:8px;vertical-align:middle}
+#tpb .rc-photo{margin:0;border-radius:12px;overflow:hidden;position:relative}
+#tpb .rc-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:55% 45%;border-radius:12px;border:1px solid rgba(212,175,55,.45);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+#tpb .rc-photo figcaption{font-size:13px;color:#A9A9A9;margin-top:8px;line-height:1.4}
+#tpb .rc-facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03)}
+#tpb .rc-facts div{padding:18px;border-right:1px solid rgba(255,255,255,.14)}
+#tpb .rc-facts div:last-child{border-right:0}
+#tpb .rc-facts b{display:block;font-size:21px;color:#fff;line-height:1.2}
+#tpb .rc-facts span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#B5B5B5}
+/* short version */
+#tpb .qp{border:1px solid var(--ln);border-top:4px solid var(--k);border-radius:12px;box-shadow:0 22px 44px -30px rgba(0,0,0,.35);padding:26px 28px;background:#fff}
+#tpb .qp-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+#tpb .qp-h b{display:flex;align-items:center;gap:10px;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+#tpb .qp-h b::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px rgba(212,175,55,.2)}
+#tpb .qp-h span{font-size:15px;color:var(--mu)}
+#tpb .qp ul{list-style:none;display:grid;gap:10px;margin:0 0 6px}
+#tpb .qp li{position:relative;padding-left:22px;font-size:18px}
+#tpb .qp li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--g)}
+#tpb .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+#tpb .toc a{font-size:15px;font-weight:500;text-decoration:none;padding:9px 14px;border-radius:300px;border:1px solid var(--ln);background:#fff;transition:border-color .15s,background-color .15s}
+#tpb .toc a:hover{border-color:var(--g);background:#FBF6E5}
+/* bands */
+#tpb .bd-tint{background:#F4F2EC}
+#tpb .bd-white{background:#fff}
+#tpb .bd-dark{background:#0B0B0B radial-gradient(ellipse 70% 60% at 85% 0%,rgba(212,175,55,.13),rgba(212,175,55,0) 70%);color:#E6E6E6}
+#tpb .bd-dark h2,#tpb .bd-dark h3{color:#fff}
+#tpb .bd-dark .kick{color:var(--g)}
+#tpb .bd-dark p a{color:#fff}
+#tpb .bd-dark .cap{color:#A9A9A9}
+/* tables */
+#tpb .tw{overflow-x:auto;margin:18px 0 10px;border:1px solid var(--ln);border-radius:12px;background:#fff;box-shadow:0 20px 40px -32px rgba(0,0,0,.4);-webkit-overflow-scrolling:touch}
+#tpb table{width:100%;border-collapse:collapse;font-size:16px;min-width:640px}
+#tpb th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#D9D9D9;padding:13px 14px;background:#0B0B0B}
+#tpb td{padding:12px 14px;border-bottom:1px solid var(--ln);vertical-align:top}
+#tpb tr:last-child td{border-bottom:0}
+#tpb tbody tr:hover td{background-color:#FBF6E5}
+#tpb td b{font-weight:700}
+#tpb td .sm{font-size:14px;color:var(--mu)}
+#tpb td.dn{color:#A33A2A;font-weight:700;white-space:nowrap}
+#tpb td.win{font-weight:700}
+#tpb .pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:300px;background:#ECECEC;color:#333;vertical-align:1px;white-space:nowrap}
+#tpb .pill.g{background:var(--g);color:#000}
+/* charts */
+#tpb .chart{background:#fff;border:1px solid var(--ln);border-radius:12px;padding:20px 22px 14px;margin:22px auto 8px;box-shadow:0 20px 40px -32px rgba(0,0,0,.4)}
+#tpb .chart.dk{background:rgba(255,255,255,.03);border-color:rgba(212,175,55,.3);box-shadow:none}
+#tpb .ch{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 18px;margin-bottom:12px}
+#tpb .ch b{font-size:15px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+#tpb .chart.dk .ch b{color:#fff}
+#tpb .ch span{font-size:14px;color:var(--mu)}
+#tpb .chart.dk .ch span{color:#A9A9A9}
+#tpb .sv{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#tpb .chart svg{display:block;width:100%;height:auto}
+#tpb .chart svg text{font-family:inherit}
+#tpb .key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#A9A9A9;margin:10px 0 0}
+#tpb .key i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+#tpb .swipe{display:none;font-size:13px;color:var(--g);margin-top:6px}
+/* contender cards */
+#tpb .ctd{border:1px solid var(--ln);border-top:3px solid var(--k);border-radius:12px;background:#fff;padding:24px 26px;margin:30px 0 0;box-shadow:0 18px 36px -30px rgba(0,0,0,.4);scroll-margin-top:130px}
+#tpb .ctd.top{border-top-color:var(--g)}
+#tpb .ctd-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;border-bottom:1px solid var(--ln);padding-bottom:14px;margin-bottom:16px}
+#tpb .ctd-n{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--k);color:var(--g);font-weight:800;font-size:18px;flex:none}
+#tpb .ctd.top .ctd-n{background:var(--g);color:#000}
+#tpb .ctd-h b{font-size:clamp(24px,3vw,30px);font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:1.1}
+#tpb .ctd-h .tagx{margin-left:auto;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gd)}
+#tpb .ctd-g{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+#tpb .ctd-g div{background:var(--bg2);border-radius:10px;padding:10px 12px}
+#tpb .ctd-g em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin-bottom:2px}
+#tpb .ctd-g strong{font-size:16px;line-height:1.3;display:block}
+#tpb .ctd p:last-child{margin-bottom:0}
+#tpb .q{border-left:5px solid var(--g);background:#FBF6E5;border-radius:0 10px 10px 0;padding:14px 18px;margin:18px 0;font-size:17px}
+#tpb .q b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin-bottom:4px}
+#tpb .side{border:1px dashed rgba(0,0,0,.25);border-radius:10px;padding:14px 18px;margin:18px 0 0;font-size:17px;background:#fff}
+#tpb .side b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin-bottom:4px}
+/* stat */
+#tpb .big{display:grid;grid-template-columns:auto 1fr;gap:18px 26px;align-items:center;margin:8px 0 6px}
+#tpb .big .num{font-size:clamp(64px,9vw,104px);font-weight:800;line-height:.9;color:var(--g);letter-spacing:-.03em}
+#tpb .big .num small{font-size:.4em;color:#fff;font-weight:700;margin-left:6px}
+#tpb .big p{margin:0;color:#E6E6E6;font-size:18px}
+#tpb .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 0}
+#tpb .trio div{border:1px solid rgba(212,175,55,.3);border-radius:10px;padding:14px 16px;background:rgba(255,255,255,.03)}
+#tpb .trio b{display:block;font-size:20px;color:#fff;text-transform:uppercase}
+#tpb .trio span{display:block;font-size:15px;color:#BDBDBD;line-height:1.45;margin-top:4px}
+/* watch list */
+#tpb .final{background:rgba(255,255,255,.03);border:1px solid rgba(212,175,55,.3);border-radius:14px;padding:30px clamp(20px,3vw,34px);margin:24px 0 0}
+#tpb .final h3{color:var(--g);margin:0 0 10px;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+#tpb .final ol{list-style:none;display:grid}
+#tpb .final li{display:grid;grid-template-columns:64px 1fr;gap:4px 12px;align-items:baseline;padding:18px 0;border-top:1px solid rgba(255,255,255,.1)}
+#tpb .final li:first-child{border-top:0;padding-top:4px}
+#tpb .final li > span{font-size:44px;line-height:.9;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--g)}
+#tpb .final li b{font-size:clamp(22px,2.6vw,28px);font-weight:800;text-transform:uppercase;color:#fff}
+#tpb .final li small{grid-column:2;font-size:16.5px;color:#C9C9C9;line-height:1.5}
+/* faq, promo, cta, related */
+#tpb details{border-bottom:1px solid var(--ln);padding:16px 0}
+#tpb summary{cursor:pointer;font-size:19px;font-weight:700;list-style:none;position:relative;padding-right:36px}
+#tpb summary::-webkit-details-marker{display:none}
+#tpb summary::after{content:"+";position:absolute;right:4px;top:-2px;font-size:26px;color:var(--gd)}
+#tpb details[open] summary::after{content:"\2212"}
+#tpb details p{margin:10px 0 0;font-size:18px;color:#333}
+#tpb .promo{background:var(--k);color:#fff;border-radius:14px;padding:clamp(24px,3vw,34px);border-top:6px solid var(--g)}
+#tpb .promo .k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:8px}
+#tpb .promo h3{color:#fff;font-size:clamp(24px,3.4vw,30px);text-transform:uppercase;margin:0 0 12px}
+#tpb .promo p{color:#D9D9D9;font-size:17px}
+#tpb .promo ul{list-style:none;display:grid;gap:8px;margin:6px 0 18px}
+#tpb .promo li{position:relative;padding-left:28px;font-size:17px;color:#fff}
+#tpb .promo li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:2.5px solid var(--g);border-bottom:2.5px solid var(--g);transform:rotate(-45deg)}
+#tpb .promo .deal{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 16px;border-radius:10px;background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.45);margin-bottom:18px}
+#tpb .promo .deal b{font-size:26px;color:var(--g);line-height:1}
+#tpb .promo .deal span{font-size:15px;color:#D9D9D9}
+#tpb .promo a.btn{display:inline-block;text-decoration:none;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:14px 22px;border-radius:300px;background:var(--g);color:#000}
+#tpb .cta{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 0}
+#tpb .cta a{display:block;text-decoration:none;border-radius:12px;padding:22px;border:1px solid var(--ln);border-top:3px solid var(--k);background:#fff}
+#tpb .cta b{display:block;font-size:21px;line-height:1.2;margin:6px 0 6px}
+#tpb .cta span{display:block;font-size:16px;opacity:.85;line-height:1.45}
+#tpb .cta em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gd)}
+#tpb .cta i{font-style:normal;display:inline-block;margin-top:12px;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:12px 18px;border-radius:300px;background:var(--g);color:#000}
+#tpb .more{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 0}
+#tpb .more a{display:block;text-decoration:none;border:1px solid var(--ln);border-radius:12px;padding:16px 18px;background:#fff}
+#tpb .more a:hover{border-color:var(--g)}
+#tpb .more em{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gd);margin-bottom:4px}
+#tpb .more b{font-size:17px;line-height:1.3}
+#tpb .fine{font-size:14px;color:#666;line-height:1.55}
+#tpb .fine a{color:#444}
+/* wall-to-wall layout */
+html,body{overflow-x:clip}
+#tpb{width:100vw !important;max-width:none !important;position:relative;left:50%;margin-left:-50vw !important;margin-right:0 !important;overflow:clip}
+#tpb > *{width:100%}
+#tpb > .bd{padding:clamp(56px,7vw,92px) 0;position:relative}
+#tpb .bd > *{width:min(780px,calc(100% - 40px));margin-left:auto !important;margin-right:auto !important}
+#tpb .bd > .tw,#tpb .bd > .chart,#tpb .bd > .final,#tpb .bd > .cta,#tpb .bd > .more,#tpb .bd > .promo,#tpb .bd > .qp,#tpb .bd > .trio{width:min(1000px,calc(100% - 40px))}
+#tpb .bd > :last-child{margin-bottom:0}
+#tpb .bd-white + .bd-white{padding-top:0}
+#tpb > .rc .rc-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:center;padding:clamp(48px,7vw,92px) max(20px,calc((100% - 1180px)/2)) clamp(28px,4vw,44px)}
+#tpb > .rc .rc-facts{padding:0 max(0px,calc((100% - 1180px)/2))}
+#tpb > .bd-q{padding-top:clamp(36px,4vw,52px)}
+.blog-item-top-wrapper{display:none !important}
+#tpb-jump{position:fixed;left:0;right:0;top:0;z-index:9990;background:#0B0B0B;border-bottom:2px solid #D4AF37;transform:translateY(-120%);transition:transform .2s ease;font-family:var(--body-font-font-family,"Roboto"),Roboto,Arial,sans-serif}
+#tpb-jump.on{transform:none}
+#tpb-jump .in{display:flex;gap:6px;overflow-x:auto;padding:9px max(14px,calc((100% - 1000px)/2));scrollbar-width:none}
+#tpb-jump .in::-webkit-scrollbar{display:none}
+#tpb-jump a{flex:0 0 auto;color:#E6E6E6;text-decoration:none;font-size:14px;font-weight:600;padding:7px 12px;border-radius:300px;border:1px solid rgba(255,255,255,.18);white-space:nowrap}
+#tpb-jump a.cur{background:#D4AF37;border-color:#D4AF37;color:#000}
+@media (max-width:900px){#tpb > .rc .rc-top{grid-template-columns:1fr}}
+@media (max-width:640px){
+  #tpb{font-size:18px}
+  #tpb .rc-facts{grid-template-columns:1fr 1fr}
+  #tpb .rc-facts div:nth-child(2){border-right:0}
+  #tpb .rc-facts div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.14)}
+  #tpb .rc-facts b{font-size:18px}
+  #tpb .qp{padding:20px 16px}
+  #tpb .ctd{padding:20px 16px}
+  #tpb .ctd-g{grid-template-columns:1fr 1fr}
+  #tpb .ctd-h .tagx{margin-left:0;flex-basis:100%}
+  #tpb .cta,#tpb .more,#tpb .trio{grid-template-columns:1fr}
+  #tpb .big{grid-template-columns:1fr;gap:8px}
+  #tpb .chart{padding:16px 12px 12px}
+  #tpb .sv svg{min-width:620px}
+  #tpb .swipe{display:block}
+  #tpb .final li{grid-template-columns:48px 1fr}
+  #tpb .final li > span{font-size:34px}
+  #tpb table{font-size:15px}
+  #tpb th,#tpb td{padding:10px 10px}
+}
+</style>
+<div id="tpb">
+<header class="rc">
+  <div class="rc-top">
+    <div>
+      <span class="rc-eyebrow">Road to the Kentucky Derby · Dec. 6, 2026</span>
+      <h1 class="rc-title">5 Horses to Watch on the <span>2027 Derby Trail</span></h1>
+      <p class="rc-sub">Two big Saturdays, two beaten favorites, and five improving 2-year-olds to keep on your radar. None of them is U.S.S. Valor or Hughes, and history says that's the point.</p>
+      <p class="by"><span>By <a href="/about">Tom Woodruff</a>, TracksideProfits</span><span>42 years handicapping</span></p>
+    </div>
+    <figure class="rc-photo">
+      <img src="https://picks.tracksideprofits.com/media/zedan-2027-derby-trail.jpg" width="1155" height="825" decoding="async" fetchpriority="high" alt="Zedan, the $10.5 million Flightline colt trained by Bob Baffert, galloping in the morning">
+      <figcaption>Zedan, the record $10.5 million Flightline colt, in training. Photo: Horsephotos</figcaption>
+    </figure>
+  </div>
+  <div class="rc-facts">
+    <div><b>Sat., May 1, 2027</b><span>Kentucky Derby 153</span></div>
+    <div><b>Dec. 12</b><span>Next points race</span></div>
+    <div><b>9-5</b><span>"All Others" in Pool 2</span></div>
+    <div><b>2 of 42</b><span>Juvenile winners who won the Derby</span></div>
+  </div>
+</header>
+
+<section class="bd bd-tint bd-q">
+  <div class="qp">
+    <div class="qp-h"><b>The short version</b><span>Updated Dec. 6, 2026</span></div>
+    <ul>
+      <li><strong>The favorites lost both big tests.</strong> Coach Pope (2-1) ran 8th in the Kentucky Jockey Club and Nevada (4-5) was 3rd in the Remsen.</li>
+      <li><strong>Five to follow:</strong> Scramjet, Showa, Endrush, Ala Sawab and Lord Mischief. Lord Mischief has the highest ceiling right now.</li>
+      <li><strong>One late name:</strong> Zedan, the $10.5 million colt, just had his first official work.</li>
+      <li><strong>The stat:</strong> only 2 of the 42 Breeders' Cup Juvenile winners before Hughes went on to win the Derby. The last Derby winner hadn't even run by this point last year.</li>
+    </ul>
+    <nav class="toc" aria-label="On this page">
+      <a href="#saturdays">Two big races</a>
+      <a href="#five">The five</a>
+      <a href="#futures">Future Wager odds</a>
+      <a href="#zedan">Zedan</a>
+      <a href="#stat">The stat</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</section>
+
+<section class="bd bd-white">
+  <p class="kick">Last two Saturdays</p>
+  <h2 id="saturdays">Two races, the same message</h2>
+  <p>The Kentucky Jockey Club at Churchill Downs on Nov. 28 belonged to a colt who was nowhere early. <strong>Showa</strong> broke a step slow from the outside post, sat 11 lengths off the leaders after a quarter mile, then came through traffic under Jose Ortiz to beat Fools Rush In by a half-length at 4-1. Coach Pope, the 2-1 favorite, and Staunch at 5-2 were the two we liked most. They finished 8th and 6th.</p>
+  <p>A week later at Belmont Park, the Remsen gave an unbeaten New York-bred his first try against open company and his first race at 1 1/8 miles. <strong>Scramjet</strong> sat right off longshot Okarito, put him away on the far turn and won by 1 1/4 lengths. Covered Option rallied for 2nd, and Nevada, the 4-5 favorite, was a neck behind him in 3rd.</p>
+  <p>Our <a href="/blog/belmont-park-remsen-stakes-picks-2026-12-05">Remsen preview</a> had Scramjet on top, Nevada as the main danger and Covered Option as the price to watch.</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Race</th><th>Betting favorite</th><th>Fav. finished</th><th>Winner</th></tr></thead>
+      <tbody><tr><td><b>Kentucky Jockey Club (G2)</b><br><span class="sm">Nov. 28 · Churchill</span></td><td>Coach Pope <span class="pill">2-1</span></td><td class="dn">8th</td><td class="win">Showa <span class="pill g">4-1</span></td></tr><tr><td><b>Allowance, 1 mile</b><br><span class="sm">Nov. 28 · Churchill</span></td><td>Powerline <span class="pill">1-4</span></td><td class="dn">2nd</td><td class="win">Lord Mischief <span class="pill g">5-2</span></td></tr><tr><td><b>Remsen (G2)</b><br><span class="sm">Dec. 5 · Belmont</span></td><td>Nevada <span class="pill">4-5</span></td><td class="dn">3rd</td><td class="win">Scramjet <span class="pill g">3-1</span></td></tr></tbody>
+    </table>
+  </div>
+  <p class="cap">Odds are final odds. The same day as the Jockey Club, 1-4 favorite Powerline was also beaten by Lord Mischief, one of our five.</p>
+  <p style="margin-top:1.4em">Three races, three beaten favorites. Keep that in mind for the stat at the end.</p>
+</section>
+
+<section class="bd bd-tint">
+  <p class="kick">The watch list</p>
+  <h2 id="five">Five horses to keep an eye on</h2>
+  <p>Here's how the five stack up at a glance, then a closer look at each one.</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Horse</th><th>Record</th><th>Trainer</th><th>Sire</th><th>Pool 2 odds</th></tr></thead>
+      <tbody>
+        <tr><td><b>Scramjet</b></td><td>4-for-4</td><td>Linda Rice</td><td>Uncle Mo</td><td><span class="sm">Not in top 12</span></td></tr>
+        <tr><td><b>Showa</b></td><td>3 wins in 4 starts</td><td>Wesley Ward</td><td>Constitution</td><td>30-1</td></tr>
+        <tr><td><b>Endrush</b></td><td>1-for-1</td><td>Eddie Kenneally</td><td>Curlin</td><td><span class="sm">Not in top 12</span></td></tr>
+        <tr><td><b>Ala Sawab</b></td><td>1 win in 2 starts</td><td>John Sadler</td><td>Flightline</td><td>30-1</td></tr>
+        <tr><td><b>Lord Mischief</b></td><td>2-for-2</td><td>Brad Cox</td><td>Into Mischief</td><td>17-1</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cap">Pool 2 odds are final odds from the Kentucky Derby Future Wager that closed Nov. 29. Scramjet and Endrush weren't among the 12 shortest-priced single horses. Ala Sawab's debut counts as a start: he unseated his rider.</p>
+
+  <article class="ctd" id="scramjet">
+    <div class="ctd-h"><span class="ctd-n">1</span><b>Scramjet</b><span class="tagx">Unbeaten · Remsen winner</span></div>
+    <div class="ctd-g">
+      <div><em>Record</em><strong>4-for-4</strong></div>
+      <div><em>Trainer</em><strong>Linda Rice</strong></div>
+      <div><em>Sire</em><strong>Uncle Mo</strong></div>
+      <div><em>Last start</em><strong>Won Remsen (G2), Dec. 5</strong></div>
+    </div>
+    <p>Before the Remsen, all three of Scramjet's wins had come against fellow New York-breds. Rice originally had him aimed at a state-bred series and only supplemented him to the Remsen after the race lost a couple of key runners. New company, new distance, and he handled both on or near the lead.</p>
+    <p>He's a homebred son of Uncle Mo, the sire of 2016 Derby winner Nyquist. Kendrick Carmouche made it sound easy afterward.</p>
+    <div class="q"><b>Kendrick Carmouche</b>"I was on cruise control the whole race."</div>
+    <p>The question is the margin. He keeps winning, but by just enough, and always on or near the lead. Whether that style holds up against 20 horses and real speed in Louisville is what the winter will tell us. Rice hasn't chosen his next start.</p>
+    <div class="side"><b>Don't give up on Nevada</b>The favorite ran 3rd, and Chad Brown was blunt: "He just didn't fire today." Still, it was only his second start and his first against winners. He's a $1 million son of Uncle Mo out of a Tapit mare, a pedigree built for more ground. One flat December race doesn't end that story.</div>
+  </article>
+
+  <article class="ctd" id="showa">
+    <div class="ctd-h"><span class="ctd-n">2</span><b>Showa</b><span class="tagx">Kentucky Jockey Club winner</span></div>
+    <div class="ctd-g">
+      <div><em>Record</em><strong>3 wins in 4 starts</strong></div>
+      <div><em>Trainer</em><strong>Wesley Ward</strong></div>
+      <div><em>Sire</em><strong>Constitution</strong></div>
+      <div><em>Last start</em><strong>Won KY Jockey Club (G2), Nov. 28</strong></div>
+    </div>
+    <p>The surprise here is the trainer. Wesley Ward is best known for quick 2-year-olds and turf sprinters, and Showa just won a two-turn dirt race at 1 1/16 miles from the back of the field.</p>
+    <p>He's won three straight and is 2-for-2 on dirt. His sire, Constitution, also sired Tiz the Law, who won the Belmont Stakes and ran 2nd in the Kentucky Derby. Showa brought $1 million as a Keeneland September yearling.</p>
+    <p>What stands out is the way he won. A 2-year-old who comes from that far back at a mile and a sixteenth is hinting that he wants more ground, and the Derby is a mile and a quarter.</p>
+    <div class="q"><b>Wesley Ward</b>"This is where they have the Derby at, so everybody's dreaming."</div>
+    <p>He'll winter at Payson Park in Florida. The one knock is the margin: he beat Fools Rush In by a half-length, and the next horse on this list beat Fools Rush In by about four.</p>
+  </article>
+
+  <article class="ctd" id="endrush">
+    <div class="ctd-h"><span class="ctd-n">3</span><b>Endrush</b><span class="tagx">One start, one big clue</span></div>
+    <div class="ctd-g">
+      <div><em>Record</em><strong>1-for-1</strong></div>
+      <div><em>Trainer</em><strong>Eddie Kenneally</strong></div>
+      <div><em>Sire</em><strong>Curlin</strong></div>
+      <div><em>Last start</em><strong>Won maiden, Sept. 10</strong></div>
+    </div>
+    <p>Endrush has run once, going six furlongs at Churchill on Sept. 10. He broke slowly, sat in the middle of the pack, swung out turning for home and ran down the leader at the sixteenth pole to win as the 4-5 favorite for Jose Ortiz. Fools Rush In finished about four lengths behind him that day. Eleven weeks later, Fools Rush In ran 2nd in the Kentucky Jockey Club.</p>
+    <p>The pedigree is why he's on this list. He's by Curlin out of Ender's Sister, a multiple stakes winner by A.P. Indy, and his dam has already produced multiple Grade 1 winner A.P. Indian. Curlin matters for a reason we'll get to in the last section.</p>
+    <p>He hasn't run since September, and as of mid-November he hadn't posted a timed work since Oct. 14, so there's plenty we don't know. But a Curlin colt who beat the future Jockey Club runner-up first time out, while sprinting, is exactly the type who should improve as the races get longer.</p>
+  </article>
+
+  <article class="ctd" id="ala-sawab">
+    <div class="ctd-h"><span class="ctd-n">4</span><b>Ala Sawab</b><span class="tagx">The West Coast sleeper</span></div>
+    <div class="ctd-g">
+      <div><em>Record</em><strong>1 win in 2 starts</strong></div>
+      <div><em>Trainer</em><strong>John Sadler</strong></div>
+      <div><em>Sire</em><strong>Flightline</strong></div>
+      <div><em>Last start</em><strong>Won by 8¼, Nov. 13</strong></div>
+    </div>
+    <p>His career started badly. Sent off at 3-5 in his Del Mar debut in late August, Ala Sawab stumbled leaving the gate and unseated Joel Rosario. A start like that can set a young horse back for months.</p>
+    <p>Instead, he came back sharp. On Oct. 25 he worked five furlongs from the gate in 59.60 seconds, the fastest of 79 horses at the distance that morning. Then on Nov. 13 at Del Mar he led all the way to win a 6½-furlong maiden race by 8¼ lengths.</p>
+    <p>He's from the first crop of Flightline, who retired unbeaten, and his dam, Message, won a stakes race at Del Mar. Sadler isn't rushing him.</p>
+    <div class="q"><b>John Sadler</b>"We always thought he'll be better next year."</div>
+    <p>Even off a single maiden win, bettors made him 30-1 in Future Wager Pool 2, one of the dozen shortest-priced single horses.</p>
+  </article>
+
+  <article class="ctd top" id="lord-mischief">
+    <div class="ctd-h"><span class="ctd-n">5</span><b>Lord Mischief</b><span class="tagx">Highest ceiling right now</span></div>
+    <div class="ctd-g">
+      <div><em>Record</em><strong>2-for-2</strong></div>
+      <div><em>Trainer</em><strong>Brad Cox</strong></div>
+      <div><em>Sire</em><strong>Into Mischief</strong></div>
+      <div><em>Last start</em><strong>Won allowance by 2¾, Nov. 28</strong></div>
+    </div>
+    <p>If we had to pick one of the five with the most upside, it's this colt. He's by Into Mischief, sire of 2020 Derby winner Authentic, out of Lady Kate, a Grade 1-placed stakes winner by Bernardini, which adds stamina to the pedigree. He sold for $3 million at the Fasig-Tipton Saratoga sale.</p>
+    <p>He won his debut sprinting six furlongs at Churchill on Oct. 25. Then, on the same card as the Jockey Club, he stretched out to a mile and beat Powerline, a 1-4 favorite by Flightline, by 2 3/4 lengths. The third horse finished 13 1/2 lengths behind Powerline.</p>
+    <p>Bettors noticed right away. He closed at 17-1 in Future Wager Pool 2, third among single horses behind only U.S.S. Valor and Hughes. That's a top-three price after two starts and no stakes races.</p>
+  </article>
+</section>
+
+<section class="bd bd-dark">
+  <p class="kick">The futures market</p>
+  <h2 id="futures">Where the money went in Pool 2</h2>
+  <p>The second Kentucky Derby Future Wager pool closed Nov. 29. The single biggest betting interest wasn't a horse at all. It was "All Others," the bet on every horse not listed by name.</p>
+  <div class="chart dk">
+    <div class="ch"><b>Future Wager Pool 2: final odds</b><span>Bar length = chance implied by the odds</span></div>
+    <div class="sv"><svg viewBox="0 0 760 356" role="img" aria-label="Final odds in Kentucky Derby Future Wager Pool 2 for the 2027 Derby: All Others 9-5, U.S.S. Valor 7-1, Hughes 10-1, Lord Mischief 17-1, Salahudin 21-1, Powerline 25-1, Nevada 26-1, Zedan 26-1, Ala Sawab 30-1 and Showa 30-1, with the chance each price implies."><text x="138" y="31" text-anchor="end" style="fill:#fff;font-size:15px;font-weight:700">All Others</text><rect x="150" y="16" width="470.0" height="20" rx="4" fill="#5A5A5A"/><text x="630.0" y="31" style="fill:#E6E6E6;font-size:14px;font-weight:700">9-5</text><text x="678.0" y="31" style="fill:#9A9A9A;font-size:13px">35.7%</text><text x="138" y="65" text-anchor="end" style="fill:#BDBDBD;font-size:15px;font-weight:500">U.S.S. Valor</text><rect x="150" y="50" width="164.5" height="20" rx="4" fill="#CFCFCF"/><text x="324.5" y="65" style="fill:#E6E6E6;font-size:14px;font-weight:700">7-1</text><text x="372.5" y="65" style="fill:#9A9A9A;font-size:13px">12.5%</text><text x="138" y="99" text-anchor="end" style="fill:#BDBDBD;font-size:15px;font-weight:500">Hughes</text><rect x="150" y="84" width="119.6" height="20" rx="4" fill="#CFCFCF"/><text x="279.6" y="99" style="fill:#E6E6E6;font-size:14px;font-weight:700">10-1</text><text x="327.6" y="99" style="fill:#9A9A9A;font-size:13px">9.1%</text><text x="138" y="133" text-anchor="end" style="fill:#fff;font-size:15px;font-weight:700">Lord Mischief</text><rect x="150" y="118" width="73.1" height="20" rx="4" fill="#D4AF37"/><text x="233.1" y="133" style="fill:#E6E6E6;font-size:14px;font-weight:700">17-1</text><text x="281.1" y="133" style="fill:#9A9A9A;font-size:13px">5.6%</text><text x="138" y="167" text-anchor="end" style="fill:#BDBDBD;font-size:15px;font-weight:500">Salahudin</text><rect x="150" y="152" width="59.8" height="20" rx="4" fill="#CFCFCF"/><text x="219.8" y="167" style="fill:#E6E6E6;font-size:14px;font-weight:700">21-1</text><text x="267.8" y="167" style="fill:#9A9A9A;font-size:13px">4.5%</text><text x="138" y="201" text-anchor="end" style="fill:#BDBDBD;font-size:15px;font-weight:500">Powerline</text><rect x="150" y="186" width="50.6" height="20" rx="4" fill="#CFCFCF"/><text x="210.6" y="201" style="fill:#E6E6E6;font-size:14px;font-weight:700">25-1</text><text x="258.6" y="201" style="fill:#9A9A9A;font-size:13px">3.8%</text><text x="138" y="235" text-anchor="end" style="fill:#BDBDBD;font-size:15px;font-weight:500">Nevada</text><rect x="150" y="220" width="48.7" height="20" rx="4" fill="#CFCFCF"/><text x="208.7" y="235" style="fill:#E6E6E6;font-size:14px;font-weight:700">26-1</text><text x="256.7" y="235" style="fill:#9A9A9A;font-size:13px">3.7%</text><text x="138" y="269" text-anchor="end" style="fill:#fff;font-size:15px;font-weight:700">Zedan</text><rect x="150" y="254" width="48.7" height="20" rx="4" fill="#B8921F"/><text x="208.7" y="269" style="fill:#E6E6E6;font-size:14px;font-weight:700">26-1</text><text x="256.7" y="269" style="fill:#9A9A9A;font-size:13px">3.7%</text><text x="138" y="303" text-anchor="end" style="fill:#fff;font-size:15px;font-weight:700">Ala Sawab</text><rect x="150" y="288" width="42.5" height="20" rx="4" fill="#D4AF37"/><text x="202.5" y="303" style="fill:#E6E6E6;font-size:14px;font-weight:700">30-1</text><text x="250.5" y="303" style="fill:#9A9A9A;font-size:13px">3.2%</text><text x="138" y="337" text-anchor="end" style="fill:#fff;font-size:15px;font-weight:700">Showa</text><rect x="150" y="322" width="42.5" height="20" rx="4" fill="#D4AF37"/><text x="202.5" y="337" style="fill:#E6E6E6;font-size:14px;font-weight:700">30-1</text><text x="250.5" y="337" style="fill:#9A9A9A;font-size:13px">3.2%</text></svg></div>
+    <div class="key"><span><i style="background:#D4AF37"></i>One of our five</span><span><i style="background:#B8921F"></i>Zedan (late watch)</span><span><i style="background:#5A5A5A"></i>Every horse not listed</span></div>
+    <p class="swipe">Swipe the chart sideways to see it all.</p>
+  </div>
+  <p class="cap">Implied chance = 1 ÷ (odds + 1). It's a rough guide: pari-mutuel prices include the takeout, so the percentages won't add up to 100.</p>
+</section>
+
+<section class="bd bd-white">
+  <p class="kick">One more name</p>
+  <h2 id="zedan">Keep Zedan in your back pocket</h2>
+  <p>Zedan, the Flightline colt who set the OBS April sale record at $10.5 million, posted his first official work on Nov. 20 at Churchill Downs, three furlongs in 36 seconds for Bob Baffert.</p>
+  <div class="q"><b>Bob Baffert</b>"I think we might be able to run him within the next 60 days."</div>
+  <p>A debut in January or February is late for a Derby horse. It isn't as late as it sounds, though, and the next section explains why.</p>
+</section>
+
+<section class="bd bd-dark">
+  <p class="kick">The stat</p>
+  <h2 id="stat">Why December's stars usually aren't May's winners</h2>
+  <div class="big">
+    <div class="num">2<small>of 42</small></div>
+    <p>Before Hughes won it this year, the Breeders' Cup Juvenile had been run 42 times. Only two of those winners went on to win the Kentucky Derby: Street Sense and Nyquist.</p>
+  </div>
+  <div class="chart dk">
+    <div class="ch"><b>Breeders' Cup Juvenile winners, 1984-2025</b><span>Gold = also won the Derby</span></div>
+    <div><svg viewBox="0 0 632 146" role="img" aria-label="The 42 Breeders' Cup Juvenile winners from 1984 through 2025. Two of them, Street Sense and Nyquist, went on to win the Kentucky Derby; the other 40 did not."><circle cx="30" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="74" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="118" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="162" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="206" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="250" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="294" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="338" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="382" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="426" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="470" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="514" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="558" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="602" cy="28" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="30" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="74" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="118" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="162" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="206" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="250" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="294" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="338" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="382" cy="72" r="15" fill="#D4AF37" stroke="#D4AF37"/><text x="382" y="77" text-anchor="middle" style="fill:#000;font-size:12px;font-weight:800">SS</text><circle cx="426" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="470" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="514" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="558" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="602" cy="72" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="30" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="74" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="118" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="162" cy="116" r="15" fill="#D4AF37" stroke="#D4AF37"/><text x="162" y="121" text-anchor="middle" style="fill:#000;font-size:12px;font-weight:800">NY</text><circle cx="206" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="250" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="294" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="338" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="382" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="426" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="470" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="514" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="558" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/><circle cx="602" cy="116" r="15" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.22)"/></svg></div>
+    <div class="key"><span><i style="background:#D4AF37"></i>SS = Street Sense (2006 Juvenile, 2007 Derby)</span><span><i style="background:#D4AF37"></i>NY = Nyquist (2015 Juvenile, 2016 Derby)</span></div>
+  </div>
+  <p style="margin-top:1.4em">Now look at last year. Golden Tempo won the 2026 Kentucky Derby at 23-1, and at this point in 2025 he hadn't even run. He debuted on Dec. 20, 2025, winning a six-furlong maiden race at Fair Grounds, and less than five months later he was wearing the roses. He's by Curlin, the same sire as Endrush.</p>
+  <div class="chart dk">
+    <div class="ch"><b>Golden Tempo: debut to Derby</b><span>2025-26</span></div>
+    <div class="sv"><svg viewBox="0 0 760 226" role="img" aria-label="Golden Tempo timeline: debut win Dec. 20, 2025 at Fair Grounds, Lecomte win Jan. 17, Kentucky Derby win May 2, 2026 at 23-1. 133 days from first start to Derby win."><line x1="60" y1="70" x2="700" y2="70" stroke="rgba(255,255,255,.25)" stroke-width="2"/><line x1="60" y1="70" x2="700" y2="70" stroke="#D4AF37" stroke-width="4" stroke-linecap="round"/><circle cx="60.0" cy="70" r="11" fill="#0B0B0B" stroke="#D4AF37" stroke-width="3"/><text x="60.0" y="40" text-anchor="start" style="fill:#D4AF37;font-size:13px;font-weight:700;letter-spacing:.06em">DEC. 20, 2025</text><text x="60.0" y="104" text-anchor="start" style="fill:#fff;font-size:16px;font-weight:700">Debut win</text><text x="60.0" y="124" text-anchor="start" style="fill:#A9A9A9;font-size:13px">6f maiden, Fair Grounds</text><circle cx="194.7" cy="70" r="7" fill="#0B0B0B" stroke="#D4AF37" stroke-width="3"/><text x="194.7" y="40" text-anchor="middle" style="fill:#D4AF37;font-size:13px;font-weight:700;letter-spacing:.06em">JAN. 17</text><line x1="194.7" y1="80" x2="194.7" y2="134" stroke="rgba(212,175,55,.5)" stroke-width="1.5" stroke-dasharray="3 3"/><text x="194.7" y="150" text-anchor="start" style="fill:#fff;font-size:16px;font-weight:700">Wins Lecomte (G3)</text><text x="194.7" y="170" text-anchor="start" style="fill:#A9A9A9;font-size:13px">1 1/16 miles</text><circle cx="700.0" cy="70" r="11" fill="#D4AF37" stroke="#D4AF37" stroke-width="3"/><text x="700.0" y="40" text-anchor="end" style="fill:#D4AF37;font-size:13px;font-weight:700;letter-spacing:.06em">MAY 2, 2026</text><text x="700.0" y="104" text-anchor="end" style="fill:#fff;font-size:16px;font-weight:700">Wins the Derby</text><text x="700.0" y="124" text-anchor="end" style="fill:#A9A9A9;font-size:13px">at 23-1</text><text x="380.0" y="212" text-anchor="middle" style="fill:#E6E6E6;font-size:15px">133 days from first start to the winner's circle in Louisville</text></svg></div>
+    <p class="swipe">Swipe the chart sideways to see it all.</p>
+  </div>
+  <div class="trio">
+    <div><b>Justify</b><span>2018 Derby winner. Didn't race at 2.</span></div>
+    <div><b>Mage</b><span>2023 Derby winner. Didn't race at 2.</span></div>
+    <div><b>Golden Tempo</b><span>2026 Derby winner. First start Dec. 20 of his 2-year-old year.</span></div>
+  </div>
+  <p style="margin-top:1.6em">So the horses everyone is watching in December usually aren't the ones in the winner's circle in May. They are the ones that get bet, though. The big 2-year-old résumés will be short prices in every prep this winter, while the improving horses behind them get overlooked. The futures market seems to sense it: in Pool 2, "All Others" was the 9-5 favorite.</p>
+  <p>Some of these five will fade, and names we haven't heard yet will show up in January. If history holds, the Derby winner is more likely to come from the horses still improving than from the top of today's list.</p>
+  <div class="final">
+    <h3>The watch list · as of Dec. 6</h3>
+    <ol>
+      <li><span>1</span><b>Scramjet</b><small>Linda Rice · 4-for-4 after the Remsen. Has to prove the front-running style works against a deep field.</small></li>
+      <li><span>2</span><b>Showa</b><small>Wesley Ward · Last-to-first Jockey Club winner who looks like he wants more ground.</small></li>
+      <li><span>3</span><b>Endrush</b><small>Eddie Kenneally · Curlin colt who beat the Jockey Club runner-up by about four lengths in his debut.</small></li>
+      <li><span>4</span><b>Ala Sawab</b><small>John Sadler · Flightline colt, 8¼-length maiden winner, 30-1 in Pool 2.</small></li>
+      <li><span>5</span><b>Lord Mischief</b><small>Brad Cox · 2-for-2, beat a 1-4 favorite, 17-1 in Pool 2. Our pick for highest ceiling.</small></li>
+    </ol>
+  </div>
+  <p class="cap" style="margin-top:14px">Listed in the order we covered them, not a ranking. Late addition to watch: Zedan.</p>
+</section>
+
+<section class="bd bd-white">
+  <p class="kick">Quick answers</p>
+  <h2 id="faq">2027 Kentucky Derby FAQ</h2>
+  <details><summary>When is the 2027 Kentucky Derby?</summary><p>The 153rd Kentucky Derby is Saturday, May 1, 2027, at Churchill Downs in Louisville, Ky., at 1 1/4 miles. Follow the points race and every prep on our <a href="/kentucky-derby/road-to-the-derby">Road to the Kentucky Derby</a> page.</p></details>
+  <details><summary>Who is the favorite for the 2027 Kentucky Derby?</summary><p>U.S.S. Valor was the shortest-priced single horse at 7-1 when Future Wager Pool 2 closed on Nov. 29, ahead of Breeders' Cup Juvenile winner Hughes at 10-1 and Lord Mischief at 17-1. "All Others," the field bet, was the overall favorite at 9-5.</p></details>
+  <details><summary>How often does the Breeders' Cup Juvenile winner win the Kentucky Derby?</summary><p>Rarely. Of the 42 Juvenile winners from 1984 through 2025, only Street Sense (2007) and Nyquist (2016) went on to win the Derby.</p></details>
+  <details><summary>Can a horse that didn't race at 2 win the Kentucky Derby?</summary><p>Yes. Justify (2018) and Mage (2023) both won the Derby without racing at 2, and 2026 winner Golden Tempo made his first start on Dec. 20 of his 2-year-old year.</p></details>
+  <details><summary>Who won the 2026 Remsen and Kentucky Jockey Club?</summary><p>Scramjet won the Remsen at Belmont Park on Dec. 5 by 1 1/4 lengths to stay unbeaten. Showa won the Kentucky Jockey Club at Churchill Downs on Nov. 28 by a half-length. Each earned 10 Kentucky Derby qualifying points.</p></details>
+</section>
+
+<section class="bd bd-tint">
+  <div class="promo">
+    <span class="k">Trackside Edge membership</span>
+    <h3>Every race, every day, all the way to May</h3>
+    <p>Want everything we put out on the road to Louisville and beyond? That's Trackside Edge.</p>
+    <ul>
+      <li>Full-card picks for every track we cover, every day</li>
+      <li>Four hand-picked plays every Friday</li>
+      <li>A Handicapping Blueprint every month</li>
+      <li>Every top pick tracked publicly, win or lose</li>
+    </ul>
+    <div class="deal"><b>$29.99/mo</b><span>Cancel anytime</span></div>
+    <a class="btn" href="/trackside-edge">Join Trackside Edge</a>
+  </div>
+  <div class="cta">
+    <a href="https://www.tracksideprofits.com/horse-racing-wagering-lab"><em>Free by email</em><b>The Wagering Lab</b><span>Big-race cheat sheets, picks and tools for the Derby trail, sent free.</span><i>Join free</i></a>
+    <a href="https://picks.tracksideprofits.com/"><em>Free every day</em><b>Today's free picks</b><span>A top pick for every race and the Best Bet of every card we cover.</span><i>See today's picks</i></a>
+  </div>
+  <div class="more">
+    <a href="/kentucky-derby/road-to-the-derby"><em>Leaderboard</em><b>Road to the Kentucky Derby 2027</b></a>
+    <a href="/blog/top-5-2027-kentucky-derby-contenders"><em>Contenders</em><b>Who can beat Hughes? 5 juveniles to know</b></a>
+    <a href="/blog/belmont-park-remsen-stakes-picks-2026-12-05"><em>Race preview</em><b>Remsen Stakes picks and analysis</b></a>
+  </div>
+</section>
+
+<section class="bd bd-white">
+  <p class="fine">Facts as of Dec. 6, 2026. Results, quotes and odds from Churchill Downs, NYRA, the Kentucky Derby Future Wager, America's Best Racing, Thoroughbred Daily News, BloodHorse and Daily Racing Form. Hero photo: Horsephotos. Odds are final pari-mutuel odds. Please wager responsibly.</p>
+</section>
+</div>
+<script>
+(function () {
+  var art = document.getElementById('tpb'); if (!art) return;
+  var inEditor = window.self !== window.top || /sqs-edit-mode/.test(document.body.className);
+  var toc = art.querySelector('.toc');
+  if (inEditor || !toc || document.getElementById('tpb-jump')) return;
+  var bar = document.createElement('nav'); bar.id = 'tpb-jump'; bar.setAttribute('aria-label', 'Jump to a section');
+  var inner = document.createElement('div'); inner.className = 'in';
+  var links = toc.querySelectorAll('a');
+  for (var i = 0; i < links.length; i++) { var a = document.createElement('a'); a.href = links[i].getAttribute('href'); a.textContent = links[i].textContent; inner.appendChild(a); }
+  bar.appendChild(inner); document.body.appendChild(bar);
+  var items = inner.querySelectorAll('a'), secs = [];
+  for (var k = 0; k < items.length; k++) { var el = document.getElementById(items[k].getAttribute('href').slice(1)); if (el) secs.push([el, items[k]]); }
+  function headerBottom() { var h = document.querySelector('header#header'); if (!h) return 0; var cs = getComputedStyle(h), r = h.getBoundingClientRect(); return ((cs.position === 'fixed' || cs.position === 'sticky') && r.bottom > 0 && r.top <= 0.5) ? Math.round(r.bottom) : 0; }
+  var last = null;
+  function onScroll() {
+    var show = toc.getBoundingClientRect().bottom < 0 && art.getBoundingClientRect().bottom > 200;
+    bar.style.top = headerBottom() + 'px'; bar.classList.toggle('on', show);
+    var cur = null; for (var j = 0; j < secs.length; j++) { if (secs[j][0].getBoundingClientRect().top < 160) cur = secs[j][1]; }
+    if (cur !== last) { if (last) last.classList.remove('cur'); if (cur) { cur.classList.add('cur'); if (show) { inner.scrollLeft = cur.offsetLeft - 20; } } last = cur; }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); window.addEventListener('resize', onScroll); onScroll();
+})();
+</script>
