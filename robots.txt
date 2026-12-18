@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /e/
+Disallow: /p/
+Disallow: /pass/
+Disallow: /fragment.html
+Disallow: /sq/
+Sitemap: https://picks.tracksideprofits.com/sitemap.xml
