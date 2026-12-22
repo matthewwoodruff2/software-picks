@@ -92,7 +92,7 @@
      so the native grid could show as little as one headline. Build the headline grid from the blog's own JSON instead:
      12 newest non-preview posts, "Older posts" loads 12 more. The native grid stays in the HTML (hidden) as a fallback
      and for crawlers; nothing changes on the posts themselves. */
-  function isPreview(i){return (i.categories||[]).indexOf("Race Previews")>=0 && /-picks-20[0-9][0-9]/.test(i.fullUrl||"");}
+  function isPreview(i){return (i.categories||[]).indexOf("Race Previews")>=0 && /-picks-20[0-9][0-9]/.test(i.fullUrl||"") && String(i.body||"").indexOf("TP PREVIEW")>=0;}
   function txt(h){var d=document.createElement("div"); d.innerHTML=String(h||""); return (d.textContent||"").replace(/\s+/g," ").trim();}
   function hdCards(items){
     return items.map(function(i){var dt=new Date(i.publishOn||i.addedOn), lab=(dt.getMonth()+1)+"/"+dt.getDate()+"/"+String(dt.getFullYear()).slice(2), t=txt(i.title);

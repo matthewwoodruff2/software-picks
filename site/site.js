@@ -96,7 +96,8 @@
       /* Race previews are blog posts too (category "Race Previews") but have their own section, so leave them out here.
          Walk up to 4 pages of the blog feed to collect 12 regular posts. */
       var got = [];
-      function notPreview(p) { return !((p.categories || []).indexOf("Race Previews") >= 0 && /-picks-\d{4}-\d\d-\d\d\/?$/.test(p.fullUrl || "")); }
+      /* Automated previews carry a "TP PREVIEW" marker in the body; a hand-written post on a preview URL (e.g. one that replaced the automated version) shows here too. */
+      function notPreview(p) { return !((p.categories || []).indexOf("Race Previews") >= 0 && /-picks-\d{4}-\d\d-\d\d\/?$/.test(p.fullUrl || "") && String(p.body || "").indexOf("TP PREVIEW") >= 0); }
       function page(url, n) {
         return fetch(url).then(function (r) { return r.json(); }).then(function (j) {
           got = got.concat((j.items || []).filter(notPreview));
