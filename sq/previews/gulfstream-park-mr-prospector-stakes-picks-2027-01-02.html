@@ -1,0 +1,303 @@
+<!-- TP PREVIEW gulfstream-park-mr-prospector-stakes-picks-2027-01-02 -->
+<style>
+#tpb{--g:#D4AF37;--gd:#8A6D12;--k:#0B0B0B;--ink:#1C1C1C;--mu:#555;--ln:rgba(0,0,0,.12);--bg2:#F4F2EC;
+  font-family:var(--body-font-font-family,"Roboto"),Roboto,"Helvetica Neue",Arial,sans-serif;color:#111;font-size:19px;line-height:1.7;max-width:780px;margin:0 auto;-webkit-font-smoothing:antialiased}
+#tpb *,#tpb *::before,#tpb *::after{box-sizing:border-box}
+#tpb :where(h2,h3,p,ul,ol,li,figure,figcaption,table){margin:0;padding:0}
+#tpb :where(h2,h3){font-family:inherit;color:#0B0B0B;letter-spacing:-.02em;line-height:1.15}
+#tpb a{color:inherit}
+#tpb p{margin:0 0 1.1em}
+#tpb h2{font-size:clamp(28px,4vw,38px);font-weight:700;text-transform:uppercase;margin:2.2em 0 .7em;scroll-margin-top:90px}
+#tpb h2 small{display:block;font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--gd);margin-bottom:10px}
+#tpb h3{font-size:22px;font-weight:700;margin:1.6em 0 .5em}
+#tpb strong{font-weight:700}
+#tpb .gold{color:var(--gd)}
+
+/* Race card header */
+#tpb .rc{background:var(--k);color:#fff;border-radius:14px;overflow:hidden;border-top:6px solid var(--g);margin-bottom:28px}
+#tpb .rc-top{padding:26px 28px 22px}
+#tpb .rc-eyebrow{display:block;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--g);margin-bottom:10px}
+#tpb .rc-title{font-size:clamp(30px,5vw,44px);font-weight:800;line-height:1.02;text-transform:uppercase;letter-spacing:-.02em;color:#fff}
+#tpb .rc-title span{color:var(--g)}
+#tpb .rc-facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.14)}
+#tpb .rc-facts div{padding:14px 16px;border-right:1px solid rgba(255,255,255,.14)}
+#tpb .rc-facts div:last-child{border-right:0}
+#tpb .rc-facts b{display:block;font-size:19px;color:#fff;line-height:1.2}
+#tpb .rc-facts span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#B5B5B5}
+
+/* Quick picks box */
+#tpb .qp{border:2px solid var(--k);border-radius:14px;padding:24px 26px;margin:0 0 30px;background:#fff}
+#tpb .qp-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+#tpb .qp-h b{font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+#tpb .qp-h span{font-size:15px;color:var(--mu)}
+#tpb .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#tpb .toc a{font-size:14px;font-weight:500;text-decoration:none;padding:7px 12px;border-radius:300px;border:1px solid var(--ln);background:#fff}
+#tpb .toc a:hover{border-color:var(--g)}
+
+/* Figures */
+#tpb figure{margin:28px 0 30px;border:1px solid var(--ln);border-radius:14px;padding:22px 22px 16px;background:#fff}
+#tpb figure.dark{background:var(--k);border-color:var(--k);color:#fff}
+#tpb .fig-k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin-bottom:6px}
+#tpb figure.dark .fig-k{color:var(--g)}
+#tpb .fig-t{display:block;font-size:20px;font-weight:700;line-height:1.25;margin-bottom:14px}
+#tpb figure svg{display:block;width:100%;height:auto}
+#tpb .sv{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#tpb .swipe{display:none;font-size:13px;color:#8A6D12;margin-top:6px}
+#tpb figure.dark .swipe{color:#D4AF37}
+#tpb figcaption{font-size:14px;color:var(--mu);margin-top:10px;line-height:1.5}
+#tpb figure.dark figcaption{color:#B5B5B5}
+
+/* Callouts */
+#tpb blockquote{margin:26px 0;padding:6px 0 6px 22px;border-left:5px solid var(--g);font-size:clamp(22px,3vw,27px);font-weight:700;line-height:1.3;color:#000}
+#tpb .note{border-radius:12px;background:var(--bg2);padding:18px 20px;margin:24px 0;font-size:17px}
+#tpb .note b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gd);margin-bottom:6px}
+
+/* Field table */
+#tpb .tw{overflow-x:auto;margin:20px 0 26px;border:1px solid var(--ln);border-radius:12px}
+#tpb table{width:100%;border-collapse:collapse;font-size:16px;min-width:460px}
+#tpb th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);padding:12px 14px;border-bottom:2px solid var(--k);background:var(--bg2)}
+#tpb td{padding:12px 14px;border-bottom:1px solid var(--ln)}
+#tpb tr:last-child td{border-bottom:0}
+#tpb td:first-child{font-weight:800;width:48px}
+#tpb tr.top td{background:#FBF6E5}
+#tpb tr.top td:nth-child(2){font-weight:700}
+#tpb .tw-races td:first-child{width:auto;white-space:nowrap}
+
+/* Final rankings */
+#tpb .final{background:var(--k);color:#fff;border-radius:14px;padding:28px 26px;margin:28px 0}
+#tpb .final h3{color:#fff;margin:0 0 16px;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+#tpb .final ol{list-style:none;display:grid;gap:12px}
+#tpb .final li{display:flex;gap:14px;align-items:baseline;font-size:20px;font-weight:700;flex-wrap:wrap}
+#tpb .final li span{color:var(--g);font-size:15px;font-weight:800;min-width:26px}
+#tpb .final li small{font-size:15px;font-weight:400;color:#B5B5B5}
+
+/* CTA */
+#tpb .cta{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:34px 0 10px}
+#tpb .cta a{display:block;text-decoration:none;border-radius:14px;padding:22px;border:2px solid var(--k)}
+#tpb .cta a.d{background:var(--k);color:#fff}
+#tpb .cta b{display:block;font-size:20px;line-height:1.2;margin:6px 0 6px}
+#tpb .cta span{display:block;font-size:15px;opacity:.8;line-height:1.45}
+#tpb .cta em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gd)}
+#tpb .cta a.d em{color:var(--g)}
+#tpb .cta i{font-style:normal;display:inline-block;margin-top:12px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:10px 16px;border-radius:300px;background:var(--g);color:#000}
+#tpb .fine{font-size:13px;color:#777;margin-top:22px;line-height:1.5}
+
+@media (max-width:640px){
+  #tpb{font-size:18px}
+  #tpb .rc-facts{grid-template-columns:1fr 1fr}
+  #tpb .rc-facts div:nth-child(2){border-right:0}
+  #tpb .rc-facts div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.14)}
+  #tpb .cta{grid-template-columns:1fr}
+  #tpb figure{padding:18px 14px 12px}
+  #tpb .qp{padding:20px 16px}
+  #tpb .sv svg{min-width:620px}
+  #tpb .swipe{display:block}
+}
+
+
+/* Extra pieces for this post */
+#tpb .glance{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:4px}
+#tpb .glance div{border-radius:10px;background:var(--bg2);padding:12px 14px}
+#tpb .glance div.dk{background:var(--k);color:#fff}
+#tpb .glance b{display:block;font-size:18px;line-height:1.25}
+#tpb .glance span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:4px}
+#tpb .glance div.dk span{color:var(--g)}
+#tpb .promo{border-radius:14px;background:var(--k);color:#fff;padding:28px 26px;margin:30px 0;border-top:6px solid var(--g)}
+#tpb .promo .k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:8px}
+#tpb .promo h3{color:#fff;font-size:clamp(24px,3.4vw,30px);text-transform:uppercase;margin:0 0 12px}
+#tpb .promo p{color:#D9D9D9;font-size:17px}
+#tpb .promo ul{list-style:none;display:grid;gap:8px;margin:6px 0 18px}
+#tpb .promo li{position:relative;padding-left:28px;font-size:17px;color:#fff}
+#tpb .promo li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:2.5px solid var(--g);border-bottom:2.5px solid var(--g);transform:rotate(-45deg)}
+#tpb .promo .deal{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 16px;border-radius:10px;background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.45);margin-bottom:18px}
+#tpb .promo .deal b{font-size:26px;color:var(--g);line-height:1}
+#tpb .promo .deal span{font-size:15px;color:#D9D9D9}
+#tpb .promo a.btn{display:inline-block;text-decoration:none;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:14px 22px;border-radius:300px;background:var(--g);color:#000}
+@media (max-width:640px){#tpb .glance{grid-template-columns:1fr}}
+
+
+/* ===== Wall-to-wall layout for the Squarespace blog ===== */
+html,body{overflow-x:clip}
+#tpb{width:100vw !important;max-width:none !important;position:relative;left:50%;margin-left:-50vw !important;margin-right:0 !important;overflow:hidden}
+#tpb > *{width:min(780px,calc(100% - 40px));margin-left:auto !important;margin-right:auto !important}
+#tpb > figure{width:min(1000px,calc(100% - 40px))}
+#tpb > .qp,#tpb > .cta,#tpb > .final{width:min(1000px,calc(100% - 40px))}
+#tpb > .rc,#tpb > figure.dark,#tpb > .promo{width:100%;border-radius:0}
+#tpb > .rc{margin-top:0;margin-bottom:36px;border-top-width:8px}
+#tpb > .rc .rc-top{padding:clamp(48px,7vw,96px) max(20px,calc((100% - 1000px)/2)) clamp(28px,4vw,44px)}
+#tpb > .rc .rc-title{font-size:clamp(36px,6.4vw,76px)}
+#tpb > .rc .rc-facts{padding:0 max(0px,calc((100% - 1000px)/2))}
+#tpb > figure.dark{padding:clamp(36px,5vw,64px) max(20px,calc((100% - 1000px)/2)) clamp(26px,3vw,36px);margin-top:44px;margin-bottom:44px}
+#tpb > .promo{padding:clamp(40px,6vw,72px) max(20px,calc((100% - 780px)/2));margin-top:48px;margin-bottom:48px;border-top-width:8px}
+#tpb > .fine{margin-bottom:40px !important}
+@media (max-width:640px){
+  #tpb > .rc .rc-facts{padding:0}
+  #tpb > figure.dark{padding-left:16px;padding-right:16px}
+}
+
+
+/* Hide Squarespace's own title + date on this post. Keep the Title field filled in
+   Post Settings: the blog list, homepage and Google still use it. */
+.blog-item-top-wrapper{display:none !important}
+#tpb > .rc{margin-top:0 !important}
+
+
+/* ===== Extras for this post: hero photo, FAQ, video ===== */
+#tpb > .rc .rc-top.has-photo{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+#tpb .rc-photo{margin:0 !important;padding:0 !important;border:0 !important;background:none !important;border-radius:12px;overflow:hidden}
+#tpb .rc-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%;border-radius:12px;border:1px solid rgba(212,175,55,.45)}
+#tpb .rc-dek{color:#D9D9D9;font-size:clamp(16px,1.6vw,19px);line-height:1.55;margin:16px 0 0;max-width:560px}
+#tpb .rc-by{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#B5B5B5}
+#tpb .rc-top.no-photo{display:block}
+#tpb .faq details{border-bottom:1px solid var(--ln);padding:16px 0}
+#tpb .faq summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;position:relative;padding-right:30px}
+#tpb .faq summary::-webkit-details-marker{display:none}
+#tpb .faq summary::after{content:"+";position:absolute;right:4px;top:-2px;font-size:24px;color:var(--gd)}
+#tpb .faq details[open] summary::after{content:"–"}
+#tpb .faq details p{margin:10px 0 0;font-size:17px;color:#333}
+#tpb .vid{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;margin:20px 0 10px}
+#tpb .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (max-width:820px){#tpb > .rc .rc-top.has-photo{grid-template-columns:1fr}#tpb .rc-photo{max-width:560px}}
+
+
+/* contender cards + question boxes */
+#tpb .ctd{border-radius:14px;border:2px solid var(--k);background:#fff;padding:22px 24px;margin:26px 0}
+#tpb .ctd-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;border-bottom:1px solid var(--ln);padding-bottom:12px;margin-bottom:14px}
+#tpb .ctd-h b{font-size:clamp(22px,3vw,28px);font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+#tpb .ctd-h span{font-size:14px;color:var(--mu)}
+#tpb .ctd-g{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#tpb .ctd-g div{background:var(--bg2);border-radius:10px;padding:10px 12px}
+#tpb .ctd-g em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin-bottom:2px}
+#tpb .ctd-g strong{font-size:16px;line-height:1.3}
+#tpb .q{border-left:5px solid var(--g);background:#FBF6E5;border-radius:0 10px 10px 0;padding:14px 18px;margin:20px 0;font-size:17px}
+#tpb .q b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin-bottom:4px}
+@media (max-width:640px){#tpb .ctd-g{grid-template-columns:1fr 1fr}#tpb .ctd{padding:18px 16px}}
+/* honorable mentions table: wider first column */
+#tpb .tw-hm td:first-child{width:auto;white-space:nowrap}
+#tpb .tw-hm table{min-width:620px}
+
+
+/* ===== Remsen post: bands, horse profiles, motion ===== */
+#tpb > .bd{width:100% !important;padding:clamp(52px,7vw,88px) 0;position:relative;margin:0 !important}
+#tpb .bd > *{width:min(780px,calc(100% - 40px));margin-left:auto !important;margin-right:auto !important}
+#tpb .bd > .tw,#tpb .bd > .hp,#tpb .bd > figure,#tpb .bd > .cta,#tpb .bd > .bars,#tpb .bd > .tix,#tpb .bd > .bars-l,#tpb .bd > .wide{width:min(1000px,calc(100% - 40px))}
+#tpb .bd > :last-child{margin-bottom:0}
+#tpb .bd-white{background:#fff}
+#tpb .bd-tint{background:#F4F2EC}
+#tpb .bd-dark{background:#0B0B0B radial-gradient(ellipse 70% 60% at 85% 0%,rgba(212,175,55,.13),rgba(212,175,55,0) 70%);color:#E6E6E6}
+#tpb .bd-dark h2{color:#fff}
+#tpb .bd-dark p{color:#D9D9D9}
+#tpb .bd-dark .cap{color:#A9A9A9}
+#tpb .kick{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin:0 0 10px;line-height:1.3}
+#tpb .kick::before{content:"";width:28px;height:3px;background:var(--g);flex:none}
+#tpb .bd-dark .kick{color:var(--g)}
+#tpb .bd > h2{font-size:clamp(30px,4.2vw,44px);font-weight:800;letter-spacing:-.025em;margin:0 0 .5em}
+#tpb .cap{font-size:15px;color:var(--mu);margin:10px 0 0;line-height:1.5}
+#tpb .rc-photo img{aspect-ratio:1200/637 !important;object-position:50% 50% !important}
+#tpb > .qp{margin-top:0;margin-bottom:0}
+#tpb > .qp + .bd{padding-top:clamp(40px,5vw,60px)}
+
+/* points scale bars */
+#tpb .bars{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:end;height:250px;margin:22px auto 6px;padding:0 4px;border-bottom:2px solid var(--k)}
+#tpb .bars div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+#tpb .bars i{display:block;width:100%;max-width:120px;height:var(--h);border-radius:8px 8px 0 0;background:linear-gradient(180deg,#D4AF37,#B8921F);transform-origin:bottom;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+#tpb .bars b{font-size:26px;font-weight:800;line-height:1;margin-bottom:8px;transition:opacity .5s ease;transition-delay:calc(var(--d,0ms) + 300ms)}
+#tpb .bars.alt i{background:linear-gradient(180deg,#2A2A2A,#0B0B0B)}
+#tpb .bars.alt div:first-child i{background:linear-gradient(180deg,#D4AF37,#B8921F)}
+#tpb .bars-l{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:10px 4px 0;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-align:center;color:var(--mu)}
+#tpb .bars-l span small{display:block;font-weight:400;letter-spacing:0;text-transform:none;font-size:13px}
+#tpb .pre .bars i,#tpb .bars.pre i{transform:scaleY(0)}
+#tpb .bars.pre b{opacity:0}
+
+/* horse profile cards */
+#tpb .hp{border:1px solid var(--ln);border-top:4px solid var(--k);border-radius:12px;background:#fff;box-shadow:0 22px 40px -32px rgba(0,0,0,.5);overflow:hidden;margin:14px auto 28px;scroll-margin-top:90px;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+#tpb .hp.top{border-top-color:var(--g)}
+#tpb .hp.pre{opacity:0;transform:translateY(24px)}
+#tpb .hp-top{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:22px 24px}
+#tpb .sc{width:62px;height:62px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;line-height:1;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+#tpb .sc.p1{background:#D62828;color:#fff}#tpb .sc.p4{background:#F2DC28;color:#000}#tpb .sc.p5{background:#2B8A3E;color:#fff}#tpb .sc.p6{background:#111;color:#F2DC28;box-shadow:inset 0 0 0 2px #F2DC28}#tpb .sc.p8{background:#F5AABE;color:#000}
+#tpb .hp-n h2{margin:0;color:#0B0B0B;display:block;font-size:clamp(26px,3.4vw,34px);font-weight:800;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05}
+#tpb .hp-n span{display:block;font-size:15px;color:var(--mu);margin-top:4px}
+#tpb .role{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:300px;border:2px solid var(--k);white-space:nowrap}
+#tpb .role.g{background:var(--g);border-color:var(--g);color:#000}
+#tpb .role.k{background:var(--k);color:#fff}
+#tpb .hp-st{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);background:var(--bg2)}
+#tpb .hp-st div{padding:14px 18px;border-right:1px solid var(--ln)}
+#tpb .hp-st div:last-child{border-right:0}
+#tpb .hp-st em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gd);margin-bottom:3px}
+#tpb .hp-st strong{font-size:16px;line-height:1.35}
+#tpb .hp-pc{display:grid;grid-template-columns:1fr 1fr}
+#tpb .hp-pc > div{padding:20px 24px}
+#tpb .hp-pc > div + div{border-left:1px solid var(--ln)}
+#tpb .hp-pc h4{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+#tpb .hp-pc .pro h4{color:#1E6B2A}#tpb .hp-pc .con h4{color:#9B2C2C}
+#tpb .hp-pc ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+#tpb .hp-pc li{position:relative;padding-left:26px;font-size:16px;line-height:1.45}
+#tpb .hp-pc .pro li::before{content:"";position:absolute;left:3px;top:.42em;width:11px;height:6px;border-left:2.5px solid #2B8A3E;border-bottom:2.5px solid #2B8A3E;transform:rotate(-45deg)}
+#tpb .hp-pc .con li::before{content:"?";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#FBEBEB;color:#9B2C2C;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+#tpb .hp-last{padding:12px 24px;font-size:14px;color:#444;background:#FBF6E5;border-top:1px solid var(--ln)}
+#tpb .hp-last b{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gd);margin-right:8px}
+
+/* chart motion */
+#tpb .an-line{transition:transform 1s cubic-bezier(.2,.7,.2,1);transform-box:fill-box;transform-origin:left center}
+#tpb .an-dot{transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1);transform-box:fill-box;transform-origin:center}
+#tpb .an-txt{transition:opacity .6s ease}
+#tpb .an-path{transition:stroke-dashoffset 1.6s cubic-bezier(.4,.1,.2,1)}
+#tpb .pre .an-line{transform:scaleX(0)}
+#tpb .pre .an-dot{opacity:0;transform:scale(.2)}
+#tpb .pre .an-txt{opacity:0}
+#tpb .pre .an-path{stroke-dashoffset:var(--len)}
+#tpb .an-dot,#tpb .an-line,#tpb .an-txt{transition-delay:var(--d,0ms)}
+
+/* tickets */
+#tpb .tix{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 6px}
+#tpb .tix div{border-radius:12px;padding:20px 20px 18px;background:#161616;border:1px solid rgba(212,175,55,.35);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+#tpb .tix.pre div{opacity:0;transform:translateY(18px)}
+#tpb .tix em{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:8px}
+#tpb .tix b{display:block;font-size:28px;line-height:1.1;color:#fff}
+#tpb .tix span{display:block;font-size:15px;color:#B5B5B5;margin-top:8px;line-height:1.45}
+#tpb .ped td:first-child{width:auto;white-space:nowrap}
+#tpb .ped table{min-width:640px}
+#tpb .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:300px;white-space:nowrap}
+#tpb .tag.s{background:#E5F4E4;color:#1E6B2A}#tpb .tag.m{background:#F9EEDA;color:#8A5A00}#tpb .tag.x{background:#FBEBEB;color:#9B2C2C}
+#tpb .bd-dark figure.dark{background:rgba(255,255,255,.03);border:1px solid rgba(212,175,55,.3);border-radius:14px;padding:24px 22px 18px;margin:24px auto 18px}
+
+@media (max-width:760px){
+  #tpb .hp-st{grid-template-columns:1fr 1fr}
+  #tpb .hp-st div:nth-child(2){border-right:0}
+  #tpb .hp-st div:nth-child(-n+2){border-bottom:1px solid var(--ln)}
+  #tpb .hp-pc{grid-template-columns:1fr}
+  #tpb .hp-pc > div + div{border-left:0;border-top:1px solid var(--ln)}
+  #tpb .hp-top{grid-template-columns:auto 1fr;padding:18px 16px}
+  #tpb .role{grid-column:1 / -1;justify-self:start}
+  #tpb .tix{grid-template-columns:1fr}
+  #tpb .bars{height:200px;gap:8px}
+  #tpb .bars-l{gap:8px;font-size:11px}
+  #tpb .bars b{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){#tpb .pre *, #tpb .pre{transition:none !important}}
+
+
+/* Malibu post: saddlecloths + pace rows */
+#tpb .sc.p2{background:#fff;color:#000;box-shadow:inset 0 0 0 2px #0B0B0B}
+#tpb .sc.p13{background:#6B4226;color:#fff}
+#tpb .sc.p12{background:#9BCF3C;color:#000}
+</style>
+<article id="tpb"><div class="rc"><div class="rc-top has-photo"><div><span class="rc-eyebrow">Gulfstream Park · Saturday, Jan 2 · Race 10</span><div class="rc-title">Mr. Prospector Stakes Picks: <span>Improving High Camp Gets His Shot</span></div><p class="rc-dek">An improving 4-year-old who just ran 2nd in a stakes at Laurel. A 7-year-old who has won 6 of his 17 starts. A Dale Romans sprinter fresh off a win at Churchill Downs. Ten runners, seven furlongs and a Grade 3 with no clear leader.</p><div class="rc-by"><span>By Tom &middot; TracksideProfits</span><span>5 min read</span></div></div><figure class="rc-photo"><img src="https://picks.tracksideprofits.com/media/pv27-gaffalione-pegasus.jpg" alt="Tyler Gaffalione celebrating aboard Skippylongstocking at Gulfstream Park" loading="eager" style="object-position:60% 35%"></figure></div><div class="rc-facts"><div><b>Sat., Jan. 2</b><span>Race 10 &middot; 4:48 local</span></div><div><b>7 furlongs</b><span>Dirt &middot; 41-year-old</span></div><div><b>$150,000</b><span>Purse</span></div><div><b>10 starters</b><span>Gulfstream Park</span></div></div></div><div class="qp"><div class="qp-h"><b>My Mr. Prospector Picks in 30 Seconds</b><span>Picks as of Dec. 29, 2026</span></div><div class="glance"><div class="dk"><span>Top pick</span><b>#4 High Camp. Ran 2nd in the City of Laurel Stakes last time, beaten 1¾ lengths, and has run faster in each of his last three starts.</b></div><div><span>The danger</span><b>#8 Playmea Tune. Dug in to win at Woodbine on Dec 6 and has won 6 of his 17 starts.</b></div><div><span>The pace</span><b>Not much speed: Boardwalk Jack is the likeliest leader.</b></div><div><span>Price to watch</span><b>#1 My Mitole. His Nov 21 win here is as fast as anyone in this field has run lately.</b></div><div><span>The bet</span><b>Win on #4 High Camp; use #8 Playmea Tune and #10 Keep It Easy underneath.</b></div></div><nav class="toc" aria-label="Jump to a section"><a href="#field">The field</a><a href="#figures">Speed figures</a><a href="#pace">Pace</a><a href="#high-camp">High Camp</a><a href="#playmea-tune">Playmea Tune</a><a href="#keep-it-easy">Keep It Easy</a><a href="#my-mitole">My Mitole</a><a href="#boardwalk-jack">Boardwalk Jack</a><a href="#bets">How I'm betting it</a><a href="#faq">FAQ</a></nav></div><section class="bd bd-white" aria-label="The field"><p class="kick">Gulfstream Park &middot; Saturday, Jan. 2</p><h2 id="field">The Mr. Prospector Stakes Field</h2><p>The Mr. Prospector is a Grade 3 at seven furlongs on the dirt for 4-year-olds and up, and this year&#x27;s 10 come from all over: Gulfstream, Woodbine, Churchill Downs, Laurel, Keeneland, Belmont and Delaware Park. Morning lines weren&#x27;t in my data when I wrote this, so check the odds on race day.</p><p>What decides this race is the pace, or the lack of it. Our ratings see a pace vacuum: Boardwalk Jack is the likeliest leader, and he has usually sat a length or two off the early pace. A slow pace helps horses near the front and can leave a deep closer with too much to do.</p><p>Here&#x27;s how I see it. High Camp is the improver, Playmea Tune is the most proven, and Keep It Easy has the freshest win. I&#x27;ll side with the improver, with one caveat about how he runs.</p><h3 style="margin-top:44px">The 2027 Mr. Prospector field</h3><div class="tw"><table><thead><tr><th>#</th><th>Horse</th><th>Trainer</th><th>Jockey</th><th>ML</th><th>Record</th></tr></thead><tbody><tr><td>1</td><td>My Mitole</td><td>Joseph Orseno</td><td>D. Herrera</td><td></td><td>20: 4-2-5</td></tr><tr><td>2</td><td>Fire Pit</td><td>Guadalupe Preciado</td><td>P. Lopez</td><td></td><td>23: 6-3-3</td></tr><tr><td>3</td><td>Boardwalk Jack</td><td>Eddie Owens Jr</td><td>J. Vargas Jr</td><td></td><td>9: 3-3-1</td></tr><tr class="top"><td>4</td><td>High Camp</td><td>William Walden</td><td>T. Gaffalione</td><td></td><td>5: 2-2-0</td></tr><tr><td>5</td><td>Classic of Course</td><td>Patrick Biancone</td><td>L. Saez</td><td></td><td>26: 5-6-5</td></tr><tr><td>6</td><td>Jack&#x27;s Promise</td><td>Dale Romans</td><td>M. Vasquez</td><td></td><td>21: 6-4-0</td></tr><tr><td>7</td><td>He&#x27;s Not Joking</td><td>Josie Carroll</td><td>J. Castellano</td><td></td><td>16: 3-1-2</td></tr><tr><td>8</td><td>Playmea Tune</td><td>Josie Carroll</td><td>P. Moran</td><td></td><td>17: 6-1-1</td></tr><tr><td>9</td><td>Gate to Wire</td><td>Todd Pletcher</td><td>J. Velazquez</td><td></td><td>14: 3-1-1</td></tr><tr><td>10</td><td>Keep It Easy</td><td>Dale Romans</td><td>J. Alvarado</td><td></td><td>16: 4-1-2</td></tr></tbody></table></div><p class="cap">ML = morning line. Record = starts: wins-seconds-thirds. My top pick is highlighted.</p></section><section class="bd bd-tint" aria-label="Speed figures"><p class="kick">The numbers</p><h2 id="figures">Who Has Run the Fastest</h2><p>My Mitole and Gate to Wire share the best recent Beyer Speed Figure in this field, a 97. My top pick is third on this list with a 91.</p><div class="bars" data-anim><div style="--h:100%;--d:0ms"><b>97</b><i></i></div><div style="--h:100%;--d:120ms"><b>97</b><i></i></div><div style="--h:78%;--d:240ms"><b>91</b><i></i></div><div style="--h:78%;--d:360ms"><b>91</b><i></i></div><div style="--h:78%;--d:480ms"><b>91</b><i></i></div></div><div class="bars-l"><span>My Mitole</span><span>Gate to Wire<small>(route)</small></span><span>High Camp</span><span>Jack&#x27;s Promise<small>(route)</small></span><span>Keep It Easy</span></div><p class="cap">Best Beyer Speed Figure from each horse's last three starts. Bars start at 70 so the gaps are easier to see. Source: race past performances.</p></section><section class="bd bd-dark" aria-label="Pace"><p class="kick">Where the race is decided</p><h2 id="pace">The Mr. Prospector Pace</h2><p>There isn&#x27;t much speed in this field. Our ratings make Boardwalk Jack the likeliest leader, and he has usually sat a length or two off the pace rather than gone to the front. Keep It Easy, Fire Pit and Jack&#x27;s Promise also have some early speed, and any of them could end up in front.</p><p>A slow pace usually helps the horses near the front and hurts the deep closers, and that&#x27;s the one knock on High Camp. Playmea Tune, who sits just off the pace, should be in a good spot.</p><figure class="dark" data-anim><span class="fig-k">Early position, last start</span><span class="fig-t">Lengths behind the leader at the first call</span><div class="sv"><svg viewBox="0 0 760 380" role="img" aria-label="Dot chart of lengths behind the leader at the first call in each horse's last start: Jack&#x27;s Promise &amp;frac12; back; Keep It Easy 1 back; High Camp 2 back; Playmea Tune 2 back; Boardwalk Jack 2&amp;frac34; back; My Mitole 3 back; Fire Pit 3&amp;frac12; back."><g font-family="Roboto, Arial, sans-serif"><g stroke="rgba(255,255,255,.14)" stroke-width="1"><line x1="190" y1="30" x2="190" y2="335"/><line x1="255" y1="30" x2="255" y2="335"/><line x1="320" y1="30" x2="320" y2="335"/><line x1="385" y1="30" x2="385" y2="335"/><line x1="450" y1="30" x2="450" y2="335"/><line x1="515" y1="30" x2="515" y2="335"/><line x1="580" y1="30" x2="580" y2="335"/><line x1="645" y1="30" x2="645" y2="335"/><line x1="710" y1="30" x2="710" y2="335"/></g><g fill="#B5B5B5" font-size="13" text-anchor="middle"><text x="190" y="358">Led</text><text x="255" y="358">1</text><text x="320" y="358">2</text><text x="385" y="358">3</text><text x="450" y="358">4</text><text x="515" y="358">5</text><text x="580" y="358">6</text><text x="645" y="358">7</text><text x="710" y="358">8</text></g><text x="450" y="376" fill="#8C8C8C" font-size="12" text-anchor="middle">lengths behind the leader</text><g font-size="16" font-weight="700" fill="#fff"><text x="10" y="62">Jack&#x27;s Promise</text><text x="10" y="102">Keep It Easy</text><text x="10" y="142">High Camp</text><text x="10" y="182">Playmea Tune</text><text x="10" y="222">Boardwalk Jack</text><text x="10" y="262">My Mitole</text><text x="10" y="302">Fire Pit</text></g><g stroke-width="3"><line class="an-line" style="--d:0ms" x1="190" y1="57" x2="222" y2="57" stroke="rgba(255,255,255,.25)"/><line class="an-line" style="--d:100ms" x1="190" y1="97" x2="255" y2="97" stroke="rgba(212,175,55,.45)"/><line class="an-line" style="--d:200ms" x1="190" y1="137" x2="314" y2="137" stroke="rgba(212,175,55,.45)"/><line class="an-line" style="--d:300ms" x1="190" y1="177" x2="320" y2="177" stroke="rgba(212,175,55,.45)"/><line class="an-line" style="--d:400ms" x1="190" y1="217" x2="372" y2="217" stroke="rgba(255,255,255,.25)"/><line class="an-line" style="--d:500ms" x1="190" y1="257" x2="385" y2="257" stroke="rgba(255,255,255,.25)"/><line class="an-line" style="--d:600ms" x1="190" y1="297" x2="418" y2="297" stroke="rgba(255,255,255,.25)"/></g><circle class="an-dot" style="--d:0ms" cx="222" cy="57" r="9" fill="#fff"/><circle class="an-dot" style="--d:150ms" cx="255" cy="97" r="10" fill="#D4AF37"/><circle class="an-dot" style="--d:300ms" cx="314" cy="137" r="10" fill="#D4AF37"/><circle class="an-dot" style="--d:450ms" cx="320" cy="177" r="10" fill="#D4AF37"/><circle class="an-dot" style="--d:600ms" cx="372" cy="217" r="9" fill="#fff"/><circle class="an-dot" style="--d:750ms" cx="385" cy="257" r="9" fill="#fff"/><circle class="an-dot" style="--d:900ms" cx="418" cy="297" r="9" fill="#fff"/><g font-size="13" fill="#D9D9D9" class="an-txt" style="--d:1200ms"><text x="240" y="62">Nov. 29 at Churchill: &frac12; back, finished 4th</text><text x="273" y="102">Nov. 29 at Churchill: 1 back, won</text><text x="332" y="142">Nov. 28 at Laurel: 2 back, ran 2nd</text><text x="338" y="182">Dec. 6 at Woodbine: 2 back, won</text><text x="390" y="222">Oct. 17 at Delaware: 2&frac34; back, ran 2nd</text><text x="403" y="262">Nov. 21 at Gulfstream: 3 back, won</text><text x="436" y="302">Nov. 21 at Gulfstream: 3&frac12; back, finished 4th</text></g></g></svg></div><span class="swipe">Swipe to see the full chart &rarr;</span><figcaption>First-call position from each horse's most recent start. Gold = my picks. Source: race past performances.</figcaption></figure><p>Where each horse drew and how the race sets up is exactly what I break down every Friday in the <a href="https://www.tracksideprofits.com/horse-racing-wagering-lab" style="color:#D4AF37">Wagering Lab</a>. It's free, and every pick is tracked in public.</p></section><section class="bd bd-white" aria-label="High Camp"><p class="kick">Top pick &middot; Post 4</p><div class="hp top" data-anim><div class="hp-top"><div class="sc" style="background:#f2c500;color:#111">4</div><div class="hp-n"><h2 id="high-camp">High Camp</h2><span>William Walden &middot; T. Gaffalione</span></div><span class="role g">Top pick</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Instagrand &ndash; Summer Silk, by Uncle Mo</strong></div><div><em>Record</em><strong>5: 2-2-0</strong></div><div><em>Run style</em><strong>Stalker</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why he can win</h4><ul><li>Has run better in each of the last three starts</li><li>Ran 2nd in a $100,000 stakes last time, 1¾ lengths behind the winner</li><li>Has hit the board in 2 of 2 tries at 7 furlongs on dirt</li><li>Training well: 15th-fastest of 144 on Dec 27</li></ul></div></div><div class="hp-last"><b>Last start</b>Nov. 28 &middot; 2nd at Laurel</div></div><p>High Camp is a 4-year-old colt who has run faster in each of his last three starts. He won an allowance race at Keeneland on Oct 30 going 6½ furlongs, then ran 2nd in the $100,000 City of Laurel Stakes on Nov 28, beaten 1¾ lengths at seven furlongs in a field of 11.</p><p>Seven furlongs on dirt suits him. He has hit the board in both of his tries at the distance, and he has won 2 of his 5 starts. He has trained well for this one, and Tyler Gaffalione rides for Will Walden.</p><p>The worry is his running style. He has come from well back in each of his last three starts, and in a race with little early speed, a deep closer can run out of time. If someone softens up the leaders, though, he&#x27;s the one finishing fastest.</p></section><section class="bd bd-tint" aria-label="Playmea Tune"><p class="kick">Use underneath &middot; Post 8</p><div class="hp" data-anim><div class="hp-top"><div class="sc" style="background:#f49ac1;color:#111">8</div><div class="hp-n"><h2 id="playmea-tune">Playmea Tune</h2><span>Josie Carroll &middot; P. Moran</span></div><span class="role">Use underneath</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Maclean&#x27;s Music &ndash; Fifth Overture, by Pulpit</strong></div><div><em>Record</em><strong>17: 6-1-1</strong></div><div><em>Run style</em><strong>Stalker</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why he can win</h4><ul><li>Showed fight to win an optional claimer at Woodbine last time</li><li>Second start back from a layoff, and he ran well first time back</li><li>Wins often: 6 of 17 career starts</li><li>Training well: 5th-fastest of 50 on Dec 24</li></ul></div><div class="con"><h4>The question</h4><ul><li>Last raced on synth; this is on dirt</li></ul></div></div><div class="hp-last"><b>Last start</b>Dec. 6 &middot; Won at Woodbine</div></div><p>Playmea Tune is a 7-year-old gelding with 6 wins from 17 starts. He comes off a gritty win in an optional claimer at Woodbine on Dec 6, his first race since May, so today is his second start back.</p><p>He has stakes form too. He was 4th, beaten a little more than a length, in the Jacques Cartier (G3) at Woodbine in May, and 3rd, beaten a length, in the Army Mule Stakes here at Gulfstream going seven furlongs in March.</p><p>Josie Carroll trains him and P. Moran rides. His last two starts came on Woodbine&#x27;s synthetic track, so he&#x27;s back on dirt today, but that race at Gulfstream in March says he handles it. He sits just off the pace, which puts him in the right spot if the early fractions are slow.</p></section><section class="bd bd-white" aria-label="Keep It Easy"><p class="kick">Use underneath &middot; Post 10</p><div class="hp" data-anim><div class="hp-top"><div class="sc" style="background:#6a2c91;color:#fff">10</div><div class="hp-n"><h2 id="keep-it-easy">Keep It Easy</h2><span>Dale Romans &middot; J. Alvarado</span></div><span class="role">Use underneath</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Hard Spun &ndash; Boxwood, by English Channel</strong></div><div><em>Record</em><strong>16: 4-1-2</strong></div><div><em>Run style</em><strong>Speed/stalker</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why he can win</h4><ul><li>Comes off a win in an optional claimer at Churchill Downs</li><li>Second start back from a layoff, and he ran well first time back</li><li>Last start was the best of his current form cycle</li><li>Training well: 14th-fastest of 81 on Dec 27</li></ul></div><div class="con"><h4>The question</h4><ul><li>Post 10 in a 10-horse field</li></ul></div></div><div class="hp-last"><b>Last start</b>Nov. 29 &middot; Won at Churchill</div></div><p>Keep It Easy comes off a win in an optional claimer at Churchill Downs on Nov 29, and our ratings make it the best race of his current form. It was his first start since September, so he should be fitter today.</p><p>He&#x27;s a 5-year-old horse by Hard Spun with 4 wins from 16 starts and $428,462 in earnings, and he has kept busy with two works since that win. Dale Romans trains him and J. Alvarado rides.</p><p>He also has some early speed, which matters in a race short on it, and he could end up on or near the lead from the outside post. The question is class: his last try in a stakes was a 5th, beaten 7¼ lengths, in a $300,000 race at Churchill in September.</p></section><section class="bd bd-tint" aria-label="My Mitole"><p class="kick">Contender &middot; Post 1</p><div class="hp" data-anim><div class="hp-top"><div class="sc" style="background:#c8102e;color:#fff">1</div><div class="hp-n"><h2 id="my-mitole">My Mitole</h2><span>Joseph Orseno &middot; D. Herrera</span></div><span class="role">Contender</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Mitole &ndash; Board Battle, by Seeking the Gold</strong></div><div><em>Record</em><strong>20: 4-2-5</strong></div><div><em>Run style</em><strong>Stalker</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why he can win</h4><ul><li>A win in a handicap at Gulfstream on Nov 21 is the fastest race anyone in this field has run lately</li><li>Comes off a win in a handicap at Gulfstream</li><li>Wins often here: 2 wins from 2 recent starts at Gulfstream Park</li><li>Has run better in each of the last three starts</li></ul></div></div><div class="hp-last"><b>Last start</b>Nov. 21 &middot; Won at Gulfstream</div></div><p>My Mitole has won his last two starts, both here at Gulfstream: an optional claimer at six furlongs on Oct 17 and a handicap at seven furlongs on Nov 21. Our ratings make that Nov 21 win as fast as anyone in this field has run lately.</p><p>He has run faster in each of his last three starts, and D. Herrera, who has won the most races at this meet among today&#x27;s jockeys, has the mount.</p><p>This is a step up in class. Both of those wins came against easier company than a Grade 3, so he has to prove he belongs, and he does it from the rail.</p></section><section class="bd bd-white" aria-label="Boardwalk Jack"><p class="kick">Contender &middot; Post 3</p><div class="hp" data-anim><div class="hp-top"><div class="sc" style="background:#0b4ea2;color:#fff">3</div><div class="hp-n"><h2 id="boardwalk-jack">Boardwalk Jack</h2><span>Eddie Owens Jr &middot; J. Vargas Jr</span></div><span class="role">Contender</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Sea Wizard &ndash; Ebony Ball, by Park Avenue Ball</strong></div><div><em>Record</em><strong>9: 3-3-1</strong></div><div><em>Run style</em><strong>Speed/stalker</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why he can win</h4><ul><li>Already finished ahead of Fire Pit, who is in this race too, on Oct 17 at Delaware Park</li><li>Better than his 2nd-place finish last time: he raced very wide and was beaten only a neck</li><li>Has finished in the top three in all of his last 5 starts</li><li>Last start was the best of his current form cycle</li></ul></div><div class="con"><h4>The question</h4><ul><li>Three months since his last race</li><li>No wins in the last three starts</li></ul></div></div><div class="hp-last"><b>Last start</b>Oct. 17 &middot; 2nd at Delaware</div></div><p>Boardwalk Jack has finished in the top three in each of his last five starts, and his last one was his best: 2nd, beaten a neck, in a $100,000 stakes at Delaware Park on Oct 17 after racing very wide. Fire Pit, who is in this race too, ran 3rd that day.</p><p>He has won 3 of his 9 starts, and our ratings see him as the likeliest leader in a race without much early speed. That can be a big edge at seven furlongs. The questions are the trip and the class: his last three starts were all at six furlongs, and this is a Grade 3.</p></section><section class="bd bd-dark" aria-label="How I'm betting it"><p class="kick">The plan</p><h2 id="bets">How I'm Betting the Mr. Prospector</h2><div class="tix" data-anim><div style="--d:0ms"><em>Win</em><b>#4 High Camp</b><span>Finished 2nd last out, beaten 1¾ lengths. Has run better in each of the last three starts. A true closer who has come from well back in each of his last three starts.</span></div><div style="--d:150ms"><em>Use underneath</em><b>#8 Playmea Tune</b><span>Dug in to win an optional claimer on Dec 6. Second start back from a layoff, and he ran well first time back. A 6-time winner from 17 starts.</span></div><div style="--d:300ms"><em>Use underneath</em><b>#10 Keep It Easy</b><span>Comes off a win in an optional claimer at Churchill Downs. Second start back from a layoff, and he ran well first time back. Training well: 14th-fastest of 81 on Dec 27.</span></div></div><p style="margin-top:22px">High Camp is my top pick. He&#x27;s an improving 4-year-old who just ran 2nd in a stakes at this distance, and he has hit the board in both of his tries at seven furlongs on dirt. Playmea Tune is my second choice, and Keep It Easy is third.</p><p style="margin-top:22px">Our ratings give this race medium confidence. I&#x27;d play High Camp to win at a fair price, with an exacta of High Camp over Playmea Tune and Keep It Easy, and I&#x27;d use My Mitole and Boardwalk Jack underneath in the trifectas.</p><p class="cap">Picks as of Dec. 29. Check for scratches on race morning.</p></section><section class="bd bd-white" aria-label="More"><div class="cta"><a href="https://www.tracksideprofits.com/horse-racing-wagering-lab"><em>Free</em><b>The Wagering Lab</b><span>My race previews and picks by email every Friday. Every pick tracked in public.</span><i>Join free</i></a><a class="d" href="https://tracksideprofits.kit.com/products/race-day-pass"><em>$10</em><b>Race Day Pass</b><span>Full-card picks for every race at every track, today and tomorrow.</span><i>Get the pass</i></a></div><p class="kick" style="margin-top:56px">Quick answers</p><h2 id="faq">Mr. Prospector FAQ</h2><div class="faq"><details><summary>Who is the favorite in the 2027 Mr. Prospector Stakes?</summary><p>Morning lines weren&#x27;t in our data when this was written, so check the odds on race day. Our top pick is High Camp.</p></details><details><summary>What time is the Mr. Prospector Stakes?</summary><p>It&#x27;s Race 10 at Gulfstream Park on Saturday, Jan 2, with a scheduled post time of 4:48 PM Eastern.</p></details><details><summary>Who are your picks for the Mr. Prospector Stakes?</summary><p>High Camp on top, then Playmea Tune and Keep It Easy.</p></details></div><p style="margin-top:28px">More from TracksideProfits: <a href="https://picks.tracksideprofits.com/previews/santa-anita-las-flores-stakes-picks-2027-01-02/">Las Flores Stakes picks</a>, <a href="https://picks.tracksideprofits.com/previews/oaklawn-park-smarty-jones-stakes-picks-2027-01-02/">Smarty Jones Stakes picks</a>, <a href="https://picks.tracksideprofits.com/previews/gulfstream-park-race-8-picks-2027-01-02/">HRL Tryout Dirt Invitational II Picks: Practically Dark Stretches Out at Home picks</a> and the <a href="https://www.tracksideprofits.com/kentucky-derby/road-to-the-derby">Road to the Kentucky Derby points leaderboard</a>.</p><p class="fine">Sources: race past performances for Gulfstream Park, Jan. 2, 2027 (field, morning line, records, figures, workouts). Photo: Tyler Gaffalione, who rides High Camp, celebrates aboard Skippylongstocking in the Pegasus World Cup at Gulfstream Park, Jan. 24, 2026, Coglianese Photos / Gulfstream Park. Past results do not guarantee future results. Please wager responsibly.</p></section></article>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Mr. Prospector Stakes Picks: Improving High Camp Gets His Shot", "description": "Mr. Prospector Stakes picks for Saturday, Jan 2 at Gulfstream Park: improving 4-year-old High Camp tops my picks, with Playmea Tune and Keep It Easy next.", "datePublished": "2026-12-29T23:40:00-08:00", "dateModified": "2026-12-29T23:40:00-08:00", "author": {"@type": "Person", "name": "Tom Woodruff"}, "publisher": {"@type": "Organization", "name": "TracksideProfits", "url": "https://www.tracksideprofits.com", "logo": "https://picks.tracksideprofits.com/media/favicon-512.png", "sameAs": ["https://www.youtube.com/@TracksideProfits"]}, "mainEntityOfPage": "https://www.tracksideprofits.com/blog/gulfstream-park-mr-prospector-stakes-picks-2027-01-02", "image": "https://picks.tracksideprofits.com/media/pv27-gaffalione-pegasus.jpg"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tracksideprofits.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.tracksideprofits.com/blog"}, {"@type": "ListItem", "position": 3, "name": "Mr. Prospector Stakes Picks: Improving High Camp Gets His Shot", "item": "https://www.tracksideprofits.com/blog/gulfstream-park-mr-prospector-stakes-picks-2027-01-02"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is the favorite in the 2027 Mr. Prospector Stakes?", "acceptedAnswer": {"@type": "Answer", "text": "Morning lines weren't in our data when this was written, so check the odds on race day. Our top pick is High Camp."}}, {"@type": "Question", "name": "What time is the Mr. Prospector Stakes?", "acceptedAnswer": {"@type": "Answer", "text": "It's Race 10 at Gulfstream Park on Saturday, Jan 2, with a scheduled post time of 4:48 PM Eastern."}}, {"@type": "Question", "name": "Who are your picks for the Mr. Prospector Stakes?", "acceptedAnswer": {"@type": "Answer", "text": "High Camp on top, then Playmea Tune and Keep It Easy."}}]}]}</script>
+<script>(function () {
+  // Charts and cards animate in as they scroll into view. Without JS or with reduced motion, everything shows as-is.
+  var art = document.getElementById('tpb'); if (!art) return;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var inEditor = window.self !== window.top && /sqs-edit|config/.test(document.referrer + document.body.className);
+  if (reduce || inEditor || !('IntersectionObserver' in window)) return;
+  var els = art.querySelectorAll('[data-anim]');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('pre'); io.unobserve(e.target); } });
+  }, { threshold: 0.25, rootMargin: '0px 0px -6% 0px' });
+  Array.prototype.forEach.call(els, function (el) {
+    var r = el.getBoundingClientRect();
+    if (r.top < innerHeight * 0.9 && r.bottom > 0) return; // already on screen: show without waiting
+    el.classList.add('pre'); io.observe(el);
+  });
+})();</script>

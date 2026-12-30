@@ -1,0 +1,303 @@
+<!-- TP PREVIEW santa-anita-las-flores-stakes-picks-2027-01-02 -->
+<style>
+#tpb{--g:#D4AF37;--gd:#8A6D12;--k:#0B0B0B;--ink:#1C1C1C;--mu:#555;--ln:rgba(0,0,0,.12);--bg2:#F4F2EC;
+  font-family:var(--body-font-font-family,"Roboto"),Roboto,"Helvetica Neue",Arial,sans-serif;color:#111;font-size:19px;line-height:1.7;max-width:780px;margin:0 auto;-webkit-font-smoothing:antialiased}
+#tpb *,#tpb *::before,#tpb *::after{box-sizing:border-box}
+#tpb :where(h2,h3,p,ul,ol,li,figure,figcaption,table){margin:0;padding:0}
+#tpb :where(h2,h3){font-family:inherit;color:#0B0B0B;letter-spacing:-.02em;line-height:1.15}
+#tpb a{color:inherit}
+#tpb p{margin:0 0 1.1em}
+#tpb h2{font-size:clamp(28px,4vw,38px);font-weight:700;text-transform:uppercase;margin:2.2em 0 .7em;scroll-margin-top:90px}
+#tpb h2 small{display:block;font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--gd);margin-bottom:10px}
+#tpb h3{font-size:22px;font-weight:700;margin:1.6em 0 .5em}
+#tpb strong{font-weight:700}
+#tpb .gold{color:var(--gd)}
+
+/* Race card header */
+#tpb .rc{background:var(--k);color:#fff;border-radius:14px;overflow:hidden;border-top:6px solid var(--g);margin-bottom:28px}
+#tpb .rc-top{padding:26px 28px 22px}
+#tpb .rc-eyebrow{display:block;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--g);margin-bottom:10px}
+#tpb .rc-title{font-size:clamp(30px,5vw,44px);font-weight:800;line-height:1.02;text-transform:uppercase;letter-spacing:-.02em;color:#fff}
+#tpb .rc-title span{color:var(--g)}
+#tpb .rc-facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.14)}
+#tpb .rc-facts div{padding:14px 16px;border-right:1px solid rgba(255,255,255,.14)}
+#tpb .rc-facts div:last-child{border-right:0}
+#tpb .rc-facts b{display:block;font-size:19px;color:#fff;line-height:1.2}
+#tpb .rc-facts span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#B5B5B5}
+
+/* Quick picks box */
+#tpb .qp{border:2px solid var(--k);border-radius:14px;padding:24px 26px;margin:0 0 30px;background:#fff}
+#tpb .qp-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+#tpb .qp-h b{font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+#tpb .qp-h span{font-size:15px;color:var(--mu)}
+#tpb .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#tpb .toc a{font-size:14px;font-weight:500;text-decoration:none;padding:7px 12px;border-radius:300px;border:1px solid var(--ln);background:#fff}
+#tpb .toc a:hover{border-color:var(--g)}
+
+/* Figures */
+#tpb figure{margin:28px 0 30px;border:1px solid var(--ln);border-radius:14px;padding:22px 22px 16px;background:#fff}
+#tpb figure.dark{background:var(--k);border-color:var(--k);color:#fff}
+#tpb .fig-k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin-bottom:6px}
+#tpb figure.dark .fig-k{color:var(--g)}
+#tpb .fig-t{display:block;font-size:20px;font-weight:700;line-height:1.25;margin-bottom:14px}
+#tpb figure svg{display:block;width:100%;height:auto}
+#tpb .sv{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#tpb .swipe{display:none;font-size:13px;color:#8A6D12;margin-top:6px}
+#tpb figure.dark .swipe{color:#D4AF37}
+#tpb figcaption{font-size:14px;color:var(--mu);margin-top:10px;line-height:1.5}
+#tpb figure.dark figcaption{color:#B5B5B5}
+
+/* Callouts */
+#tpb blockquote{margin:26px 0;padding:6px 0 6px 22px;border-left:5px solid var(--g);font-size:clamp(22px,3vw,27px);font-weight:700;line-height:1.3;color:#000}
+#tpb .note{border-radius:12px;background:var(--bg2);padding:18px 20px;margin:24px 0;font-size:17px}
+#tpb .note b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gd);margin-bottom:6px}
+
+/* Field table */
+#tpb .tw{overflow-x:auto;margin:20px 0 26px;border:1px solid var(--ln);border-radius:12px}
+#tpb table{width:100%;border-collapse:collapse;font-size:16px;min-width:460px}
+#tpb th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);padding:12px 14px;border-bottom:2px solid var(--k);background:var(--bg2)}
+#tpb td{padding:12px 14px;border-bottom:1px solid var(--ln)}
+#tpb tr:last-child td{border-bottom:0}
+#tpb td:first-child{font-weight:800;width:48px}
+#tpb tr.top td{background:#FBF6E5}
+#tpb tr.top td:nth-child(2){font-weight:700}
+#tpb .tw-races td:first-child{width:auto;white-space:nowrap}
+
+/* Final rankings */
+#tpb .final{background:var(--k);color:#fff;border-radius:14px;padding:28px 26px;margin:28px 0}
+#tpb .final h3{color:#fff;margin:0 0 16px;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+#tpb .final ol{list-style:none;display:grid;gap:12px}
+#tpb .final li{display:flex;gap:14px;align-items:baseline;font-size:20px;font-weight:700;flex-wrap:wrap}
+#tpb .final li span{color:var(--g);font-size:15px;font-weight:800;min-width:26px}
+#tpb .final li small{font-size:15px;font-weight:400;color:#B5B5B5}
+
+/* CTA */
+#tpb .cta{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:34px 0 10px}
+#tpb .cta a{display:block;text-decoration:none;border-radius:14px;padding:22px;border:2px solid var(--k)}
+#tpb .cta a.d{background:var(--k);color:#fff}
+#tpb .cta b{display:block;font-size:20px;line-height:1.2;margin:6px 0 6px}
+#tpb .cta span{display:block;font-size:15px;opacity:.8;line-height:1.45}
+#tpb .cta em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gd)}
+#tpb .cta a.d em{color:var(--g)}
+#tpb .cta i{font-style:normal;display:inline-block;margin-top:12px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:10px 16px;border-radius:300px;background:var(--g);color:#000}
+#tpb .fine{font-size:13px;color:#777;margin-top:22px;line-height:1.5}
+
+@media (max-width:640px){
+  #tpb{font-size:18px}
+  #tpb .rc-facts{grid-template-columns:1fr 1fr}
+  #tpb .rc-facts div:nth-child(2){border-right:0}
+  #tpb .rc-facts div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.14)}
+  #tpb .cta{grid-template-columns:1fr}
+  #tpb figure{padding:18px 14px 12px}
+  #tpb .qp{padding:20px 16px}
+  #tpb .sv svg{min-width:620px}
+  #tpb .swipe{display:block}
+}
+
+
+/* Extra pieces for this post */
+#tpb .glance{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:4px}
+#tpb .glance div{border-radius:10px;background:var(--bg2);padding:12px 14px}
+#tpb .glance div.dk{background:var(--k);color:#fff}
+#tpb .glance b{display:block;font-size:18px;line-height:1.25}
+#tpb .glance span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin-bottom:4px}
+#tpb .glance div.dk span{color:var(--g)}
+#tpb .promo{border-radius:14px;background:var(--k);color:#fff;padding:28px 26px;margin:30px 0;border-top:6px solid var(--g)}
+#tpb .promo .k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:8px}
+#tpb .promo h3{color:#fff;font-size:clamp(24px,3.4vw,30px);text-transform:uppercase;margin:0 0 12px}
+#tpb .promo p{color:#D9D9D9;font-size:17px}
+#tpb .promo ul{list-style:none;display:grid;gap:8px;margin:6px 0 18px}
+#tpb .promo li{position:relative;padding-left:28px;font-size:17px;color:#fff}
+#tpb .promo li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:2.5px solid var(--g);border-bottom:2.5px solid var(--g);transform:rotate(-45deg)}
+#tpb .promo .deal{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 16px;border-radius:10px;background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.45);margin-bottom:18px}
+#tpb .promo .deal b{font-size:26px;color:var(--g);line-height:1}
+#tpb .promo .deal span{font-size:15px;color:#D9D9D9}
+#tpb .promo a.btn{display:inline-block;text-decoration:none;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:14px 22px;border-radius:300px;background:var(--g);color:#000}
+@media (max-width:640px){#tpb .glance{grid-template-columns:1fr}}
+
+
+/* ===== Wall-to-wall layout for the Squarespace blog ===== */
+html,body{overflow-x:clip}
+#tpb{width:100vw !important;max-width:none !important;position:relative;left:50%;margin-left:-50vw !important;margin-right:0 !important;overflow:hidden}
+#tpb > *{width:min(780px,calc(100% - 40px));margin-left:auto !important;margin-right:auto !important}
+#tpb > figure{width:min(1000px,calc(100% - 40px))}
+#tpb > .qp,#tpb > .cta,#tpb > .final{width:min(1000px,calc(100% - 40px))}
+#tpb > .rc,#tpb > figure.dark,#tpb > .promo{width:100%;border-radius:0}
+#tpb > .rc{margin-top:0;margin-bottom:36px;border-top-width:8px}
+#tpb > .rc .rc-top{padding:clamp(48px,7vw,96px) max(20px,calc((100% - 1000px)/2)) clamp(28px,4vw,44px)}
+#tpb > .rc .rc-title{font-size:clamp(36px,6.4vw,76px)}
+#tpb > .rc .rc-facts{padding:0 max(0px,calc((100% - 1000px)/2))}
+#tpb > figure.dark{padding:clamp(36px,5vw,64px) max(20px,calc((100% - 1000px)/2)) clamp(26px,3vw,36px);margin-top:44px;margin-bottom:44px}
+#tpb > .promo{padding:clamp(40px,6vw,72px) max(20px,calc((100% - 780px)/2));margin-top:48px;margin-bottom:48px;border-top-width:8px}
+#tpb > .fine{margin-bottom:40px !important}
+@media (max-width:640px){
+  #tpb > .rc .rc-facts{padding:0}
+  #tpb > figure.dark{padding-left:16px;padding-right:16px}
+}
+
+
+/* Hide Squarespace's own title + date on this post. Keep the Title field filled in
+   Post Settings: the blog list, homepage and Google still use it. */
+.blog-item-top-wrapper{display:none !important}
+#tpb > .rc{margin-top:0 !important}
+
+
+/* ===== Extras for this post: hero photo, FAQ, video ===== */
+#tpb > .rc .rc-top.has-photo{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+#tpb .rc-photo{margin:0 !important;padding:0 !important;border:0 !important;background:none !important;border-radius:12px;overflow:hidden}
+#tpb .rc-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%;border-radius:12px;border:1px solid rgba(212,175,55,.45)}
+#tpb .rc-dek{color:#D9D9D9;font-size:clamp(16px,1.6vw,19px);line-height:1.55;margin:16px 0 0;max-width:560px}
+#tpb .rc-by{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#B5B5B5}
+#tpb .rc-top.no-photo{display:block}
+#tpb .faq details{border-bottom:1px solid var(--ln);padding:16px 0}
+#tpb .faq summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;position:relative;padding-right:30px}
+#tpb .faq summary::-webkit-details-marker{display:none}
+#tpb .faq summary::after{content:"+";position:absolute;right:4px;top:-2px;font-size:24px;color:var(--gd)}
+#tpb .faq details[open] summary::after{content:"–"}
+#tpb .faq details p{margin:10px 0 0;font-size:17px;color:#333}
+#tpb .vid{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;margin:20px 0 10px}
+#tpb .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (max-width:820px){#tpb > .rc .rc-top.has-photo{grid-template-columns:1fr}#tpb .rc-photo{max-width:560px}}
+
+
+/* contender cards + question boxes */
+#tpb .ctd{border-radius:14px;border:2px solid var(--k);background:#fff;padding:22px 24px;margin:26px 0}
+#tpb .ctd-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;border-bottom:1px solid var(--ln);padding-bottom:12px;margin-bottom:14px}
+#tpb .ctd-h b{font-size:clamp(22px,3vw,28px);font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+#tpb .ctd-h span{font-size:14px;color:var(--mu)}
+#tpb .ctd-g{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#tpb .ctd-g div{background:var(--bg2);border-radius:10px;padding:10px 12px}
+#tpb .ctd-g em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin-bottom:2px}
+#tpb .ctd-g strong{font-size:16px;line-height:1.3}
+#tpb .q{border-left:5px solid var(--g);background:#FBF6E5;border-radius:0 10px 10px 0;padding:14px 18px;margin:20px 0;font-size:17px}
+#tpb .q b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin-bottom:4px}
+@media (max-width:640px){#tpb .ctd-g{grid-template-columns:1fr 1fr}#tpb .ctd{padding:18px 16px}}
+/* honorable mentions table: wider first column */
+#tpb .tw-hm td:first-child{width:auto;white-space:nowrap}
+#tpb .tw-hm table{min-width:620px}
+
+
+/* ===== Remsen post: bands, horse profiles, motion ===== */
+#tpb > .bd{width:100% !important;padding:clamp(52px,7vw,88px) 0;position:relative;margin:0 !important}
+#tpb .bd > *{width:min(780px,calc(100% - 40px));margin-left:auto !important;margin-right:auto !important}
+#tpb .bd > .tw,#tpb .bd > .hp,#tpb .bd > figure,#tpb .bd > .cta,#tpb .bd > .bars,#tpb .bd > .tix,#tpb .bd > .bars-l,#tpb .bd > .wide{width:min(1000px,calc(100% - 40px))}
+#tpb .bd > :last-child{margin-bottom:0}
+#tpb .bd-white{background:#fff}
+#tpb .bd-tint{background:#F4F2EC}
+#tpb .bd-dark{background:#0B0B0B radial-gradient(ellipse 70% 60% at 85% 0%,rgba(212,175,55,.13),rgba(212,175,55,0) 70%);color:#E6E6E6}
+#tpb .bd-dark h2{color:#fff}
+#tpb .bd-dark p{color:#D9D9D9}
+#tpb .bd-dark .cap{color:#A9A9A9}
+#tpb .kick{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin:0 0 10px;line-height:1.3}
+#tpb .kick::before{content:"";width:28px;height:3px;background:var(--g);flex:none}
+#tpb .bd-dark .kick{color:var(--g)}
+#tpb .bd > h2{font-size:clamp(30px,4.2vw,44px);font-weight:800;letter-spacing:-.025em;margin:0 0 .5em}
+#tpb .cap{font-size:15px;color:var(--mu);margin:10px 0 0;line-height:1.5}
+#tpb .rc-photo img{aspect-ratio:1200/637 !important;object-position:50% 50% !important}
+#tpb > .qp{margin-top:0;margin-bottom:0}
+#tpb > .qp + .bd{padding-top:clamp(40px,5vw,60px)}
+
+/* points scale bars */
+#tpb .bars{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:end;height:250px;margin:22px auto 6px;padding:0 4px;border-bottom:2px solid var(--k)}
+#tpb .bars div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+#tpb .bars i{display:block;width:100%;max-width:120px;height:var(--h);border-radius:8px 8px 0 0;background:linear-gradient(180deg,#D4AF37,#B8921F);transform-origin:bottom;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+#tpb .bars b{font-size:26px;font-weight:800;line-height:1;margin-bottom:8px;transition:opacity .5s ease;transition-delay:calc(var(--d,0ms) + 300ms)}
+#tpb .bars.alt i{background:linear-gradient(180deg,#2A2A2A,#0B0B0B)}
+#tpb .bars.alt div:first-child i{background:linear-gradient(180deg,#D4AF37,#B8921F)}
+#tpb .bars-l{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:10px 4px 0;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-align:center;color:var(--mu)}
+#tpb .bars-l span small{display:block;font-weight:400;letter-spacing:0;text-transform:none;font-size:13px}
+#tpb .pre .bars i,#tpb .bars.pre i{transform:scaleY(0)}
+#tpb .bars.pre b{opacity:0}
+
+/* horse profile cards */
+#tpb .hp{border:1px solid var(--ln);border-top:4px solid var(--k);border-radius:12px;background:#fff;box-shadow:0 22px 40px -32px rgba(0,0,0,.5);overflow:hidden;margin:14px auto 28px;scroll-margin-top:90px;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+#tpb .hp.top{border-top-color:var(--g)}
+#tpb .hp.pre{opacity:0;transform:translateY(24px)}
+#tpb .hp-top{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:22px 24px}
+#tpb .sc{width:62px;height:62px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;line-height:1;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+#tpb .sc.p1{background:#D62828;color:#fff}#tpb .sc.p4{background:#F2DC28;color:#000}#tpb .sc.p5{background:#2B8A3E;color:#fff}#tpb .sc.p6{background:#111;color:#F2DC28;box-shadow:inset 0 0 0 2px #F2DC28}#tpb .sc.p8{background:#F5AABE;color:#000}
+#tpb .hp-n h2{margin:0;color:#0B0B0B;display:block;font-size:clamp(26px,3.4vw,34px);font-weight:800;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05}
+#tpb .hp-n span{display:block;font-size:15px;color:var(--mu);margin-top:4px}
+#tpb .role{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:300px;border:2px solid var(--k);white-space:nowrap}
+#tpb .role.g{background:var(--g);border-color:var(--g);color:#000}
+#tpb .role.k{background:var(--k);color:#fff}
+#tpb .hp-st{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);background:var(--bg2)}
+#tpb .hp-st div{padding:14px 18px;border-right:1px solid var(--ln)}
+#tpb .hp-st div:last-child{border-right:0}
+#tpb .hp-st em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gd);margin-bottom:3px}
+#tpb .hp-st strong{font-size:16px;line-height:1.35}
+#tpb .hp-pc{display:grid;grid-template-columns:1fr 1fr}
+#tpb .hp-pc > div{padding:20px 24px}
+#tpb .hp-pc > div + div{border-left:1px solid var(--ln)}
+#tpb .hp-pc h4{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+#tpb .hp-pc .pro h4{color:#1E6B2A}#tpb .hp-pc .con h4{color:#9B2C2C}
+#tpb .hp-pc ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+#tpb .hp-pc li{position:relative;padding-left:26px;font-size:16px;line-height:1.45}
+#tpb .hp-pc .pro li::before{content:"";position:absolute;left:3px;top:.42em;width:11px;height:6px;border-left:2.5px solid #2B8A3E;border-bottom:2.5px solid #2B8A3E;transform:rotate(-45deg)}
+#tpb .hp-pc .con li::before{content:"?";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#FBEBEB;color:#9B2C2C;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+#tpb .hp-last{padding:12px 24px;font-size:14px;color:#444;background:#FBF6E5;border-top:1px solid var(--ln)}
+#tpb .hp-last b{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gd);margin-right:8px}
+
+/* chart motion */
+#tpb .an-line{transition:transform 1s cubic-bezier(.2,.7,.2,1);transform-box:fill-box;transform-origin:left center}
+#tpb .an-dot{transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1);transform-box:fill-box;transform-origin:center}
+#tpb .an-txt{transition:opacity .6s ease}
+#tpb .an-path{transition:stroke-dashoffset 1.6s cubic-bezier(.4,.1,.2,1)}
+#tpb .pre .an-line{transform:scaleX(0)}
+#tpb .pre .an-dot{opacity:0;transform:scale(.2)}
+#tpb .pre .an-txt{opacity:0}
+#tpb .pre .an-path{stroke-dashoffset:var(--len)}
+#tpb .an-dot,#tpb .an-line,#tpb .an-txt{transition-delay:var(--d,0ms)}
+
+/* tickets */
+#tpb .tix{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 6px}
+#tpb .tix div{border-radius:12px;padding:20px 20px 18px;background:#161616;border:1px solid rgba(212,175,55,.35);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+#tpb .tix.pre div{opacity:0;transform:translateY(18px)}
+#tpb .tix em{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:8px}
+#tpb .tix b{display:block;font-size:28px;line-height:1.1;color:#fff}
+#tpb .tix span{display:block;font-size:15px;color:#B5B5B5;margin-top:8px;line-height:1.45}
+#tpb .ped td:first-child{width:auto;white-space:nowrap}
+#tpb .ped table{min-width:640px}
+#tpb .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:300px;white-space:nowrap}
+#tpb .tag.s{background:#E5F4E4;color:#1E6B2A}#tpb .tag.m{background:#F9EEDA;color:#8A5A00}#tpb .tag.x{background:#FBEBEB;color:#9B2C2C}
+#tpb .bd-dark figure.dark{background:rgba(255,255,255,.03);border:1px solid rgba(212,175,55,.3);border-radius:14px;padding:24px 22px 18px;margin:24px auto 18px}
+
+@media (max-width:760px){
+  #tpb .hp-st{grid-template-columns:1fr 1fr}
+  #tpb .hp-st div:nth-child(2){border-right:0}
+  #tpb .hp-st div:nth-child(-n+2){border-bottom:1px solid var(--ln)}
+  #tpb .hp-pc{grid-template-columns:1fr}
+  #tpb .hp-pc > div + div{border-left:0;border-top:1px solid var(--ln)}
+  #tpb .hp-top{grid-template-columns:auto 1fr;padding:18px 16px}
+  #tpb .role{grid-column:1 / -1;justify-self:start}
+  #tpb .tix{grid-template-columns:1fr}
+  #tpb .bars{height:200px;gap:8px}
+  #tpb .bars-l{gap:8px;font-size:11px}
+  #tpb .bars b{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){#tpb .pre *, #tpb .pre{transition:none !important}}
+
+
+/* Malibu post: saddlecloths + pace rows */
+#tpb .sc.p2{background:#fff;color:#000;box-shadow:inset 0 0 0 2px #0B0B0B}
+#tpb .sc.p13{background:#6B4226;color:#fff}
+#tpb .sc.p12{background:#9BCF3C;color:#000}
+</style>
+<article id="tpb"><div class="rc"><div class="rc-top has-photo"><div><span class="rc-eyebrow">Santa Anita · Saturday, Jan 2 · Race 8</span><div class="rc-title">Las Flores Stakes Picks: <span>Grand Slam Smile Brings Her Santa Anita Record</span></div><p class="rc-dek">A 14-time winner who has won 9 of her 12 career starts at Santa Anita. Two Bob Baffert fillies, one of them the quickest in the field. A speed duel waiting to happen. Seven fillies and mares, six furlongs and a Grade 3.</p><div class="rc-by"><span>By Tom &middot; TracksideProfits</span><span>5 min read</span></div></div><figure class="rc-photo"><img src="https://picks.tracksideprofits.com/media/pv27-grandslamsmile-fransvalentine.jpg" alt="Grand Slam Smile winning the Fran&#x27;s Valentine Stakes at Santa Anita" loading="eager" style="object-position:62% 40%"></figure></div><div class="rc-facts"><div><b>Sat., Jan. 2</b><span>Race 8 &middot; 3:32 local</span></div><div><b>6 furlongs</b><span>Dirt &middot; 41-year-old mares</span></div><div><b>$100,000</b><span>Purse</span></div><div><b>7 starters</b><span>Santa Anita</span></div></div></div><div class="qp"><div class="qp-h"><b>My Las Flores Picks in 30 Seconds</b><span>Picks as of Dec. 29, 2026</span></div><div class="glance"><div class="dk"><span>Top pick</span><b>#1 Grand Slam Smile. Won her last start by 5¼ lengths and has won 3 of her last 5.</b></div><div><span>The danger</span><b>#7 Himari. The quickest from the gate, and she beat Clarina at Del Mar on Nov 8.</b></div><div><span>The pace</span><b>Himari, Clarina and A. Z. Wildcat should hook up early.</b></div><div><span>Price to watch</span><b>#4 A. Z. Wildcat. Went off at 21-1 last time, but she fits this field and has won at Santa Anita.</b></div><div><span>The bet</span><b>Win on #1 Grand Slam Smile; use #7 Himari and #4 A. Z. Wildcat underneath.</b></div></div><nav class="toc" aria-label="Jump to a section"><a href="#field">The field</a><a href="#figures">Speed figures</a><a href="#pace">Pace</a><a href="#grand-slam-smile">Grand Slam Smile</a><a href="#himari">Himari</a><a href="#a-z-wildcat">A. Z. Wildcat</a><a href="#billie-holiday">Billie Holiday</a><a href="#toaster">Toaster</a><a href="#bets">How I'm betting it</a><a href="#faq">FAQ</a></nav></div><section class="bd bd-white" aria-label="The field"><p class="kick">Santa Anita &middot; Saturday, Jan. 2</p><h2 id="field">The Las Flores Stakes Field</h2><p>The Las Flores is a six-furlong Grade 3 on the dirt for fillies and mares 4 and up, and seven are entered. It&#x27;s a small field, but it has one horse with a record that stands out: Grand Slam Smile, who has won 14 of her 25 starts and more than $1.1 million.</p><p>The race shape is the story. Himari, Clarina and A. Z. Wildcat all like to be on the lead, and our ratings expect a speed duel. Grand Slam Smile likes to be close to the pace too, so she&#x27;ll have to handle some pressure.</p><p>Here&#x27;s how I see it: the best horse in the race is also the most proven at Santa Anita, and that&#x27;s where I&#x27;m starting. Morning lines weren&#x27;t in my data when I wrote this, so check the odds on race day.</p><h3 style="margin-top:44px">The 2027 Las Flores field</h3><div class="tw"><table><thead><tr><th>#</th><th>Horse</th><th>Trainer</th><th>Jockey</th><th>ML</th><th>Record</th></tr></thead><tbody><tr class="top"><td>1</td><td>Grand Slam Smile</td><td>Sean McCarthy</td><td>J. Hernandez</td><td></td><td>25: 14-6-3</td></tr><tr><td>2</td><td>Clarina</td><td>Gloria Haley</td><td>A. Aguilar</td><td></td><td>19: 4-5-4</td></tr><tr><td>3</td><td>Madonna of Loreto</td><td>Dan Blacker</td><td>A. Ayuso</td><td></td><td>16: 3-0-1</td></tr><tr><td>4</td><td>A. Z. Wildcat</td><td>John Sadler</td><td>J. Rosario</td><td></td><td>8: 2-2-0</td></tr><tr><td>5</td><td>Billie Holiday</td><td>Steven Miyadi</td><td>K. Kimura</td><td></td><td>8: 4-1-1</td></tr><tr><td>6</td><td>Toaster</td><td>Bob Baffert</td><td>D. Van Dyke</td><td></td><td>3: 2-0-0</td></tr><tr><td>7</td><td>Himari</td><td>Bob Baffert</td><td>E. Jaramillo</td><td></td><td>4: 2-1-0</td></tr></tbody></table></div><p class="cap">ML = morning line. Record = starts: wins-seconds-thirds. My top pick is highlighted.</p></section><section class="bd bd-tint" aria-label="Speed figures"><p class="kick">The numbers</p><h2 id="figures">Who Has Run the Fastest</h2><p>Toaster has the best recent Beyer Speed Figure in this field, a 87. My top pick is second on this list with a 85.</p><div class="bars" data-anim><div style="--h:100%;--d:0ms"><b>87</b><i></i></div><div style="--h:88%;--d:120ms"><b>85</b><i></i></div><div style="--h:88%;--d:240ms"><b>85</b><i></i></div><div style="--h:88%;--d:360ms"><b>85</b><i></i></div><div style="--h:76%;--d:480ms"><b>83</b><i></i></div></div><div class="bars-l"><span>Toaster</span><span>Grand Slam Smile</span><span>Clarina</span><span>Billie Holiday<small>(turf)</small></span><span>Himari</span></div><p class="cap">Best Beyer Speed Figure from each horse's last three starts. Bars start at 70 so the gaps are easier to see. Source: race past performances.</p></section><section class="bd bd-dark" aria-label="Pace"><p class="kick">Where the race is decided</p><h2 id="pace">The Las Flores Pace</h2><p>Our ratings expect a speed duel between Himari, Clarina and A. Z. Wildcat, three horses who all want the lead. Grand Slam Smile, Billie Holiday and Toaster like to be close too, so this could be fast from start to finish.</p><p>That puts pressure on everyone near the front, Grand Slam Smile included. She has the class to handle it, and from the rail she won&#x27;t lose ground. If the three speed horses wear each other out, she&#x27;s the one best placed to take over.</p><figure class="dark" data-anim><span class="fig-k">Early position, last start</span><span class="fig-t">Lengths behind the leader at the first call</span><div class="sv"><svg viewBox="0 0 760 380" role="img" aria-label="Dot chart of lengths behind the leader at the first call in each horse's last start: Grand Slam Smile led; Himari just off the lead; Clarina &amp;frac34; back; Billie Holiday 1&amp;frac12; back; A. Z. Wildcat 2&amp;frac12; back; Madonna of Loreto 3&amp;frac12; back; Toaster 4 back."><g font-family="Roboto, Arial, sans-serif"><g stroke="rgba(255,255,255,.14)" stroke-width="1"><line x1="190" y1="30" x2="190" y2="335"/><line x1="255" y1="30" x2="255" y2="335"/><line x1="320" y1="30" x2="320" y2="335"/><line x1="385" y1="30" x2="385" y2="335"/><line x1="450" y1="30" x2="450" y2="335"/><line x1="515" y1="30" x2="515" y2="335"/><line x1="580" y1="30" x2="580" y2="335"/><line x1="645" y1="30" x2="645" y2="335"/><line x1="710" y1="30" x2="710" y2="335"/></g><g fill="#B5B5B5" font-size="13" text-anchor="middle"><text x="190" y="358">Led</text><text x="255" y="358">1</text><text x="320" y="358">2</text><text x="385" y="358">3</text><text x="450" y="358">4</text><text x="515" y="358">5</text><text x="580" y="358">6</text><text x="645" y="358">7</text><text x="710" y="358">8</text></g><text x="450" y="376" fill="#8C8C8C" font-size="12" text-anchor="middle">lengths behind the leader</text><g font-size="16" font-weight="700" fill="#fff"><text x="10" y="62">Grand Slam Smile</text><text x="10" y="102">Himari</text><text x="10" y="142">Clarina</text><text x="10" y="182">Billie Holiday</text><text x="10" y="222">A. Z. Wildcat</text><text x="10" y="262">Madonna of Loreto</text><text x="10" y="302">Toaster</text></g><g stroke-width="3"><line class="an-line" style="--d:100ms" x1="190" y1="97" x2="203" y2="97" stroke="rgba(212,175,55,.45)"/><line class="an-line" style="--d:200ms" x1="190" y1="137" x2="236" y2="137" stroke="rgba(255,255,255,.25)"/><line class="an-line" style="--d:300ms" x1="190" y1="177" x2="294" y2="177" stroke="rgba(255,255,255,.25)"/><line class="an-line" style="--d:400ms" x1="190" y1="217" x2="359" y2="217" stroke="rgba(212,175,55,.45)"/><line class="an-line" style="--d:500ms" x1="190" y1="257" x2="424" y2="257" stroke="rgba(255,255,255,.25)"/><line class="an-line" style="--d:600ms" x1="190" y1="297" x2="450" y2="297" stroke="rgba(255,255,255,.25)"/></g><circle class="an-dot" style="--d:0ms" cx="190" cy="57" r="10" fill="#D4AF37"/><circle class="an-dot" style="--d:150ms" cx="203" cy="97" r="10" fill="#D4AF37"/><circle class="an-dot" style="--d:300ms" cx="236" cy="137" r="9" fill="#fff"/><circle class="an-dot" style="--d:450ms" cx="294" cy="177" r="9" fill="#fff"/><circle class="an-dot" style="--d:600ms" cx="359" cy="217" r="10" fill="#D4AF37"/><circle class="an-dot" style="--d:750ms" cx="424" cy="257" r="9" fill="#fff"/><circle class="an-dot" style="--d:900ms" cx="450" cy="297" r="9" fill="#fff"/><g font-size="13" fill="#D9D9D9" class="an-txt" style="--d:1200ms"><text x="208" y="62">Nov. 8 at Del Mar: led, won</text><text x="221" y="102">Nov. 8 at Del Mar: just off the lead, won</text><text x="254" y="142">Nov. 8 at Del Mar: &frac34; back, ran 2nd</text><text x="312" y="182">Dec. 13 at LRC: 1&frac12; back, won</text><text x="377" y="222">Nov. 14 at Churchill: 2&frac12; back, finished 4th</text><text x="442" y="262">Oct. 30 at Laurel: 3&frac12; back, ran 3rd</text><text x="468" y="302">Oct. 3 at Santa Anita: 4 back, finished 6th</text></g></g></svg></div><span class="swipe">Swipe to see the full chart &rarr;</span><figcaption>First-call position from each horse's most recent start. Gold = my picks. Source: race past performances.</figcaption></figure><p>Where each horse drew and how the race sets up is exactly what I break down every Friday in the <a href="https://www.tracksideprofits.com/horse-racing-wagering-lab" style="color:#D4AF37">Wagering Lab</a>. It's free, and every pick is tracked in public.</p></section><section class="bd bd-white" aria-label="Grand Slam Smile"><p class="kick">Top pick &middot; Post 1</p><div class="hp top" data-anim><div class="hp-top"><div class="sc" style="background:#c8102e;color:#fff">1</div><div class="hp-n"><h2 id="grand-slam-smile">Grand Slam Smile</h2><span>Sean McCarthy &middot; J. Hernandez</span></div><span class="role g">Top pick</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Smiling Tiger &ndash; Royal Grand Slam, by Grand Slam</strong></div><div><em>Record</em><strong>25: 14-6-3</strong></div><div><em>Run style</em><strong>Speed/stalker</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why she can win</h4><ul><li>Won a $100,000 stakes by 5¼ lengths last time and was never in doubt</li><li>Has won 3 of her last 5 starts</li><li>Wins often here: 9 wins from 12 recent starts at Santa Anita</li><li>Fastest of 145 horses at 4 furlongs on Dec 6</li></ul></div></div><div class="hp-last"><b>Last start</b>Nov. 8 &middot; Won at Del Mar</div></div><p>Grand Slam Smile comes off one of the best wins of her career. She drew away to win a $100,000 stakes at Del Mar by 5¼ lengths on Nov 8, going seven furlongs on the dirt, and before that she won a stakes on the turf here at Santa Anita on Oct 11. She has won 3 of her last 5 starts.</p><p>Santa Anita is her track. She has won 9 of her 12 career starts here and 14 of 25 overall. She wins on dirt and turf, and she has trained well since Nov 8.</p><p>Sean McCarthy trains her and J. Hernandez rides. The concern is the pace: she likes to race near the front, and with three speed horses drawn outside her, she may have to work early. She has the class to handle it, and from the rail she won&#x27;t lose any ground.</p></section><section class="bd bd-tint" aria-label="Himari"><p class="kick">Use underneath &middot; Post 7</p><div class="hp" data-anim><div class="hp-top"><div class="sc" style="background:#f37021;color:#111">7</div><div class="hp-n"><h2 id="himari">Himari</h2><span>Bob Baffert &middot; E. Jaramillo</span></div><span class="role">Use underneath</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Nyquist &ndash; Miz K, by Tapit</strong></div><div><em>Record</em><strong>4: 2-1-0</strong></div><div><em>Run style</em><strong>Speed</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why she can win</h4><ul><li>Already beat Clarina, who is in this race too, on Nov 8 at Del Mar</li><li>Comes off a win in an optional claimer at Del Mar</li><li>Quickest from the gate in a short dirt sprint, where early position matters</li><li>Training well: 10th-fastest of 127 on Dec 27</li></ul></div><div class="con"><h4>The question</h4><ul><li>Plenty of other speed in the race</li></ul></div></div><div class="hp-last"><b>Last start</b>Nov. 8 &middot; Won at Del Mar</div></div><p>Himari is a 4-year-old Bob Baffert filly who won an optional claimer at Del Mar on Nov 8, beating Clarina, who is in this race too. The race before that, she was 2nd by a nose in an optional claimer here at Santa Anita on Oct 9.</p><p>She has 2 wins from 4 starts, and our ratings make her the quickest from the gate in a short dirt sprint, where early position matters. She has kept busy with four works since Nov 8 and has trained well.</p><p>E. Jaramillo rides. The question is the class jump: her last win came against optional-claiming company, and this is a Grade 3 with a 14-time winner in it. If she gets loose on the lead from the outside post, she&#x27;s the one they&#x27;ll have to catch.</p></section><section class="bd bd-white" aria-label="A. Z. Wildcat"><p class="kick">Use underneath &middot; Post 4</p><div class="hp" data-anim><div class="hp-top"><div class="sc" style="background:#f2c500;color:#111">4</div><div class="hp-n"><h2 id="a-z-wildcat">A. Z. Wildcat</h2><span>John Sadler &middot; J. Rosario</span></div><span class="role">Use underneath</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Munnings &ndash; Lucky Long, by Lookin At Lucky</strong></div><div><em>Record</em><strong>8: 2-2-0</strong></div><div><em>Run style</em><strong>Speed</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why she can win</h4><ul><li>Has hit the board in 2 of 3 tries at 6 furlongs on dirt</li><li>Training well: 2nd-fastest of 45 on Dec 26</li><li>Last won on May 29, an optional claimer at Santa Anita</li><li>Has kept busy with 5 works since her Nov 14 race, the latest on Dec 26</li></ul></div><div class="con"><h4>The question</h4><ul><li>No wins in the last three starts</li><li>Plenty of other speed in the race</li></ul></div></div><div class="hp-last"><b>Last start</b>Nov. 14 &middot; 4th at Churchill</div></div><p>A. Z. Wildcat went off at 21-1 in her last start, a $297,500 stakes at Churchill Downs on Nov 14, and finished 4th, beaten 11 lengths. On paper that doesn&#x27;t look like much, but our ratings think she fits this field better than the betting will suggest.</p><p>She has hit the board in 2 of her 3 tries at six furlongs on dirt, she has won at Santa Anita before, and her last win came in an optional claimer here on May 29. She has trained steadily since her last start, with five works, including one of the fastest of the morning on Dec 26.</p><p>John Sadler trains her and J. Rosario rides. She&#x27;s a front-runner, so she&#x27;s part of the expected speed duel, and that&#x27;s the risk. At a price, she&#x27;s the one I&#x27;d use.</p></section><section class="bd bd-tint" aria-label="Billie Holiday"><p class="kick">Contender &middot; Post 5</p><div class="hp" data-anim><div class="hp-top"><div class="sc" style="background:#0a7d3b;color:#fff">5</div><div class="hp-n"><h2 id="billie-holiday">Billie Holiday</h2><span>Steven Miyadi &middot; K. Kimura</span></div><span class="role">Contender</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>Grazen &ndash; Miranda Rose, by Tribal Rule</strong></div><div><em>Record</em><strong>8: 4-1-1</strong></div><div><em>Run style</em><strong>Speed/stalker</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why she can win</h4><ul><li>Won an optional claimer by 5¼ lengths last time and was never in doubt</li><li>Has won 3 of her last 5 starts</li><li>Wins often: 4 of 8 career starts</li><li>Has hit the board in 2 of 3 tries at 6 furlongs on dirt</li></ul></div></div><div class="hp-last"><b>Last start</b>Dec. 13 &middot; Won at LRC</div></div><p>Billie Holiday has won 3 of her last 5 starts and comes off a 5¼-length win in an optional claimer at Los Alamitos on Dec 13. She has 4 wins from 8 starts overall.</p><p>Two of her last three races came on turf, though, and this is a big step up from the optional-claiming level. Steven Miyadi trains her and K. Kimura rides. She&#x27;s one to use underneath if the leaders tire.</p></section><section class="bd bd-white" aria-label="Toaster"><p class="kick">Contender &middot; Post 6</p><div class="hp" data-anim><div class="hp-top"><div class="sc" style="background:#111111;color:#f2c500">6</div><div class="hp-n"><h2 id="toaster">Toaster</h2><span>Bob Baffert &middot; D. Van Dyke</span></div><span class="role">Contender</span></div><div class="hp-st"><div><em>Morning line</em><strong>TBA</strong></div><div><em>Pedigree</em><strong>McKinzie &ndash; Paulownia, by Quiet American</strong></div><div><em>Record</em><strong>3: 2-0-0</strong></div><div><em>Run style</em><strong>Speed/stalker</strong></div></div><div class="hp-pc"><div class="pro"><h4>Why she can win</h4><ul><li>Already beat Clarina, who is in this race too, on Sep 4 at Del Mar</li><li>Returns from 3 months off, with at least 6 works since, including the fastest of 81 on Dec 28</li><li>Last won on Sep 4, an optional claimer at Del Mar</li><li>Two starts back she won an optional claimer at Del Mar</li></ul></div><div class="con"><h4>The question</h4><ul><li>Three months since her last race</li></ul></div></div><div class="hp-last"><b>Last start</b>Oct. 3 &middot; 6th at Santa Anita</div></div><p>Toaster is the other Bob Baffert filly. She returns from three months off with at least six works since, including a sharp one on Dec 28. She won an optional claimer at Del Mar on Sep 4, beating Clarina.</p><p>Her last start was a 6th, beaten 15½ lengths, in the Chillingworth (G3) here in October, so she needs a much better race off the break. D. Van Dyke rides.</p></section><section class="bd bd-dark" aria-label="How I'm betting it"><p class="kick">The plan</p><h2 id="bets">How I'm Betting the Las Flores</h2><div class="tix" data-anim><div style="--d:0ms"><em>Win</em><b>#1 Grand Slam Smile</b><span>A 3-time winner in her last 5 races. Drew away to win a $100,000 stakes by 5¼ lengths on Nov 8. Clearly likes Santa Anita, with 9 wins in 12 tries. Fastest of 145 horses at 4 furlongs on Dec 6.</span></div><div style="--d:150ms"><em>Use underneath</em><b>#7 Himari</b><span>Won an optional claimer on Nov 8. Can use her early speed to get first run in this sprint. The race before last, she ran 2nd in an optional claimer on Oct 9, beaten a nose.</span></div><div style="--d:300ms"><em>Use underneath</em><b>#4 A. Z. Wildcat</b><span>Has hit the board in 2 of 3 tries at 6 furlongs on dirt. Last won on May 29, an optional claimer at Santa Anita. Trained steadily since her last start, with 5 works, most recently on Dec 26.</span></div></div><p style="margin-top:22px">Grand Slam Smile is my top pick. She&#x27;s the class of the field, she has won 9 of her 12 career starts at Santa Anita, and she&#x27;s coming off a dominant win. Himari is my second choice, and A. Z. Wildcat, at a price, is third.</p><p style="margin-top:22px">Our ratings give this race medium confidence. Grand Slam Smile will likely be a short price, so I&#x27;d use her on top in exactas with Himari and A. Z. Wildcat, and add Billie Holiday underneath in the trifectas.</p><p class="cap">Picks as of Dec. 29. Check for scratches on race morning.</p></section><section class="bd bd-white" aria-label="More"><div class="cta"><a href="https://www.tracksideprofits.com/horse-racing-wagering-lab"><em>Free</em><b>The Wagering Lab</b><span>My race previews and picks by email every Friday. Every pick tracked in public.</span><i>Join free</i></a><a class="d" href="https://tracksideprofits.kit.com/products/race-day-pass"><em>$10</em><b>Race Day Pass</b><span>Full-card picks for every race at every track, today and tomorrow.</span><i>Get the pass</i></a></div><p class="kick" style="margin-top:56px">Quick answers</p><h2 id="faq">Las Flores FAQ</h2><div class="faq"><details><summary>Who is the favorite in the 2027 Las Flores Stakes?</summary><p>Morning lines weren&#x27;t in our data when this was written, so check the odds on race day. Our top pick is Grand Slam Smile.</p></details><details><summary>What time is the Las Flores Stakes?</summary><p>It&#x27;s Race 8 at Santa Anita on Saturday, Jan 2, with a scheduled post time of 3:32 PM Pacific (6:32 PM Eastern).</p></details><details><summary>Who are your picks for the Las Flores Stakes?</summary><p>Grand Slam Smile on top, then Himari and A. Z. Wildcat.</p></details></div><p style="margin-top:28px">More from TracksideProfits: <a href="https://picks.tracksideprofits.com/previews/oaklawn-park-smarty-jones-stakes-picks-2027-01-02/">Smarty Jones Stakes picks</a>, <a href="https://picks.tracksideprofits.com/previews/gulfstream-park-race-8-picks-2027-01-02/">HRL Tryout Dirt Invitational II Picks: Practically Dark Stretches Out at Home picks</a>, <a href="https://picks.tracksideprofits.com/previews/gulfstream-park-race-7-picks-2027-01-02/">HRL Tryout Turf Invitational Picks: Silent Heart Back on His Best Course picks</a> and the <a href="https://www.tracksideprofits.com/kentucky-derby/road-to-the-derby">Road to the Kentucky Derby points leaderboard</a>.</p><p class="fine">Sources: race past performances for Santa Anita, Jan. 2, 2027 (field, morning line, records, figures, workouts). Photo: Grand Slam Smile wins the Fran&#x27;s Valentine Stakes at Santa Anita, May 23, 2026, Benoit Photo. Past results do not guarantee future results. Please wager responsibly.</p></section></article>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Las Flores Stakes Picks: Grand Slam Smile Brings Her Santa Anita Record", "description": "Las Flores Stakes picks for Saturday, Jan 2 at Santa Anita: Grand Slam Smile, 9 for 12 at Santa Anita, tops my picks, with Himari and A. Z. Wildcat next.", "datePublished": "2026-12-29T23:40:00-08:00", "dateModified": "2026-12-29T23:40:00-08:00", "author": {"@type": "Person", "name": "Tom Woodruff"}, "publisher": {"@type": "Organization", "name": "TracksideProfits", "url": "https://www.tracksideprofits.com", "logo": "https://picks.tracksideprofits.com/media/favicon-512.png", "sameAs": ["https://www.youtube.com/@TracksideProfits"]}, "mainEntityOfPage": "https://www.tracksideprofits.com/blog/santa-anita-las-flores-stakes-picks-2027-01-02", "image": "https://picks.tracksideprofits.com/media/pv27-grandslamsmile-fransvalentine.jpg"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tracksideprofits.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.tracksideprofits.com/blog"}, {"@type": "ListItem", "position": 3, "name": "Las Flores Stakes Picks: Grand Slam Smile Brings Her Santa Anita Record", "item": "https://www.tracksideprofits.com/blog/santa-anita-las-flores-stakes-picks-2027-01-02"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is the favorite in the 2027 Las Flores Stakes?", "acceptedAnswer": {"@type": "Answer", "text": "Morning lines weren't in our data when this was written, so check the odds on race day. Our top pick is Grand Slam Smile."}}, {"@type": "Question", "name": "What time is the Las Flores Stakes?", "acceptedAnswer": {"@type": "Answer", "text": "It's Race 8 at Santa Anita on Saturday, Jan 2, with a scheduled post time of 3:32 PM Pacific (6:32 PM Eastern)."}}, {"@type": "Question", "name": "Who are your picks for the Las Flores Stakes?", "acceptedAnswer": {"@type": "Answer", "text": "Grand Slam Smile on top, then Himari and A. Z. Wildcat."}}]}]}</script>
+<script>(function () {
+  // Charts and cards animate in as they scroll into view. Without JS or with reduced motion, everything shows as-is.
+  var art = document.getElementById('tpb'); if (!art) return;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var inEditor = window.self !== window.top && /sqs-edit|config/.test(document.referrer + document.body.className);
+  if (reduce || inEditor || !('IntersectionObserver' in window)) return;
+  var els = art.querySelectorAll('[data-anim]');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('pre'); io.unobserve(e.target); } });
+  }, { threshold: 0.25, rootMargin: '0px 0px -6% 0px' });
+  Array.prototype.forEach.call(els, function (el) {
+    var r = el.getBoundingClientRect();
+    if (r.top < innerHeight * 0.9 && r.bottom > 0) return; // already on screen: show without waiting
+    el.classList.add('pre'); io.observe(el);
+  });
+})();</script>
