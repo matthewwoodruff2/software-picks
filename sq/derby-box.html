@@ -1,0 +1,46 @@
+<!-- TP DERBY SHEET -->
+<style>
+#tpb .dsx{width:min(1000px,calc(100% - 40px));background:#0B0B0B;color:#fff;border-radius:14px;padding:clamp(22px,3vw,32px);margin:30px auto;display:grid;grid-template-columns:1.2fr 1fr;gap:18px 28px;align-items:center;border-top:6px solid #D4AF37;text-align:left}
+#tpb .dsx[hidden],#tpb .dsx [hidden]{display:none}
+#tpb .dsx.in{width:100%}
+#tpb .dsx .k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#D4AF37;margin-bottom:6px}
+#tpb .dsx b{display:block;font-size:clamp(22px,2.6vw,28px);line-height:1.15;text-transform:uppercase;font-weight:800;color:#fff}
+#tpb .dsx p{margin:8px 0 0;color:#D9D9D9;font-size:17px;line-height:1.5}
+#tpb .dsx p a{color:#D4AF37}
+#tpb .dsx form{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+#tpb .dsx input{flex:1 1 200px;font:inherit;font-size:18px;line-height:1.2;padding:14px 16px;border-radius:10px;border:2px solid #fff;background:#fff;color:#111;min-width:0}
+#tpb .dsx input[type=hidden]{display:none}
+#tpb .dsx button{flex:0 0 auto;font:inherit;font-size:15px;line-height:1.2;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:15px 20px;border:0;border-radius:300px;background:#D4AF37;color:#000;cursor:pointer}
+#tpb .dsx .ok{grid-column:1/-1;margin:0;color:#D4AF37;font-weight:600}
+#tpb .dsx .fine2{font-size:13px;color:#9A9A9A;margin:2px 0 0;flex-basis:100%}
+@media (max-width:820px){#tpb .dsx{grid-template-columns:1fr}}
+@media print{#tpb .dsx{display:none}}
+</style>
+<aside class="dsx" aria-label="Get the free Road to the Derby cheat sheet">
+  <div>
+    <span class="k">Free cheat sheet</span>
+    <b>Road to the Derby Cheat Sheet</b>
+    <p>Tom's top 5, the pace read and the 14 preps that matter most. Prep sheets come with your free weekly picks. <a href="https://www.tracksideprofits.com/road-to-the-derby-cheat-sheet">See what's inside</a></p>
+  </div>
+  <form action="https://app.kit.com/forms/9212521/subscriptions" method="post">
+    <input type="email" name="email_address" required placeholder="Your email address" aria-label="Email address" autocomplete="email">
+    <input type="hidden" name="tags[]" value="28117285">
+    <button type="submit">Send my cheat sheet</button>
+    <p class="fine2">Free. Unsubscribe anytime.</p>
+  </form>
+  <p class="ok" hidden>Check your inbox. Your cheat sheet is on its way from Tom. If you don't see it in a few minutes, look in spam or promotions.</p>
+</aside>
+<script>
+(function () {
+  var x = document.querySelector('#tpb .dsx'); if (!x) return;
+  if (Date.now() > Date.parse('2027-05-02T00:00:00-04:00')) { x.hidden = true; return; } // the Derby is over
+  var f = x.querySelector('form');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var b = f.querySelector('button'), ok = x.querySelector('.ok'); b.disabled = true; b.textContent = 'Sending...';
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
+      .then(function (r) { if (r.ok) { f.hidden = true; ok.hidden = false; } else { f.submit(); } }).catch(function () { f.submit(); });
+  });
+})();
+</script>
+<!-- /TP DERBY SHEET -->
