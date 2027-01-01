@@ -1,0 +1,42 @@
+<!-- TP LAB BOX -->
+<style>
+#tpb .dsx{width:min(1000px,calc(100% - 40px));background:#0B0B0B;color:#fff;border-radius:14px;padding:clamp(22px,3vw,32px);margin:30px auto;display:grid;grid-template-columns:1.2fr 1fr;gap:18px 28px;align-items:center;border-top:6px solid #D4AF37;text-align:left}
+#tpb .dsx[hidden],#tpb .dsx [hidden]{display:none}
+#tpb .dsx .k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#D4AF37;margin-bottom:6px}
+#tpb .dsx b{display:block;font-size:clamp(22px,2.6vw,28px);line-height:1.15;text-transform:uppercase;font-weight:800;color:#fff}
+#tpb .dsx p{margin:8px 0 0;color:#D9D9D9;font-size:17px;line-height:1.5}
+#tpb .dsx p a{color:#D4AF37}
+#tpb .dsx form{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+#tpb .dsx input{flex:1 1 200px;font:inherit;font-size:18px;line-height:1.2;padding:14px 16px;border-radius:10px;border:2px solid #fff;background:#fff;color:#111;min-width:0}
+#tpb .dsx button{flex:0 0 auto;font:inherit;font-size:15px;line-height:1.2;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:15px 20px;border:0;border-radius:300px;background:#D4AF37;color:#000;cursor:pointer}
+#tpb .dsx .ok{grid-column:1/-1;margin:0;color:#D4AF37;font-weight:600}
+#tpb .dsx .fine2{font-size:13px;color:#9A9A9A;margin:2px 0 0;flex-basis:100%}
+@media (max-width:820px){#tpb .dsx{grid-template-columns:1fr}}
+@media print{#tpb .dsx{display:none}}
+</style>
+<aside class="dsx" aria-label="Get free picks by email from the Wagering Lab">
+  <div>
+    <span class="k">The Wagering Lab &middot; Free by email</span>
+    <b>Get My Free Picks Every Friday</b>
+    <p>Two race breakdowns with my picks, plus cheat sheets for the big races. Every pick is tracked in public, win or lose. <a href="https://www.tracksideprofits.com/performance">See the results</a></p>
+  </div>
+  <form action="https://app.kit.com/forms/9140538/subscriptions" method="post">
+    <input type="email" name="email_address" required placeholder="Your email address" aria-label="Email address" autocomplete="email">
+    <button type="submit">Send me the picks</button>
+    <p class="fine2">Free. Unsubscribe anytime.</p>
+  </form>
+  <p class="ok" hidden>You're in. Check your inbox for a welcome email from Tom. If you don't see it in a few minutes, look in spam or promotions.</p>
+</aside>
+<script>
+(function () {
+  var x = document.querySelector('#tpb .dsx'); if (!x) return;
+  var f = x.querySelector('form');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var b = f.querySelector('button'), ok = x.querySelector('.ok'); b.disabled = true; b.textContent = 'Sending...';
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
+      .then(function (r) { if (r.ok) { f.hidden = true; ok.hidden = false; } else { f.submit(); } }).catch(function () { f.submit(); });
+  });
+})();
+</script>
+<!-- /TP LAB BOX -->
