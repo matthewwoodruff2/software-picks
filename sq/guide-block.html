@@ -52,7 +52,7 @@
   var art = x.closest('.blog-item-content, .blog-item-wrapper, article'), box = document.getElementById('tpx');
   if (art && !/\/config/.test(location.pathname) && window.self === window.top) {
     var hs = art.querySelectorAll('.sqs-html-content h2, .sqs-html-content h3, .sqs-html-content h4'), ps = art.querySelectorAll('.sqs-html-content > p');
-    var at = hs.length > 2 ? hs[1] : ps[4];
+    var at = hs.length > 2 ? hs[1] : ps[5];
     if (at) at.parentNode.insertBefore(box, at);
   }
   var f = x.querySelector('form');
