@@ -320,7 +320,11 @@ html,body{overflow-x:clip}
     e.preventDefault();
     var b = f.querySelector('button'), ok = x.querySelector('.ok'); b.disabled = true; b.textContent = 'Sending...';
     fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
-      .then(function (r) { if (r.ok) { f.hidden = true; ok.hidden = false; } else { f.submit(); } }).catch(function () { f.submit(); });
+      .then(function (r) { return r.json(); }).then(function (j) {
+        if (j.status === 'success') { f.hidden = true; ok.hidden = false; }
+        else if (j.status === 'failed') { b.disabled = false; b.textContent = 'Check your email and try again'; }
+        else { f.submit(); } // Kit wants a quick check first: finish on its own page
+      }).catch(function () { f.submit(); });
   });
 })();
 </script>
